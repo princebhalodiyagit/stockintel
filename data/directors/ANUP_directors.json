@@ -1,7 +1,7 @@
 {
   "ticker": "ANUP",
   "company": "The Anup Engineering Limited",
-  "collected_at": "2026-11-30 10:16:33",
+  "collected_at": "2026-12-01 17:51:24",
   "directors": [
     {
       "name": "Mr. Reginaldo  Dsouza",
@@ -9,6 +9,13 @@
       "age": 50,
       "year_born": 1975,
       "total_pay": 46552766
+    },
+    {
+      "name": "Mr. Vishal Chhattarsingh Begwani",
+      "role": "Chief Financial Officer",
+      "age": 41,
+      "year_born": 1984,
+      "total_pay": "N/A"
     },
     {
       "name": "Mr. Vikram  Khandelwal",

@@ -1,14 +1,14 @@
 {
   "ticker": "MSTCLTD",
-  "collected_at": "2026-11-30 10:34:02",
+  "collected_at": "2026-12-01 18:09:35",
   "company_info": {
     "name": "MSTC Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 47762882560,
-    "current_price": 678.45,
-    "pe_ratio": 20.379993,
-    "pb_ratio": 4.873362,
+    "market_cap": 47322882048,
+    "current_price": 672.2,
+    "pe_ratio": 20.19225,
+    "pb_ratio": 4.828468,
     "roe": 0.28905,
     "debt_to_equity": 14.816,
     "revenue": 4114878976,
@@ -16,6 +16,6 @@
     "eps": 33.29,
     "52_week_high": 805.0,
     "52_week_low": 362.15,
-    "dividend_yield": 2.39
+    "dividend_yield": 2.31
   }
 }

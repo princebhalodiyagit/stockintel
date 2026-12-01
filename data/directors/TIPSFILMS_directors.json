@@ -1,7 +1,7 @@
 {
   "ticker": "TIPSFILMS",
   "company": "Tips Films Limited",
-  "collected_at": "2026-11-30 10:44:41",
+  "collected_at": "2026-12-01 18:20:30",
   "directors": [
     {
       "name": "Mr. Kumar S. Taurani",
@@ -36,6 +36,13 @@
       "role": "Vice President of Administration",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Supriya Rahul Gupta",
+      "role": "Company Secretary & Compliance Officer",
+      "age": 34,
+      "year_born": 1991,
       "total_pay": "N/A"
     },
     {

@@ -1,14 +1,14 @@
 {
   "ticker": "HDBFS",
-  "collected_at": "2026-11-30 10:26:36",
+  "collected_at": "2026-12-01 18:01:46",
   "company_info": {
     "name": "HDB Financial Services Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 449041629184,
-    "current_price": 541.75,
-    "pe_ratio": 15.230532,
-    "pb_ratio": 2.0316973,
+    "market_cap": 446347771904,
+    "current_price": 538.5,
+    "pe_ratio": 15.139162,
+    "pb_ratio": 2.0195088,
     "roe": 0.14267999,
     "debt_to_equity": 471.457,
     "revenue": 96255098880,
@@ -16,6 +16,6 @@
     "eps": 35.57,
     "52_week_high": 796.7,
     "52_week_low": 494.15,
-    "dividend_yield": 0.73
+    "dividend_yield": 0.74
   }
 }

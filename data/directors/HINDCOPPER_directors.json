@@ -1,7 +1,7 @@
 {
   "ticker": "HINDCOPPER",
   "company": "Hindustan Copper Limited",
-  "collected_at": "2026-11-30 10:26:59",
+  "collected_at": "2026-12-01 18:02:10",
   "directors": [
     {
       "name": "Mr. Rani Venkata Naga Vishweshwar",
@@ -55,6 +55,20 @@
     {
       "name": "Mr. Sitendu  Dash",
       "role": "DGM of Systems & CISO",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Ghanshyam Das Gupta",
+      "role": "Director of Mining & Director",
+      "age": 55,
+      "year_born": 1970,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Umesh  Singh",
+      "role": "Executive Director & Head of ICC",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

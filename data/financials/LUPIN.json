@@ -1,14 +1,14 @@
 {
   "ticker": "LUPIN",
-  "collected_at": "2026-11-30 10:32:05",
+  "collected_at": "2026-12-01 18:07:35",
   "company_info": {
     "name": "Lupin Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 965345476608,
-    "current_price": 2111.0,
-    "pe_ratio": 18.501314,
-    "pb_ratio": 4.012728,
+    "market_cap": 984231706624,
+    "current_price": 2152.3,
+    "pe_ratio": 18.86328,
+    "pb_ratio": 4.091234,
     "roe": 0.23853001,
     "debt_to_equity": 25.697,
     "revenue": 307463290880,
@@ -16,6 +16,6 @@
     "eps": 114.1,
     "52_week_high": 2529.5,
     "52_week_low": 1892.9,
-    "dividend_yield": 0.89
+    "dividend_yield": 0.85
   }
 }

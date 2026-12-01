@@ -1,8 +1,15 @@
 {
   "ticker": "RANASUG",
   "company": "Rana Sugars Limited",
-  "collected_at": "2026-11-30 10:38:27",
+  "collected_at": "2026-12-01 18:14:07",
   "directors": [
+    {
+      "name": "Mr. Rana Veer Pratap Singh",
+      "role": "MD & Whole-Time Director",
+      "age": 43,
+      "year_born": 1982,
+      "total_pay": 30000000
+    },
     {
       "name": "Mr. Gaurav  Garg",
       "role": "Chief Financial Officer",

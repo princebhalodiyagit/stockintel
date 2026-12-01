@@ -1,7 +1,7 @@
 {
   "ticker": "ICRA",
   "company": "ICRA Limited",
-  "collected_at": "2026-11-30 10:27:32",
+  "collected_at": "2026-12-01 18:02:45",
   "directors": [
     {
       "name": "Mr. Ramnath  Krishnan",
@@ -16,6 +16,13 @@
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": 23239000
+    },
+    {
+      "name": "Mr. Syed Shakeb Rahman",
+      "role": "Company Secretary & Compliance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 6766000
     },
     {
       "name": "Mr. Amit Kumar Gupta",
@@ -62,13 +69,6 @@
     {
       "name": "Ms. Aditi  Nayar",
       "role": "Chief Economist and Head of Research & Outreach",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Abhishek  Dafria",
-      "role": "Head of Group Strategy & Business Transformation",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

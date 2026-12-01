@@ -1,8 +1,22 @@
 {
   "ticker": "KTKBANK",
   "company": "The Karnataka Bank Limited",
-  "collected_at": "2026-11-30 10:31:20",
+  "collected_at": "2026-12-01 18:06:47",
   "directors": [
+    {
+      "name": "Mr. Chandra  Shekar",
+      "role": "Chief Business Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 2750000
+    },
+    {
+      "name": "Mr. Udaya Kumar Hebbar",
+      "role": "MD & CEO",
+      "age": 65,
+      "year_born": 1960,
+      "total_pay": "N/A"
+    },
     {
       "name": "Mr. Vijayakumar  P H",
       "role": "Chief Financial Officer",
@@ -13,6 +27,13 @@
     {
       "name": "Mr. Sughosh  Nagendra",
       "role": "Chief Technology Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Arul Raj Gomez A",
+      "role": "Chief Compliance Officer & Principal Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -34,6 +55,20 @@
     {
       "name": "Mr. B. Anantha Padmanabha",
       "role": "Head of Special Projects",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. P. J. Vinaya Bhat",
+      "role": "Chief General Manager",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. K.  Kannan",
+      "role": "GM & Chief Information Security Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

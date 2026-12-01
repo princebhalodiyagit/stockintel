@@ -1,7 +1,7 @@
 {
   "ticker": "LXCHEM",
   "company": "Laxmi Organic Industries Limited",
-  "collected_at": "2026-11-30 10:32:07",
+  "collected_at": "2026-12-01 18:07:37",
   "directors": [
     {
       "name": "Mr. Ravi Vasudeo Goenka",
@@ -9,6 +9,13 @@
       "age": 63,
       "year_born": 1962,
       "total_pay": 74240000
+    },
+    {
+      "name": "Dr. Rajan  Venkatesh M.Sc., Ph.D.",
+      "role": "MD, CEO & Director",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 43770000
     },
     {
       "name": "Mr. Harshvardhan Ravi Goenka",
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Susheel  Mittal",
       "role": "Chief Supply Chain Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Dr. Milind  Vaidya",
-      "role": "Executive Vice President of Technology & Growth",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

@@ -1,7 +1,7 @@
 {
   "ticker": "HAL",
   "company": "Hindustan Aeronautics Limited",
-  "collected_at": "2026-11-30 10:26:16",
+  "collected_at": "2026-12-01 18:01:26",
   "directors": [
     {
       "name": "Mr. Ravi  Kota",
@@ -18,6 +18,13 @@
       "total_pay": 6460000
     },
     {
+      "name": "Mr. Shailesh  Bansal",
+      "role": "Company Secretary & Compliance Officer",
+      "age": 50,
+      "year_born": 1975,
+      "total_pay": 5500000
+    },
+    {
       "name": "Mr. M.G.  Balasubrahmanya",
       "role": "Director of HR & Whole Time Director",
       "age": 58,
@@ -30,6 +37,13 @@
       "age": 59,
       "year_born": 1966,
       "total_pay": 6701000
+    },
+    {
+      "name": "Mr. P. B. Rangarao",
+      "role": "Director of Operations & Additional Director",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     },
     {
       "name": "Ms. Nirmala  S",
@@ -55,20 +69,6 @@
     {
       "name": "Mr. R. V. Huliraj",
       "role": "Chief Designer of ARDL",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Atasi Baran Pradhan",
-      "role": "Executive Director",
-      "age": 60,
-      "year_born": 1965,
-      "total_pay": 10800000
-    },
-    {
-      "name": "Mr. Jayakrishnan  S. B.Tech.",
-      "role": "Chief Executive Officer of Bangalore Complex",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

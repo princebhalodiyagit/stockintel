@@ -1,14 +1,14 @@
 {
   "ticker": "SNOWMAN",
-  "collected_at": "2026-11-30 10:41:51",
+  "collected_at": "2026-12-01 18:17:41",
   "company_info": {
     "name": "Snowman Logistics Limited",
     "sector": "Industrials",
     "industry": "Integrated Freight & Logistics",
-    "market_cap": 5706974720,
-    "current_price": 34.13,
-    "pe_ratio": 63.203705,
-    "pb_ratio": 1.3350284,
+    "market_cap": 5810646528,
+    "current_price": 34.75,
+    "pe_ratio": 64.35185,
+    "pb_ratio": 1.3592802,
     "roe": 0.02253,
     "debt_to_equity": 67.392,
     "revenue": 6272724992,
@@ -16,6 +16,6 @@
     "eps": 0.54,
     "52_week_high": 46.14,
     "52_week_low": 30.5,
-    "dividend_yield": 1.52
+    "dividend_yield": 1.47
   }
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "WEL",
   "company": "Wonder Electricals Limited",
-  "collected_at": "2026-11-30 10:46:55",
+  "collected_at": "2026-12-01 18:22:50",
   "directors": [
     {
       "name": "Mr. Harsh Kumar Anand",
@@ -44,6 +44,13 @@
       "age": 41,
       "year_born": 1984,
       "total_pay": 2950000
+    },
+    {
+      "name": "Mr. Rahul  Prasad",
+      "role": "Company Secretary & Compliance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     }
   ]
 }

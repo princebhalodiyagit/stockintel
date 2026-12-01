@@ -1,7 +1,7 @@
 {
   "ticker": "ABCAPITAL",
   "company": "Aditya Birla Capital Limited",
-  "collected_at": "2026-11-30 10:14:55",
+  "collected_at": "2026-12-01 17:49:43",
   "directors": [
     {
       "name": "Ms. Vishakha Vivek Mulye B.Com, CA",
@@ -9,6 +9,13 @@
       "age": 56,
       "year_born": 1969,
       "total_pay": 61900000
+    },
+    {
+      "name": "Mr. Rakesh Kumar Singh",
+      "role": "Executive Director & CEO of NBFC",
+      "age": 58,
+      "year_born": 1967,
+      "total_pay": 34500000
     },
     {
       "name": "Ms. Pinky Atul Mehta",
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Makesh  Chandramohan",
       "role": "Chief Information Security Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Suman  Ghosh",
-      "role": "Senior Zonal Head of Retail Sales at Aditya Birla Sun Life AMC Limited",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

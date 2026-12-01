@@ -1,7 +1,7 @@
 {
   "ticker": "VEEDOL",
   "company": "Veedol Corporation Limited",
-  "collected_at": "2026-11-30 10:46:05",
+  "collected_at": "2026-12-01 18:21:59",
   "directors": [
     {
       "name": "Mr. Upendra V. Gadre",
@@ -16,6 +16,13 @@
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": 2300000
+    },
+    {
+      "name": "Mr. Rajendra Nath Ghosal M.Sc.",
+      "role": "President & Director",
+      "age": 70,
+      "year_born": 1955,
+      "total_pay": 16035901
     },
     {
       "name": "Dr. Kalpendra  Rajurkar",

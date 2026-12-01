@@ -1,7 +1,7 @@
 {
   "ticker": "BANKINDIA",
   "company": "Bank of India",
-  "collected_at": "2026-11-30 10:18:27",
+  "collected_at": "2026-12-01 17:53:23",
   "directors": [
     {
       "name": "Mr. Rajneesh  Karnatak",
@@ -29,6 +29,13 @@
       "role": "Executive Director",
       "age": 53,
       "year_born": 1972,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Pramod Kumar Dwibedi",
+      "role": "Executive Director",
+      "age": 57,
+      "year_born": 1968,
       "total_pay": "N/A"
     },
     {
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Pinapala Hari Kishan",
       "role": "Chief General Manager & Chief Risk Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Prafulla Kumar Giri",
-      "role": "Chief General Manager",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

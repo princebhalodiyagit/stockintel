@@ -1,14 +1,14 @@
 {
   "ticker": "ICICIAMC",
-  "collected_at": "2026-11-30 10:27:27",
+  "collected_at": "2026-12-01 18:02:39",
   "company_info": {
     "name": "ICICI Prudential Asset Management Company Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 1445805031424,
-    "current_price": 2925.2,
-    "pe_ratio": 40.208935,
-    "pb_ratio": 27.06689,
+    "market_cap": 1462758146048,
+    "current_price": 2959.5,
+    "pe_ratio": 40.680412,
+    "pb_ratio": 27.384268,
     "roe": 0.76232004,
     "debt_to_equity": "N/A",
     "revenue": 64483999744,
@@ -16,6 +16,6 @@
     "eps": 72.75,
     "52_week_high": 3611.0,
     "52_week_low": 2530.0,
-    "dividend_yield": 1.43
+    "dividend_yield": 1.45
   }
 }

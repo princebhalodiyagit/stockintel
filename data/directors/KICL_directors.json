@@ -1,6 +1,21 @@
 {
   "ticker": "KICL",
   "company": "Kalyani Investment Company Limited",
-  "collected_at": "2026-11-30 10:30:31",
-  "directors": []
+  "collected_at": "2026-12-01 18:05:50",
+  "directors": [
+    {
+      "name": "Mr. Anurag  Jain",
+      "role": "CEO & CFO",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Yogesh S. Apre",
+      "role": "Company Secretary & Compliance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    }
+  ]
 }

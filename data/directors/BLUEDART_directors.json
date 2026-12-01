@@ -1,13 +1,20 @@
 {
   "ticker": "BLUEDART",
   "company": "Blue Dart Express Limited",
-  "collected_at": "2026-11-30 10:19:24",
+  "collected_at": "2026-12-01 17:54:20",
   "directors": [
     {
       "name": "Mr. Sagar  Patil",
       "role": "Chief Financial Officer",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Balfour  Manuel",
+      "role": "Senior Strategic Adviser",
+      "age": 64,
+      "year_born": 1961,
       "total_pay": "N/A"
     },
     {
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Nitin  Varkey",
       "role": "Chief of Staff",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Ms. Sonia  Nair",
-      "role": "VP & Head of Customer Service",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

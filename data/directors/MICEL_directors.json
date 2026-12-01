@@ -1,7 +1,7 @@
 {
   "ticker": "MICEL",
   "company": "MIC Electronics Limited",
-  "collected_at": "2026-11-30 10:33:25",
+  "collected_at": "2026-12-01 18:08:57",
   "directors": [
     {
       "name": "Mr. Rakshit  Mathur",
@@ -30,6 +30,48 @@
       "age": 31,
       "year_born": 1994,
       "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. L. V. Nagendra Babu",
+      "role": "Head of Operations",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. S. Venkateswara Rao",
+      "role": "General Manager of Finance & Accounts",
+      "age": 62,
+      "year_born": 1963,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. D. Ratna Kumar",
+      "role": "Head of Admin",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Govindappa  Gadaputi B.E, M.Tech",
+      "role": "Chief of Business Development & Marketing",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 600000
+    },
+    {
+      "name": "Mr. Manoj  Kumar",
+      "role": "Senior General Manager of Sales",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Borapureddi  Sridhar M.Tech.",
+      "role": "Chief Manager of Telecom Embedded Software",
+      "age": 60,
+      "year_born": 1965,
+      "total_pay": 890640
     }
   ]
 }

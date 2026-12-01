@@ -1,7 +1,7 @@
 {
   "ticker": "KRITI",
   "company": "Kriti Industries (India) Limited",
-  "collected_at": "2026-11-30 10:31:09",
+  "collected_at": "2026-12-01 18:06:33",
   "directors": [
     {
       "name": "Mr. Shiv Singh Mehta B.E., MBA",
@@ -29,6 +29,13 @@
       "role": "Chief Executive Officer",
       "age": 44,
       "year_born": 1981,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Hitesh Singh Parihar",
+      "role": "Company Secretary & Compliance Officer",
+      "age": 33,
+      "year_born": 1992,
       "total_pay": "N/A"
     }
   ]

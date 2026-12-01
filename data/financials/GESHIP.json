@@ -1,14 +1,14 @@
 {
   "ticker": "GESHIP",
-  "collected_at": "2026-11-30 10:24:50",
+  "collected_at": "2026-12-01 17:59:54",
   "company_info": {
     "name": "The Great Eastern Shipping Company Limited",
     "sector": "Industrials",
     "industry": "Marine Shipping",
-    "market_cap": 208890445824,
-    "current_price": 1559.9,
-    "pe_ratio": 5.028691,
-    "pb_ratio": 1.1735587,
+    "market_cap": 217916162048,
+    "current_price": 1627.3,
+    "pe_ratio": 5.2459702,
+    "pb_ratio": 1.2242657,
     "roe": 0.25966,
     "debt_to_equity": 4.399,
     "revenue": 67956199424,
@@ -16,6 +16,6 @@
     "eps": 310.2,
     "52_week_high": 1798.0,
     "52_week_low": 1057.1,
-    "dividend_yield": 3.71
+    "dividend_yield": 3.69
   }
 }

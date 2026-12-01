@@ -1,7 +1,7 @@
 {
   "ticker": "HEALTHX",
   "company": "Health X Platform Limited",
-  "collected_at": "2026-11-30 10:26:41",
+  "collected_at": "2026-12-01 18:01:51",
   "directors": [
     {
       "name": "Mr. Banwari Lal Mittal",
@@ -29,6 +29,13 @@
       "role": "Manager of Accounts",
       "age": 56,
       "year_born": 1969,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Vinay  Khaitan",
+      "role": "Chief Technology Officer of Sastasundar Healthbuddy Limited",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

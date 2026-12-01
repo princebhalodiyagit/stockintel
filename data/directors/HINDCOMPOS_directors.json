@@ -1,6 +1,49 @@
 {
   "ticker": "HINDCOMPOS",
   "company": "Hindustan Composites Limited",
-  "collected_at": "2026-11-30 10:26:58",
-  "directors": []
+  "collected_at": "2026-12-01 18:02:09",
+  "directors": [
+    {
+      "name": "Mr. Vinay Raj Sarin",
+      "role": "Chief Executive Officer",
+      "age": 77,
+      "year_born": 1948,
+      "total_pay": 90000
+    },
+    {
+      "name": "Mr. Sunil Kumar Jindal",
+      "role": "Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 3662000
+    },
+    {
+      "name": "Mr. Arvind  Purohit",
+      "role": "Company Secretary & Compliance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 2000000
+    },
+    {
+      "name": "Mr. Mohan  Parashar",
+      "role": "General Manager of Accounts",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Vijay  Jain",
+      "role": "Senior Manager of Corporate Affairs",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Varunn  Mody",
+      "role": "President of Treasury",
+      "age": 41,
+      "year_born": 1984,
+      "total_pay": 19246800
+    }
+  ]
 }

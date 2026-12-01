@@ -1,14 +1,14 @@
 {
   "ticker": "JINDRILL",
-  "collected_at": "2026-11-30 10:29:26",
+  "collected_at": "2026-12-01 18:04:42",
   "company_info": {
     "name": "Jindal Drilling & Industries Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Equipment & Services",
-    "market_cap": 15770067968,
-    "current_price": 544.15,
-    "pe_ratio": 12.6165085,
-    "pb_ratio": 0.8146092,
+    "market_cap": 15478806528,
+    "current_price": 534.1,
+    "pe_ratio": 12.383491,
+    "pb_ratio": 0.799564,
     "roe": 0.06701,
     "debt_to_equity": 2.598,
     "revenue": 10657773568,
@@ -16,6 +16,6 @@
     "eps": 43.13,
     "52_week_high": 704.4,
     "52_week_low": 440.1,
-    "dividend_yield": 0.2
+    "dividend_yield": 0.18
   }
 }

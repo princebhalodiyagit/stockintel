@@ -1,7 +1,7 @@
 {
   "ticker": "PNBHOUSING",
   "company": "PNB Housing Finance Limited",
-  "collected_at": "2026-11-30 10:37:09",
+  "collected_at": "2026-12-01 18:12:48",
   "directors": [
     {
       "name": "Mr. Ajai Kumar Shukla",
@@ -23,6 +23,13 @@
       "age": 54,
       "year_born": 1971,
       "total_pay": 8600000
+    },
+    {
+      "name": "Mr. Jatul  Anand",
+      "role": "COO & Executive Director",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     },
     {
       "name": "Mr. Santosh Kumar Singh",
@@ -53,22 +60,15 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Krishna  Kant",
-      "role": "Chief Compliance Officer",
+      "name": "Mr. Anshul  Dalela",
+      "role": "Chief of Operations & Customer Service",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Vikas  Rana",
-      "role": "Head of Construction Finance Business",
-      "age": 53,
-      "year_born": 1972,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Satish Kumar Singh",
-      "role": "Chief Business Officer of Affordable Business",
+      "name": "Mr. Krishna  Kant",
+      "role": "Chief Compliance Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

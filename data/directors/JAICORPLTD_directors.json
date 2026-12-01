@@ -1,7 +1,7 @@
 {
   "ticker": "JAICORPLTD",
   "company": "Jai Corp Limited",
-  "collected_at": "2026-11-30 10:29:09",
+  "collected_at": "2026-12-01 18:04:24",
   "directors": [
     {
       "name": "Mr. Gaurav Satyapal Jain B.Sc (Econ), B.Sc.(Comp)",
@@ -15,6 +15,13 @@
       "role": "Chief Financial Officer",
       "age": 41,
       "year_born": 1984,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Guru Maniam Vedkancherry B.Com., C.F.A.",
+      "role": "Chief Accounts Officer",
+      "age": 47,
+      "year_born": 1978,
       "total_pay": "N/A"
     },
     {

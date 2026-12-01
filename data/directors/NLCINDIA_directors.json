@@ -1,7 +1,7 @@
 {
   "ticker": "NLCINDIA",
   "company": "NLC India Limited",
-  "collected_at": "2026-11-30 10:35:19",
+  "collected_at": "2026-12-01 18:10:54",
   "directors": [
     {
       "name": "Dr. Prasanna Kumar Acharya",
@@ -11,11 +11,25 @@
       "total_pay": 6679283
     },
     {
+      "name": "Mr. Samir  Swarup",
+      "role": "Director of Human Resources & Power and Director",
+      "age": 57,
+      "year_born": 1968,
+      "total_pay": 11762153
+    },
+    {
       "name": "Dr. Suresh Chandra Suman",
       "role": "Director of Mines & Director",
       "age": 57,
       "year_born": 1968,
       "total_pay": 9272413
+    },
+    {
+      "name": "Mr. Rajesh Pratap Singh Sisodia",
+      "role": "Director of Planning & Projects and Director",
+      "age": 57,
+      "year_born": 1968,
+      "total_pay": 2293862
     },
     {
       "name": "Mr. Sushanta Kumar Panda",
@@ -55,20 +69,6 @@
     {
       "name": "Mr. S.  Harikrishnan",
       "role": "Chief General Manager of Mine-II",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. E.  Esaikkimuthu",
-      "role": "Chief General Manager of SPP / Tirunelveli",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. K.  Ganesan",
-      "role": "Chief General Manager of P&BD",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

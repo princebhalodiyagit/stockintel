@@ -1,14 +1,14 @@
 {
   "ticker": "EDELWEISS",
-  "collected_at": "2026-11-30 10:22:56",
+  "collected_at": "2026-12-01 17:57:57",
   "company_info": {
     "name": "Edelweiss Financial Services Limited",
     "sector": "Financial Services",
     "industry": "Financial Conglomerates",
-    "market_cap": 114465218560,
-    "current_price": 120.93,
-    "pe_ratio": 15.523748,
-    "pb_ratio": 2.0880961,
+    "market_cap": 115496943616,
+    "current_price": 122.02,
+    "pe_ratio": 15.6636715,
+    "pb_ratio": 2.1069171,
     "roe": 0.13225001,
     "debt_to_equity": 315.684,
     "revenue": 79175335936,
@@ -16,6 +16,6 @@
     "eps": 7.79,
     "52_week_high": 146.0,
     "52_week_low": 98.0,
-    "dividend_yield": 1.23
+    "dividend_yield": 1.24
   }
 }

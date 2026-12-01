@@ -1,8 +1,15 @@
 {
   "ticker": "CENTRUM",
   "company": "Centrum Capital Limited",
-  "collected_at": "2026-11-30 10:20:25",
+  "collected_at": "2026-12-01 17:55:20",
   "directors": [
+    {
+      "name": "Dr. Jaspal Singh Bindra",
+      "role": "Executive Chairman",
+      "age": 65,
+      "year_born": 1960,
+      "total_pay": 108207378
+    },
     {
       "name": "Mr. Chandir Gobind Gidwani",
       "role": "Founder & Chairman Emeritus",

@@ -1,14 +1,35 @@
 {
   "ticker": "PRAVEG",
   "company": "Praveg Limited",
-  "collected_at": "2026-11-30 10:37:33",
+  "collected_at": "2026-12-01 18:13:12",
   "directors": [
+    {
+      "name": "Dr. Vishnukumar Vitthaldas Patel C.A.",
+      "role": "MD & Chairman",
+      "age": 51,
+      "year_born": 1974,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Dharmendra Kumar Manilal Soni",
+      "role": "Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 2004000
+    },
     {
       "name": "Mr. Alpeshkumar Parshottambhai Patel",
       "role": "Executive Director of Operations & Executive Director",
       "age": 49,
       "year_born": 1976,
       "total_pay": 4800000
+    },
+    {
+      "name": "Mr. Himalay Amardas Dudharejiya",
+      "role": "Company Secretary & Compliance officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     }
   ]
 }

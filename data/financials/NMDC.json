@@ -1,14 +1,14 @@
 {
   "ticker": "NMDC",
-  "collected_at": "2026-11-30 10:35:19",
+  "collected_at": "2026-12-01 18:10:54",
   "company_info": {
     "name": "NMDC Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 611734650880,
-    "current_price": 69.58,
-    "pe_ratio": 8.2245865,
-    "pb_ratio": 1.6595116,
+    "market_cap": 600920686592,
+    "current_price": 68.35,
+    "pe_ratio": 8.079196,
+    "pb_ratio": 1.6301755,
     "roe": 0.21441,
     "debt_to_equity": 19.795,
     "revenue": 323873996800,
@@ -16,6 +16,6 @@
     "eps": 8.46,
     "52_week_high": 97.49,
     "52_week_low": 65.15,
-    "dividend_yield": 5.15
+    "dividend_yield": 5.03
   }
 }

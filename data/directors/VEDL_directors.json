@@ -1,7 +1,7 @@
 {
   "ticker": "VEDL",
   "company": "Vedanta Limited",
-  "collected_at": "2026-11-30 10:46:05",
+  "collected_at": "2026-12-01 18:21:58",
   "directors": [
     {
       "name": "Mr. Arun  Misra",
@@ -23,6 +23,55 @@
       "age": 50,
       "year_born": 1975,
       "total_pay": 2970000
+    },
+    {
+      "name": "Ms. Prerna  Halwasiya",
+      "role": "Deputy Head Investor Relations, Company Secretary & Compliance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 4635176
+    },
+    {
+      "name": "Ms. Sonal  Choithani",
+      "role": "Group Chief Brand & Communications Officer",
+      "age": 49,
+      "year_born": 1976,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Neha  Sharma",
+      "role": "Group Chief Human Resource Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Swapnil  Patil",
+      "role": "Head of Commodities Procurement- Pig Iron Business",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Manish  Gupta",
+      "role": "Head of Ports",
+      "age": 57,
+      "year_born": 1968,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Anup  Agarwal",
+      "role": "Chief Financial Officer of Aluminum Business",
+      "age": 52,
+      "year_born": 1973,
+      "total_pay": 18000000
+    },
+    {
+      "name": "Mr. Deodatta  Padgaonkar",
+      "role": "Senior VP of MAS & Risk Officer",
+      "age": 51,
+      "year_born": 1974,
+      "total_pay": "N/A"
     }
   ]
 }

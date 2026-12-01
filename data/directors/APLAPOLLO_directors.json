@@ -1,7 +1,7 @@
 {
   "ticker": "APLAPOLLO",
   "company": "APL Apollo Tubes Limited",
-  "collected_at": "2026-11-30 10:16:38",
+  "collected_at": "2026-12-01 17:51:30",
   "directors": [
     {
       "name": "Mr. Sanjay  Gupta",
@@ -32,15 +32,43 @@
       "total_pay": 6000000
     },
     {
-      "name": "Mr. Brajesh  Nahar",
-      "role": "Director & COO of ABPL",
+      "name": "Mr. Vinay  Gupta",
+      "role": "Executive Director",
+      "age": 49,
+      "year_born": 1976,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Deepak Kumar Goyal",
+      "role": "Whole-Time Director & Director of Operations",
+      "age": 47,
+      "year_born": 1978,
+      "total_pay": 35800000
+    },
+    {
+      "name": "Mr. Rahul  Gupta",
+      "role": "MD of Apollo Tricoat & Director",
+      "age": 26,
+      "year_born": 1999,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Vaibhaav  Sharma",
+      "role": "Chief Information Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Chetan  Chopra",
-      "role": "Chief Risk & Sustainability Officer",
+      "name": "Mr. Ravindra Kumar Tiwari",
+      "role": "Chief Sales & Marketing Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Anubhav  Gupta",
+      "role": "Chief Strategy Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

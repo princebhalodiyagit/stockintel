@@ -1,7 +1,7 @@
 {
   "ticker": "BBTC",
   "company": "The Bombay Burmah Trading Corporation Limited",
-  "collected_at": "2026-11-30 10:18:37",
+  "collected_at": "2026-12-01 17:53:32",
   "directors": [
     {
       "name": "Mr. Ness Nusli Wadia Esq.",
@@ -9,6 +9,27 @@
       "age": 54,
       "year_born": 1971,
       "total_pay": 74717000
+    },
+    {
+      "name": "Mr. Manoj  Agarwal",
+      "role": "Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Subhro  Mitra",
+      "role": "COO of Dental Products of India Division",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Vijay Aditya Raghavan",
+      "role": "Chief Operating Officer of Electromags Division",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     }
   ]
 }

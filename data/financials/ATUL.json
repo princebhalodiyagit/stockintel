@@ -1,14 +1,14 @@
 {
   "ticker": "ATUL",
-  "collected_at": "2026-11-30 10:17:34",
+  "collected_at": "2026-12-01 17:52:27",
   "company_info": {
     "name": "Atul Ltd",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 148441939968,
-    "current_price": 5057.0,
-    "pe_ratio": 19.055693,
-    "pb_ratio": 2.2616642,
+    "market_cap": 147472465920,
+    "current_price": 5025.0,
+    "pe_ratio": 18.935112,
+    "pb_ratio": 2.2473526,
     "roe": 0.12441,
     "debt_to_equity": 2.54,
     "revenue": 69686796288,
@@ -16,6 +16,6 @@
     "eps": 265.38,
     "52_week_high": 7180.0,
     "52_week_low": 4960.0,
-    "dividend_yield": 0.58
+    "dividend_yield": 0.59
   }
 }

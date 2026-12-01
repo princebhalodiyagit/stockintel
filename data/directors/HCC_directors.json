@@ -1,7 +1,7 @@
 {
   "ticker": "HCC",
   "company": "Hindustan Construction Company Limited",
-  "collected_at": "2026-11-30 10:26:32",
+  "collected_at": "2026-12-01 18:01:42",
   "directors": [
     {
       "name": "Mr. Arjun  Dhawan",
@@ -16,6 +16,62 @@
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": 14600000
+    },
+    {
+      "name": "Mr. Vivek  Singhal",
+      "role": "Chief Executive Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Santosh Kumar Rai",
+      "role": "Chief Operating Officer",
+      "age": 48,
+      "year_born": 1977,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Sanjay  Dave",
+      "role": "Operations Director",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Dayananda  Samuel",
+      "role": "Operations Director",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Praveen Hari Shettigar",
+      "role": "CTO & Head of Tendering",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Santosh  Kadam",
+      "role": "Investor Relations Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Siddhesh  Redkar",
+      "role": "VP of Legal & General Counsel",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Debashis  Dey",
+      "role": "Company Secretary & Compliance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "MAMATA",
   "company": "Mamata Machinery Limited",
-  "collected_at": "2026-11-30 10:32:28",
+  "collected_at": "2026-12-01 18:08:00",
   "directors": [
     {
       "name": "Mr. Mahendra Narsinhbhai Patel",
@@ -30,6 +30,13 @@
       "age": 71,
       "year_born": 1954,
       "total_pay": 32098000
+    },
+    {
+      "name": "Mr. Rajashekar  Venkat",
+      "role": "Group President & CEO",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     },
     {
       "name": "Mr. Kishan  Patel",
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Jignesh  Shah",
       "role": "IT Head",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Hemang  Mistry",
-      "role": "D & D Head",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

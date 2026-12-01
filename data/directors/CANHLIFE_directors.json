@@ -1,13 +1,20 @@
 {
   "ticker": "CANHLIFE",
   "company": "Canara HSBC Life Insurance Company Limited",
-  "collected_at": "2026-11-30 10:20:01",
+  "collected_at": "2026-12-01 17:54:55",
   "directors": [
     {
       "name": "Mr. Anuj Dayal Mathur B.Com., C.A., C.S.",
       "role": "CEO, MD & Whole-Time Director",
       "age": 54,
       "year_born": 1971,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Indu  Swaroop",
+      "role": "Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     },
     {
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Ritesh Kumar Rathod",
       "role": "Chief Strategy & Data Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Saurabh  Sahni",
-      "role": "Chief Internal Auditor",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

@@ -1,14 +1,14 @@
 {
   "ticker": "GRASIM",
-  "collected_at": "2026-11-30 10:25:43",
+  "collected_at": "2026-12-01 18:00:50",
   "company_info": {
     "name": "Grasim Industries Limited",
     "sector": "Basic Materials",
     "industry": "Building Materials",
-    "market_cap": 2196979187712,
-    "current_price": 3239.0,
-    "pe_ratio": 44.83045,
-    "pb_ratio": 2.053094,
+    "market_cap": 2139053359104,
+    "current_price": 3153.6,
+    "pe_ratio": 43.648445,
+    "pb_ratio": 1.9989618,
     "roe": 0.063779995,
     "debt_to_equity": 144.344,
     "revenue": 1942344564736,
@@ -16,6 +16,6 @@
     "eps": 72.25,
     "52_week_high": 3411.1,
     "52_week_low": 2502.5,
-    "dividend_yield": 0.32
+    "dividend_yield": 0.31
   }
 }

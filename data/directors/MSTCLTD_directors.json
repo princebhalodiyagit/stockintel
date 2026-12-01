@@ -1,8 +1,15 @@
 {
   "ticker": "MSTCLTD",
   "company": "Mstc Limited",
-  "collected_at": "2026-11-30 10:34:02",
+  "collected_at": "2026-12-01 18:09:35",
   "directors": [
+    {
+      "name": "Mr. Manobendra  Ghoshal",
+      "role": "Chairman, MD & Director of Commercial (Additional Charge)",
+      "age": 57,
+      "year_born": 1968,
+      "total_pay": 12159000
+    },
     {
       "name": "Mr. Subrata  Sarkar",
       "role": "CFO, Director of Finance & Whole Time Director",
@@ -16,6 +23,55 @@
       "age": 50,
       "year_born": 1975,
       "total_pay": 6470000
+    },
+    {
+      "name": "Mr. Sanjib  Poddar",
+      "role": "General Manager of Operations",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Suchit Kumar Barnwal",
+      "role": "General Manager of Finance & Accounts",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Renuka  Verma",
+      "role": "Chief General Manager of Personnel & Administration",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Surya  Kant",
+      "role": "GM of Corporate Planning, Corporate Communications & Official Language",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Manidipa  Bose",
+      "role": "Deputy General Manager of Marketing",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Debasis  Ghosal",
+      "role": "Head of Department of Law",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Satish  Kumar",
+      "role": "Chief Vigilance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     }
   ]
 }

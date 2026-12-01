@@ -1,14 +1,14 @@
 {
   "ticker": "FCL",
-  "collected_at": "2026-11-30 10:23:57",
+  "collected_at": "2026-12-01 17:58:59",
   "company_info": {
     "name": "Fineotex Chemical Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 55767945216,
-    "current_price": 47.89,
-    "pe_ratio": 33.256943,
-    "pb_ratio": 4.411792,
+    "market_cap": 55267209216,
+    "current_price": 47.46,
+    "pe_ratio": 32.958332,
+    "pb_ratio": 4.372179,
     "roe": 0.18153,
     "debt_to_equity": 0.68,
     "revenue": 12617288704,
@@ -16,6 +16,6 @@
     "eps": 1.44,
     "52_week_high": 62.4,
     "52_week_low": 19.1,
-    "dividend_yield": 0.12
+    "dividend_yield": 0.1
   }
 }

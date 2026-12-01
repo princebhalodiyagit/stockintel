@@ -1,6 +1,21 @@
 {
   "ticker": "INDRAMEDCO",
   "company": "Indraprastha Medical Corporation Limited",
-  "collected_at": "2026-11-30 10:28:20",
-  "directors": []
+  "collected_at": "2026-12-01 18:03:34",
+  "directors": [
+    {
+      "name": "Mr. Chander Prakash Tyagi",
+      "role": "Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Priya  Ranjan",
+      "role": "Company Secretary, Compliance Officer and AVP of Corporate Affairs & Legal",
+      "age": 54,
+      "year_born": 1971,
+      "total_pay": "N/A"
+    }
+  ]
 }

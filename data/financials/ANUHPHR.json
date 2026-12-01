@@ -1,14 +1,14 @@
 {
   "ticker": "ANUHPHR",
-  "collected_at": "2026-11-30 10:16:32",
+  "collected_at": "2026-12-01 17:51:23",
   "company_info": {
     "name": "Anuh Pharma Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 8196318720,
-    "current_price": 81.78,
-    "pe_ratio": 17.144653,
-    "pb_ratio": 2.274826,
+    "market_cap": 8168256000,
+    "current_price": 81.5,
+    "pe_ratio": 17.085955,
+    "pb_ratio": 2.2670374,
     "roe": 0.1391,
     "debt_to_equity": 5.411,
     "revenue": 7783471104,
@@ -16,6 +16,6 @@
     "eps": 4.77,
     "52_week_high": 99.5,
     "52_week_low": 67.0,
-    "dividend_yield": 1.9
+    "dividend_yield": 1.83
   }
 }

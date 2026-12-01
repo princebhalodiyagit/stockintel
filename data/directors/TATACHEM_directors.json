@@ -1,7 +1,7 @@
 {
   "ticker": "TATACHEM",
   "company": "Tata Chemicals Limited",
-  "collected_at": "2026-11-30 10:43:43",
+  "collected_at": "2026-12-01 18:19:35",
   "directors": [
     {
       "name": "Mr. Ramakrishnan  Mukundan B.E.(Elec), MBA",
@@ -16,6 +16,13 @@
       "age": 53,
       "year_born": 1972,
       "total_pay": 38470314
+    },
+    {
+      "name": "Mr. Jeraz E. Mahernosh",
+      "role": "Company Secretary & Compliance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 4761361
     },
     {
       "name": "Mr. C. R. Sriniwas",
@@ -64,13 +71,6 @@
       "role": "Chief Strategy & Projects Officer",
       "age": "N/A",
       "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Dr. Gyanendra  Shukla B.S., Ph.D.",
-      "role": "MD & CEO of Rallis",
-      "age": 59,
-      "year_born": 1966,
       "total_pay": "N/A"
     }
   ]

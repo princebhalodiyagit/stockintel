@@ -1,7 +1,7 @@
 {
   "ticker": "QUICKHEAL",
   "company": "Quick Heal Technologies Limited",
-  "collected_at": "2026-11-30 10:38:05",
+  "collected_at": "2026-12-01 18:13:45",
   "directors": [
     {
       "name": "Dr. Kailash Sahebrao Katkar",
@@ -64,6 +64,13 @@
       "role": "Head of Retail Sales",
       "age": 48,
       "year_born": 1977,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Netra  Deshpande",
+      "role": "Head of Engineering",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

@@ -1,14 +1,14 @@
 {
   "ticker": "CEMPRO",
-  "collected_at": "2026-11-30 10:20:21",
+  "collected_at": "2026-12-01 17:55:16",
   "company_info": {
     "name": "Cemindia Projects Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 243678068736,
-    "current_price": 1321.3,
-    "pe_ratio": 36.349384,
-    "pb_ratio": 8.667559,
+    "market_cap": 242903482368,
+    "current_price": 1317.1,
+    "pe_ratio": 36.233837,
+    "pb_ratio": 8.640007,
     "roe": 0.26732,
     "debt_to_equity": 35.173,
     "revenue": 107585396736,
@@ -16,6 +16,6 @@
     "eps": 36.35,
     "52_week_high": 1649.2,
     "52_week_low": 503.3,
-    "dividend_yield": 0.21
+    "dividend_yield": 0.23
   }
 }

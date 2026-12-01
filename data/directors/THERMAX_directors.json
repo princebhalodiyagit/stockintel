@@ -1,7 +1,7 @@
 {
   "ticker": "THERMAX",
   "company": "Thermax Limited",
-  "collected_at": "2026-11-30 10:44:27",
+  "collected_at": "2026-12-01 18:20:17",
   "directors": [
     {
       "name": "Mr. Ashish  Bhandari",
@@ -27,6 +27,13 @@
     {
       "name": "Dr. Amit  Sethi",
       "role": "Executive VP and Chief Digital & Information Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Sangeet Kaur Hunjan",
+      "role": "Company Secretary & Compliance Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Arun  Unni",
       "role": "Executive VP and Business Head of New Energy & Head of Strategy",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Tushar  Dahale",
-      "role": "Chief Internal Auditor",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

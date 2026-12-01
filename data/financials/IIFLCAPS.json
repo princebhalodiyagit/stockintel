@@ -1,14 +1,14 @@
 {
   "ticker": "IIFLCAPS",
-  "collected_at": "2026-11-30 10:27:47",
+  "collected_at": "2026-12-01 18:03:01",
   "company_info": {
     "name": "IIFL Capital Services Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 130305933312,
-    "current_price": 349.65,
-    "pe_ratio": 18.788284,
-    "pb_ratio": 3.1479013,
+    "market_cap": 129243807744,
+    "current_price": 346.8,
+    "pe_ratio": 18.635141,
+    "pb_ratio": 3.1222427,
     "roe": 0.19534999,
     "debt_to_equity": 64.906,
     "revenue": 24874973184,
@@ -16,6 +16,6 @@
     "eps": 18.61,
     "52_week_high": 411.3,
     "52_week_low": 240.4,
-    "dividend_yield": 0.87
+    "dividend_yield": 0.86
   }
 }

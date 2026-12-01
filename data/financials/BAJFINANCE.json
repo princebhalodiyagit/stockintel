@@ -1,14 +1,14 @@
 {
   "ticker": "BAJFINANCE",
-  "collected_at": "2026-11-30 10:18:12",
+  "collected_at": "2026-12-01 17:53:07",
   "company_info": {
     "name": "Bajaj Finance Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 6955692720128,
-    "current_price": 1097.45,
-    "pe_ratio": 31.554054,
-    "pb_ratio": 5.543965,
+    "market_cap": 6883122348032,
+    "current_price": 1086.0,
+    "pe_ratio": 31.224842,
+    "pb_ratio": 5.486123,
     "roe": 0.19026,
     "debt_to_equity": 342.416,
     "revenue": 495866609664,
@@ -16,6 +16,6 @@
     "eps": 34.78,
     "52_week_high": 1176.4,
     "52_week_low": 787.9,
-    "dividend_yield": 0.5
+    "dividend_yield": 0.49
   }
 }

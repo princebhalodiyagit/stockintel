@@ -1,14 +1,14 @@
 {
   "ticker": "POWERGRID",
-  "collected_at": "2026-11-30 10:37:21",
+  "collected_at": "2026-12-01 18:13:00",
   "company_info": {
     "name": "Power Grid Corporation of India Limited",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Electric",
-    "market_cap": 2601843949568,
-    "current_price": 279.75,
-    "pe_ratio": 16.059128,
-    "pb_ratio": 2.4355314,
+    "market_cap": 2525578919936,
+    "current_price": 271.55,
+    "pe_ratio": 15.588404,
+    "pb_ratio": 2.3641412,
     "roe": 0.15749,
     "debt_to_equity": 145.802,
     "revenue": 473736413184,
@@ -16,6 +16,6 @@
     "eps": 17.42,
     "52_week_high": 324.95,
     "52_week_low": 242.3,
-    "dividend_yield": 4.47
+    "dividend_yield": 4.29
   }
 }

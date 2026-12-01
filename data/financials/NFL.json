@@ -1,14 +1,14 @@
 {
   "ticker": "NFL",
-  "collected_at": "2026-11-30 10:34:56",
+  "collected_at": "2026-12-01 18:10:31",
   "company_info": {
     "name": "National Fertilizers Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 31789481984,
-    "current_price": 64.8,
-    "pe_ratio": 7.6686397,
-    "pb_ratio": 1.1354676,
+    "market_cap": 31794384896,
+    "current_price": 64.81,
+    "pe_ratio": 7.669822,
+    "pb_ratio": 1.1356428,
     "roe": 0.14840001,
     "debt_to_equity": 156.918,
     "revenue": 215440392192,
@@ -16,6 +16,6 @@
     "eps": 8.45,
     "52_week_high": 94.2,
     "52_week_low": 56.01,
-    "dividend_yield": 1.62
+    "dividend_yield": 1.6
   }
 }

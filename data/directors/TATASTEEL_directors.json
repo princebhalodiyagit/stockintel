@@ -1,7 +1,7 @@
 {
   "ticker": "TATASTEEL",
   "company": "Tata Steel Limited",
-  "collected_at": "2026-11-30 10:43:49",
+  "collected_at": "2026-12-01 18:19:41",
   "directors": [
     {
       "name": "Mr. Thachat Viswanath Narendran",
@@ -9,6 +9,13 @@
       "age": 60,
       "year_born": 1965,
       "total_pay": 206607000
+    },
+    {
+      "name": "Mr. Koushik  Chatterjee B.Com. (Hons), F.C.A.",
+      "role": "CFO & Executive Director",
+      "age": 57,
+      "year_born": 1968,
+      "total_pay": 163867000
     },
     {
       "name": "Mr. Parvatheesam  Kanchinadham",
@@ -25,10 +32,45 @@
       "total_pay": "N/A"
     },
     {
+      "name": "Mr. Subodh  Pandey",
+      "role": "Vice President of Technology, R&D, NMB and Graphene",
+      "age": 55,
+      "year_born": 1970,
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Manish  Garg",
       "role": "Chief Information Officer",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Sarvesh  Kumar",
+      "role": "Chief of Corporate Communication",
+      "age": 57,
+      "year_born": 1968,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Siddharth  Mishra",
+      "role": "Chief of Marketing & Sales",
+      "age": 55,
+      "year_born": 1970,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Atrayee Sarkar Sanyal",
+      "role": "Chief People Officer",
+      "age": 55,
+      "year_born": 1970,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Subramaniam  Hariharan",
+      "role": "Chief of 3MT Expansion Project",
+      "age": 71,
+      "year_born": 1954,
       "total_pay": "N/A"
     }
   ]

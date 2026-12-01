@@ -1,14 +1,14 @@
 {
   "ticker": "BANKBARODA",
-  "collected_at": "2026-11-30 10:18:26",
+  "collected_at": "2026-12-01 17:53:21",
   "company_info": {
     "name": "Bank of Baroda Limited",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 1463495557120,
-    "current_price": 283.0,
-    "pe_ratio": 7.4025636,
-    "pb_ratio": 0.8372063,
+    "market_cap": 1435053064192,
+    "current_price": 277.5,
+    "pe_ratio": 7.2586975,
+    "pb_ratio": 0.8209355,
     "roe": 0.11885,
     "debt_to_equity": "N/A",
     "revenue": 695692951552,
@@ -16,6 +16,6 @@
     "eps": 38.23,
     "52_week_high": 325.5,
     "52_week_low": 223.82,
-    "dividend_yield": 3.09
+    "dividend_yield": 3.0
   }
 }

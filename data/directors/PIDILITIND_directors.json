@@ -1,7 +1,7 @@
 {
   "ticker": "PIDILITIND",
   "company": "Pidilite Industries Limited",
-  "collected_at": "2026-11-30 10:36:53",
+  "collected_at": "2026-12-01 18:12:31",
   "directors": [
     {
       "name": "Mr. Madhukar Balvantray Parekh",
@@ -44,6 +44,34 @@
       "age": 60,
       "year_born": 1965,
       "total_pay": 17500000
+    },
+    {
+      "name": "Mr. Sandeep  Tanwani",
+      "role": "Chief Marketing Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Sanjay  Bahadur B.E. (Civil)",
+      "role": "Chief Strategy & Business Development Officer of Construction Chemicals",
+      "age": 63,
+      "year_born": 1962,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Yogesh  Anand BE, CA, MBA",
+      "role": "Chief Business Officer of International Operations",
+      "age": 54,
+      "year_born": 1971,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Rahul Kumar Sinha",
+      "role": "Chief Business Officer of Consumer Products",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "JASH",
-  "collected_at": "2026-11-30 10:29:13",
+  "collected_at": "2026-12-01 18:04:29",
   "company_info": {
     "name": "Jash Engineering Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 33587462144,
-    "current_price": 531.5,
-    "pe_ratio": 37.32444,
-    "pb_ratio": 6.1756363,
+    "market_cap": 33555865600,
+    "current_price": 531.0,
+    "pe_ratio": 37.289326,
+    "pb_ratio": 6.169827,
     "roe": 0.17977,
     "debt_to_equity": 17.673,
     "revenue": 7934290944,
@@ -16,6 +16,6 @@
     "eps": 14.24,
     "52_week_high": 619.4,
     "52_week_low": 327.1,
-    "dividend_yield": 0.31
+    "dividend_yield": 0.3
   }
 }

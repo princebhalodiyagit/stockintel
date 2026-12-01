@@ -1,14 +1,14 @@
 {
   "ticker": "ENRIN",
-  "collected_at": "2026-11-30 10:23:29",
+  "collected_at": "2026-12-01 17:58:30",
   "company_info": {
     "name": "Siemens Energy India Limited",
     "sector": "Utilities",
     "industry": "Utilities - Renewable",
-    "market_cap": 1186629156864,
-    "current_price": 3332.1,
-    "pe_ratio": 66.62868,
-    "pb_ratio": 19.86716,
+    "market_cap": 1172313079808,
+    "current_price": 3291.9,
+    "pe_ratio": 65.82484,
+    "pb_ratio": 19.627472,
     "roe": 0.344,
     "debt_to_equity": 4.621,
     "revenue": 102431997952,
@@ -16,6 +16,6 @@
     "eps": 50.01,
     "52_week_high": 3968.0,
     "52_week_low": 2115.0,
-    "dividend_yield": 0.13
+    "dividend_yield": 0.12
   }
 }

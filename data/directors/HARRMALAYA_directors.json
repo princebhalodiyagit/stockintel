@@ -1,8 +1,22 @@
 {
   "ticker": "HARRMALAYA",
   "company": "Harrisons  Malayalam Limited",
-  "collected_at": "2026-11-30 10:26:25",
+  "collected_at": "2026-12-01 18:01:34",
   "directors": [
+    {
+      "name": "Mr. Cherian Manamel George",
+      "role": "Whole-Time Director",
+      "age": 56,
+      "year_born": 1969,
+      "total_pay": 11406527
+    },
+    {
+      "name": "Mr. Santosh  Kumar",
+      "role": "Whole Time Director",
+      "age": 58,
+      "year_born": 1967,
+      "total_pay": 7806960
+    },
     {
       "name": "Mr. Sajish  George",
       "role": "Chief Financial Officer",

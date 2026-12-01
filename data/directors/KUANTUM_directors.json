@@ -1,7 +1,7 @@
 {
   "ticker": "KUANTUM",
   "company": "Kuantum Papers Limited",
-  "collected_at": "2026-11-30 10:31:22",
+  "collected_at": "2026-12-01 18:06:48",
   "directors": [
     {
       "name": "Mr. Jagesh Kumar Khaitan",
@@ -9,6 +9,13 @@
       "age": 80,
       "year_born": 1945,
       "total_pay": 20107478
+    },
+    {
+      "name": "Mr. Pavan Jageshkumar Khaitan",
+      "role": "MD, CEO & Vice Chairman",
+      "age": 57,
+      "year_born": 1968,
+      "total_pay": 75006029
     },
     {
       "name": "Mr. Vikram Kumar Khaitan",
@@ -30,6 +37,34 @@
       "age": 53,
       "year_born": 1972,
       "total_pay": 10223501
+    },
+    {
+      "name": "Mr. Pranav Avinash Chitre",
+      "role": "Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ajesh  Gupta",
+      "role": "Associate Vice President of Administration",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Sanjay  Khosla",
+      "role": "Chief Marketing Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Prachi  Sharma",
+      "role": "Chief Strategy Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     }
   ]
 }

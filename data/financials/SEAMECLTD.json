@@ -1,14 +1,14 @@
 {
   "ticker": "SEAMECLTD",
-  "collected_at": "2026-11-30 10:40:30",
+  "collected_at": "2026-12-01 18:16:17",
   "company_info": {
     "name": "Seamec Limited",
     "sector": "Industrials",
     "industry": "Marine Shipping",
-    "market_cap": 38304194560,
-    "current_price": 1501.3,
-    "pe_ratio": 11.4063225,
-    "pb_ratio": 2.6650786,
+    "market_cap": 37768400896,
+    "current_price": 1480.3,
+    "pe_ratio": 11.246772,
+    "pb_ratio": 2.6277997,
     "roe": 0.26693,
     "debt_to_equity": 12.266,
     "revenue": 11391723520,
@@ -16,6 +16,6 @@
     "eps": 131.62,
     "52_week_high": 1849.0,
     "52_week_low": 949.05,
-    "dividend_yield": 0.14
+    "dividend_yield": 0.13
   }
 }

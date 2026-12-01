@@ -1,14 +1,14 @@
 {
   "ticker": "ICICIBANK",
-  "collected_at": "2026-11-30 10:27:28",
+  "collected_at": "2026-12-01 18:02:40",
   "company_info": {
     "name": "ICICI Bank Limited",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 12108339085312,
-    "current_price": 1685.1,
-    "pe_ratio": 20.693848,
-    "pb_ratio": 3.0965343,
+    "market_cap": 11827384680448,
+    "current_price": 1646.0,
+    "pe_ratio": 20.21368,
+    "pb_ratio": 3.0246842,
     "roe": 0.1649,
     "debt_to_equity": "N/A",
     "revenue": 2121214853120,
@@ -16,6 +16,6 @@
     "eps": 81.43,
     "52_week_high": 1685.1,
     "52_week_low": 1187.6,
-    "dividend_yield": 0.75
+    "dividend_yield": 0.71
   }
 }
