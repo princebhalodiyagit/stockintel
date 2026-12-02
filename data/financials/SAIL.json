@@ -1,14 +1,14 @@
 {
   "ticker": "SAIL",
-  "collected_at": "2026-12-01 18:15:30",
+  "collected_at": "2026-12-02 23:32:13",
   "company_info": {
     "name": "Steel Authority of India Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 663155834880,
-    "current_price": 160.55,
-    "pe_ratio": 11.831245,
-    "pb_ratio": 1.0601909,
+    "market_cap": 667699380224,
+    "current_price": 161.65,
+    "pe_ratio": 11.912307,
+    "pb_ratio": 1.0674547,
     "roe": 0.09278,
     "debt_to_equity": 50.327,
     "revenue": 1164281249792,
@@ -16,6 +16,6 @@
     "eps": 13.57,
     "52_week_high": 209.7,
     "52_week_low": 124.0,
-    "dividend_yield": 1.45
+    "dividend_yield": 1.46
   }
 }

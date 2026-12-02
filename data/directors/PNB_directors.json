@@ -1,7 +1,7 @@
 {
   "ticker": "PNB",
   "company": "Punjab National Bank",
-  "collected_at": "2026-12-01 18:12:46",
+  "collected_at": "2026-12-02 23:29:18",
   "directors": [
     {
       "name": "Mr. Ashok  Chandra",
@@ -39,6 +39,13 @@
       "total_pay": "N/A"
     },
     {
+      "name": "Mr. Ashish Anil Karmarkar",
+      "role": "General Manager of General Services Administration Division, Head Office",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Bikramjit  Shom",
       "role": "Company Secretary & Compliance Officer",
       "age": "N/A",
@@ -64,13 +71,6 @@
       "role": "Chief General Manager",
       "age": "N/A",
       "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Vishesh Kumar Srivastava F.R.M., M.Sc.",
-      "role": "Chief General Manager",
-      "age": 59,
-      "year_born": 1966,
       "total_pay": "N/A"
     }
   ]

@@ -1,14 +1,14 @@
 {
   "ticker": "PNBGILTS",
-  "collected_at": "2026-12-01 18:12:47",
+  "collected_at": "2026-12-02 23:29:19",
   "company_info": {
     "name": "PNB Gilts Ltd.",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 14337807360,
-    "current_price": 79.65,
-    "pe_ratio": 7.450889,
-    "pb_ratio": 0.79716164,
+    "market_cap": 14085792768,
+    "current_price": 78.25,
+    "pe_ratio": 7.3199253,
+    "pb_ratio": 0.78315,
     "roe": 0.11184,
     "debt_to_equity": 1382.497,
     "revenue": 3898706944,
@@ -16,6 +16,6 @@
     "eps": 10.69,
     "52_week_high": 99.8,
     "52_week_low": 58.6,
-    "dividend_yield": 2.47
+    "dividend_yield": 2.51
   }
 }

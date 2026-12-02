@@ -1,14 +1,14 @@
 {
   "ticker": "IIFL",
-  "collected_at": "2026-12-01 18:03:00",
+  "collected_at": "2026-12-02 23:19:00",
   "company_info": {
     "name": "IIFL Finance Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 243651559424,
-    "current_price": 570.6,
-    "pe_ratio": 9.797389,
-    "pb_ratio": 1.5743077,
+    "market_cap": 236307021824,
+    "current_price": 553.4,
+    "pe_ratio": 9.502061,
+    "pb_ratio": 1.5268524,
     "roe": 0.16597,
     "debt_to_equity": 490.049,
     "revenue": 95475499008,
@@ -16,6 +16,6 @@
     "eps": 58.24,
     "52_week_high": 705.0,
     "52_week_low": 409.1,
-    "dividend_yield": 0.69
+    "dividend_yield": 0.7
   }
 }

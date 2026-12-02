@@ -1,14 +1,14 @@
 {
   "ticker": "VEDL",
-  "collected_at": "2026-12-01 18:21:58",
+  "collected_at": "2026-12-02 23:39:16",
   "company_info": {
     "name": "Vedanta Limited",
     "sector": "Basic Materials",
     "industry": "Other Industrial Metals & Mining",
-    "market_cap": 950897344512,
-    "current_price": 243.52,
-    "pe_ratio": 8.541564,
-    "pb_ratio": 7.449601,
+    "market_cap": 932857118720,
+    "current_price": 238.9,
+    "pe_ratio": 8.379516,
+    "pb_ratio": 7.308269,
     "roe": 0.48202,
     "debt_to_equity": 134.123,
     "revenue": 941729972224,
@@ -16,6 +16,6 @@
     "eps": 28.51,
     "52_week_high": 795.0,
     "52_week_low": 221.6,
-    "dividend_yield": 6.58
+    "dividend_yield": 6.57
   }
 }

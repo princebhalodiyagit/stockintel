@@ -1,14 +1,14 @@
 {
   "ticker": "JSWENERGY",
-  "collected_at": "2026-12-01 18:05:03",
+  "collected_at": "2026-12-02 23:21:12",
   "company_info": {
     "name": "JSW Energy Limited",
     "sector": "Utilities",
     "industry": "Utilities - Independent Power Producers",
-    "market_cap": 926129258496,
-    "current_price": 505.25,
-    "pe_ratio": 39.783466,
-    "pb_ratio": 2.5197868,
+    "market_cap": 911923412992,
+    "current_price": 497.5,
+    "pe_ratio": 39.17323,
+    "pb_ratio": 2.4811358,
     "roe": 0.07776,
     "debt_to_equity": 207.431,
     "revenue": 201559392256,
@@ -16,6 +16,6 @@
     "eps": 12.7,
     "52_week_high": 617.35,
     "52_week_low": 427.75,
-    "dividend_yield": 0.42
+    "dividend_yield": 0.4
   }
 }

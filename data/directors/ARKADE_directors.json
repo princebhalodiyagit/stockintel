@@ -1,7 +1,7 @@
 {
   "ticker": "ARKADE",
   "company": "Arkade Developers Limited",
-  "collected_at": "2026-12-01 17:51:49",
+  "collected_at": "2026-12-02 23:06:56",
   "directors": [
     {
       "name": "Mr. Amit Mangilal Jain",
@@ -18,13 +18,6 @@
       "total_pay": 4118000
     },
     {
-      "name": "Ms. Sheetal Haresh Solani",
-      "role": "Company Secretary & Compliance Officer (Leave of Absence)",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": 1131000
-    },
-    {
       "name": "Mr. Sandeep Ummedmal Jain",
       "role": "Whole Time Director",
       "age": 40,
@@ -37,6 +30,13 @@
       "age": 33,
       "year_born": 1992,
       "total_pay": 10000000
+    },
+    {
+      "name": "Ms. Sheetal Haresh Solani",
+      "role": "Company Secretary & Compliance Officer (Leave of Absence)",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 1131000
     },
     {
       "name": "Mr. Amol Vasudev Desai",
@@ -53,15 +53,15 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Krunal R. Bhuta",
-      "role": "Head of Business Development",
+      "name": "Ms. Maria S. John",
+      "role": "Interim Company Secretary & Compliance Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
     },
     {
-      "name": "Ms. Maria S. John",
-      "role": "Interim Company Secretary & Compliance Officer",
+      "name": "Mr. Krunal R. Bhuta",
+      "role": "Head of Business Development",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

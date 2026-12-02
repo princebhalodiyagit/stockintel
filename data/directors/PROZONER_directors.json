@@ -1,7 +1,7 @@
 {
   "ticker": "PROZONER",
   "company": "Prozone Realty Limited",
-  "collected_at": "2026-12-01 18:13:26",
+  "collected_at": "2026-12-02 23:30:01",
   "directors": [
     {
       "name": "Mr. Bipin Ram Gurnani",
@@ -22,6 +22,13 @@
       "role": "Co-Founder & Non-Executive Director",
       "age": 54,
       "year_born": 1971,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Shakuntala S. Shetty",
+      "role": "Finance Controller",
+      "age": 46,
+      "year_born": 1979,
       "total_pay": "N/A"
     },
     {
@@ -50,13 +57,6 @@
       "role": "Head of Asset Management",
       "age": 31,
       "year_born": 1994,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Ms. Shakuntala S. Shetty",
-      "role": "Finance Controller",
-      "age": 46,
-      "year_born": 1979,
       "total_pay": "N/A"
     }
   ]

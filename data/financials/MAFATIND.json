@@ -1,14 +1,14 @@
 {
   "ticker": "MAFATIND",
-  "collected_at": "2026-12-01 18:07:46",
+  "collected_at": "2026-12-02 23:24:00",
   "company_info": {
     "name": "Mafatlal Industries Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 9284375552,
-    "current_price": 128.63,
-    "pe_ratio": 19.698315,
-    "pb_ratio": 1.1228472,
+    "market_cap": 9103206400,
+    "current_price": 126.12,
+    "pe_ratio": 19.313936,
+    "pb_ratio": 1.1009367,
     "roe": 0.0582,
     "debt_to_equity": 10.331,
     "revenue": 33383499776,
@@ -16,6 +16,6 @@
     "eps": 6.53,
     "52_week_high": 157.77,
     "52_week_low": 99.1,
-    "dividend_yield": 1.6
+    "dividend_yield": 1.55
   }
 }

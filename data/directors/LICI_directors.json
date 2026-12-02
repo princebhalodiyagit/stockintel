@@ -1,7 +1,7 @@
 {
   "ticker": "LICI",
   "company": "Life Insurance Corporation Of India",
-  "collected_at": "2026-12-01 18:07:16",
+  "collected_at": "2026-12-02 23:23:28",
   "directors": [
     {
       "name": "Mr. Doraiswamy  Ramchandran",
@@ -23,6 +23,13 @@
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": 2886000
+    },
+    {
+      "name": "Ms. Sonija M. S.",
+      "role": "Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     },
     {
       "name": "Mr. Arindam Das Gupta",
@@ -64,13 +71,6 @@
       "role": "Chief Digital Officer",
       "age": 52,
       "year_born": 1973,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Ms. Richaa  Kapoor",
-      "role": "Chief Operating Officer of LIC Cards Services Limited",
-      "age": "N/A",
-      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

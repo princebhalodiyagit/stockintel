@@ -1,14 +1,14 @@
 {
   "ticker": "DELTACORP",
-  "collected_at": "2026-12-01 17:57:02",
+  "collected_at": "2026-12-02 23:12:42",
   "company_info": {
     "name": "Delta Corp Limited",
     "sector": "Consumer Cyclical",
     "industry": "Resorts & Casinos",
-    "market_cap": 21453821952,
-    "current_price": 80.12,
+    "market_cap": 20318470144,
+    "current_price": 75.88,
     "pe_ratio": "N/A",
-    "pb_ratio": 1.1169821,
+    "pb_ratio": 1.0578706,
     "roe": -0.13731,
     "debt_to_equity": 4.333,
     "revenue": 6494199808,
@@ -16,6 +16,6 @@
     "eps": -10.77,
     "52_week_high": 88.6,
     "52_week_low": 48.3,
-    "dividend_yield": 0.58
+    "dividend_yield": 0.62
   }
 }
