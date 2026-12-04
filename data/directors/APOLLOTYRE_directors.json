@@ -1,7 +1,7 @@
 {
   "ticker": "APOLLOTYRE",
   "company": "Apollo Tyres Limited",
-  "collected_at": "2026-12-02 23:06:41",
+  "collected_at": "2026-12-04 02:21:46",
   "directors": [
     {
       "name": "Mr. Onkar Singh Kanwar B Sc",
@@ -46,6 +46,13 @@
       "total_pay": "N/A"
     },
     {
+      "name": "Mr. Himanshu  Sharma",
+      "role": "Head of Investor Relations",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
       "name": "Ms. Ramaswami  Mahalakshmi",
       "role": "Chief Human Resources Officer",
       "age": "N/A",
@@ -64,13 +71,6 @@
       "role": "Unit Head of Limda Plant",
       "age": 59,
       "year_born": 1966,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Benoit  Rivallant",
-      "role": "Chief Commercial Officer",
-      "age": "N/A",
-      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

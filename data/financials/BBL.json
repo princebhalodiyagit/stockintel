@@ -1,14 +1,14 @@
 {
   "ticker": "BBL",
-  "collected_at": "2026-12-02 23:08:46",
+  "collected_at": "2026-12-04 02:24:18",
   "company_info": {
     "name": "Bharat Bijlee Limited",
     "sector": "Industrials",
     "industry": "Electrical Equipment & Parts",
-    "market_cap": 29434456064,
-    "current_price": 2604.1,
-    "pe_ratio": 22.703575,
-    "pb_ratio": 1.272594,
+    "market_cap": 29279600640,
+    "current_price": 2590.4,
+    "pe_ratio": 22.584133,
+    "pb_ratio": 1.2658988,
     "roe": 0.05752,
     "debt_to_equity": 17.377,
     "revenue": 26187900928,
@@ -16,6 +16,6 @@
     "eps": 114.7,
     "52_week_high": 3270.0,
     "52_week_low": 2009.0,
-    "dividend_yield": 1.36
+    "dividend_yield": 1.34
   }
 }

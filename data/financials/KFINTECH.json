@@ -1,14 +1,14 @@
 {
   "ticker": "KFINTECH",
-  "collected_at": "2026-12-02 23:22:00",
+  "collected_at": "2026-12-04 02:40:15",
   "company_info": {
     "name": "KFin Technologies Limited",
     "sector": "Technology",
     "industry": "Software - Application",
-    "market_cap": 165301239808,
-    "current_price": 956.0,
-    "pe_ratio": 47.585865,
-    "pb_ratio": 10.182562,
+    "market_cap": 165292605440,
+    "current_price": 955.95,
+    "pe_ratio": 47.583374,
+    "pb_ratio": 10.182029,
     "roe": 0.22589001,
     "debt_to_equity": 4.632,
     "revenue": 14927850496,
@@ -16,6 +16,6 @@
     "eps": 20.09,
     "52_week_high": 1115.8,
     "52_week_low": 784.0,
-    "dividend_yield": 1.23
+    "dividend_yield": 1.26
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "NBCC",
-  "collected_at": "2026-12-02 23:26:33",
+  "collected_at": "2026-12-04 02:45:40",
   "company_info": {
     "name": "NBCC (India) Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 201689989120,
-    "current_price": 74.7,
-    "pe_ratio": 25.408161,
-    "pb_ratio": 6.3101873,
+    "market_cap": 201419997184,
+    "current_price": 74.6,
+    "pe_ratio": 25.37415,
+    "pb_ratio": 6.3017397,
     "roe": 0.26138002,
     "debt_to_equity": 0.016,
     "revenue": 131830964224,
@@ -16,6 +16,6 @@
     "eps": 2.94,
     "52_week_high": 125.85,
     "52_week_low": 67.02,
-    "dividend_yield": 1.31
+    "dividend_yield": 1.34
   }
 }

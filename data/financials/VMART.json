@@ -1,14 +1,14 @@
 {
   "ticker": "VMART",
-  "collected_at": "2026-12-02 23:39:49",
+  "collected_at": "2026-12-04 03:01:37",
   "company_info": {
     "name": "V-Mart Retail Limited",
     "sector": "Consumer Cyclical",
     "industry": "Department Stores",
-    "market_cap": 64948965376,
-    "current_price": 816.1,
-    "pe_ratio": 49.192284,
-    "pb_ratio": 6.6135592,
+    "market_cap": 64658485248,
+    "current_price": 812.45,
+    "pe_ratio": 48.97227,
+    "pb_ratio": 6.58398,
     "roe": 0.14265001,
     "debt_to_equity": 108.544,
     "revenue": 41390698496,
@@ -16,6 +16,6 @@
     "eps": 16.59,
     "52_week_high": 868.9,
     "52_week_low": 457.9,
-    "dividend_yield": 0.13
+    "dividend_yield": 0.12
   }
 }

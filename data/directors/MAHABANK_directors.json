@@ -1,7 +1,7 @@
 {
   "ticker": "MAHABANK",
   "company": "Bank of Maharashtra",
-  "collected_at": "2026-12-02 23:24:02",
+  "collected_at": "2026-12-04 02:42:38",
   "directors": [
     {
       "name": "Mr. Nidhu  Saxena",
@@ -60,17 +60,17 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Sankpal Baburao Dinkar",
-      "role": "Chief General Manager",
-      "age": 58,
-      "year_born": 1967,
-      "total_pay": "N/A"
-    },
-    {
       "name": "Ms. Aparna Vidyadhar Joglekar",
       "role": "Chief General Manager",
       "age": 56,
       "year_born": 1969,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Tafraiz  Hussain",
+      "role": "Chief Manager of Investor Services Department",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

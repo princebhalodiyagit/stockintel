@@ -1,14 +1,14 @@
 {
   "ticker": "CERA",
-  "collected_at": "2026-12-02 23:10:53",
+  "collected_at": "2026-12-04 02:26:48",
   "company_info": {
     "name": "Cera Sanitaryware Limited",
     "sector": "Industrials",
     "industry": "Building Products & Equipment",
-    "market_cap": 65396871168,
-    "current_price": 5071.5,
-    "pe_ratio": 32.30872,
-    "pb_ratio": 4.4505935,
+    "market_cap": 65506476032,
+    "current_price": 5080.0,
+    "pe_ratio": 32.362873,
+    "pb_ratio": 4.4580526,
     "roe": 0.14255,
     "debt_to_equity": 3.245,
     "revenue": 22603448320,
@@ -16,6 +16,6 @@
     "eps": 156.97,
     "52_week_high": 6740.0,
     "52_week_low": 4398.0,
-    "dividend_yield": 1.46
+    "dividend_yield": 1.48
   }
 }

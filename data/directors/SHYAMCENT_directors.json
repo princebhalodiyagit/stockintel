@@ -1,7 +1,7 @@
 {
   "ticker": "SHYAMCENT",
   "company": "Shyam Century Ferrous Limited",
-  "collected_at": "2026-12-02 23:33:59",
+  "collected_at": "2026-12-04 02:54:40",
   "directors": [
     {
       "name": "Mr. Aditya Vimalkumar Agrawal",
@@ -15,6 +15,13 @@
       "role": "Chief Financial Officer",
       "age": 48,
       "year_born": 1977,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Ritu  Agarwal",
+      "role": "Company Secretary & Compliance Officer",
+      "age": 36,
+      "year_born": 1989,
       "total_pay": "N/A"
     }
   ]

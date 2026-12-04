@@ -1,14 +1,14 @@
 {
   "ticker": "TITAN",
-  "collected_at": "2026-12-02 23:37:41",
+  "collected_at": "2026-12-04 02:59:08",
   "company_info": {
     "name": "Titan Company Limited",
     "sector": "Consumer Cyclical",
     "industry": "Luxury Goods",
-    "market_cap": 4082257887232,
-    "current_price": 4600.7,
-    "pe_ratio": 58.06765,
-    "pb_ratio": 22.360199,
+    "market_cap": 4092639313920,
+    "current_price": 4612.4,
+    "pe_ratio": 58.21532,
+    "pb_ratio": 22.41706,
     "roe": 0.45271,
     "debt_to_equity": 218.562,
     "revenue": 943060025344,
@@ -16,6 +16,6 @@
     "eps": 79.23,
     "52_week_high": 5186.7,
     "52_week_low": 3751.0,
-    "dividend_yield": 0.32
+    "dividend_yield": 0.33
   }
 }

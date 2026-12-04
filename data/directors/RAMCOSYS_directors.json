@@ -1,7 +1,7 @@
 {
   "ticker": "RAMCOSYS",
   "company": "Ramco Systems Limited",
-  "collected_at": "2026-12-02 23:30:42",
+  "collected_at": "2026-12-04 02:50:46",
   "directors": [
     {
       "name": "Mr. Poosapadi Ramasubrahmaneya Rajha Venketrama Raja B.Tech., M.B.A.",
@@ -9,6 +9,13 @@
       "age": 66,
       "year_born": 1959,
       "total_pay": 400000
+    },
+    {
+      "name": "Mr. R. Ravi Kula Chandran",
+      "role": "Chief Financial Officer",
+      "age": 64,
+      "year_born": 1961,
+      "total_pay": "N/A"
     },
     {
       "name": "Mr. Mithun  V.",
@@ -29,13 +36,6 @@
       "role": "Chief Executive Officer",
       "age": "N/A",
       "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Ms. R.  Gayathri",
-      "role": "Chief Financial Officer",
-      "age": 46,
-      "year_born": 1979,
       "total_pay": "N/A"
     },
     {

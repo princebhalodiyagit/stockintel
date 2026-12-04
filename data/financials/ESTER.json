@@ -1,14 +1,14 @@
 {
   "ticker": "ESTER",
-  "collected_at": "2026-12-02 23:14:31",
+  "collected_at": "2026-12-04 02:31:11",
   "company_info": {
     "name": "Ester Industries Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 8827532288,
-    "current_price": 84.64,
-    "pe_ratio": 40.113747,
-    "pb_ratio": 0.99694926,
+    "market_cap": 8695077888,
+    "current_price": 83.37,
+    "pe_ratio": 39.511852,
+    "pb_ratio": 0.9819904,
     "roe": 0.026099999,
     "debt_to_equity": 84.356,
     "revenue": 15587187712,
@@ -16,6 +16,6 @@
     "eps": 2.11,
     "52_week_high": 109.79,
     "52_week_low": 68.55,
-    "dividend_yield": 0.29
+    "dividend_yield": 0.3
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "GICHSGFIN",
-  "collected_at": "2026-12-02 23:15:52",
+  "collected_at": "2026-12-04 02:32:51",
   "company_info": {
     "name": "GIC Housing Finance Limited",
     "sector": "Financial Services",
     "industry": "Mortgage Finance",
-    "market_cap": 6830468608,
-    "current_price": 126.84,
-    "pe_ratio": 4.337893,
-    "pb_ratio": 0.31757078,
+    "market_cap": 6835854336,
+    "current_price": 126.94,
+    "pe_ratio": 4.3413134,
+    "pb_ratio": 0.31782117,
     "roe": 0.079390004,
     "debt_to_equity": 427.789,
     "revenue": 3780699904,
@@ -16,6 +16,6 @@
     "eps": 29.24,
     "52_week_high": 184.0,
     "52_week_low": 120.0,
-    "dividend_yield": 3.49
+    "dividend_yield": 3.55
   }
 }

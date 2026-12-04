@@ -1,14 +1,14 @@
 {
   "ticker": "NIRLON",
-  "collected_at": "2026-12-02 23:27:13",
+  "collected_at": "2026-12-04 02:46:30",
   "company_info": {
     "name": "Nirlon Limited",
     "sector": "Real Estate",
     "industry": "Real Estate Services",
-    "market_cap": 57680052224,
-    "current_price": 640.05,
-    "pe_ratio": 20.4816,
-    "pb_ratio": 12.146774,
+    "market_cap": 57702580224,
+    "current_price": 640.3,
+    "pe_ratio": 20.4896,
+    "pb_ratio": 12.151519,
     "roe": 0.59916997,
     "debt_to_equity": 241.664,
     "revenue": 6782537216,
@@ -16,6 +16,6 @@
     "eps": 31.25,
     "52_week_high": 661.95,
     "52_week_low": 543.0,
-    "dividend_yield": 4.68
+    "dividend_yield": 4.69
   }
 }

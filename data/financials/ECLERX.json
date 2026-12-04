@@ -1,14 +1,14 @@
 {
   "ticker": "ECLERX",
-  "collected_at": "2026-12-02 23:13:40",
+  "collected_at": "2026-12-04 02:30:07",
   "company_info": {
     "name": "eClerx Services Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 141157564416,
-    "current_price": 1533.9,
-    "pe_ratio": 19.913021,
-    "pb_ratio": 4.835369,
+    "market_cap": 139418288128,
+    "current_price": 1515.0,
+    "pe_ratio": 19.667662,
+    "pb_ratio": 4.7757897,
     "roe": 0.26197,
     "debt_to_equity": 17.502,
     "revenue": 45186338816,
@@ -16,6 +16,6 @@
     "eps": 77.03,
     "52_week_high": 2497.5,
     "52_week_low": 1320.0,
-    "dividend_yield": 0.06
+    "dividend_yield": 0.07
   }
 }

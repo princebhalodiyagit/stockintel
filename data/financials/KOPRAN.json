@@ -1,14 +1,14 @@
 {
   "ticker": "KOPRAN",
-  "collected_at": "2026-12-02 23:22:26",
+  "collected_at": "2026-12-04 02:40:45",
   "company_info": {
     "name": "Kopran Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - General",
-    "market_cap": 14403127296,
-    "current_price": 297.8,
-    "pe_ratio": 36.584763,
-    "pb_ratio": 2.7238386,
+    "market_cap": 14066991104,
+    "current_price": 290.85,
+    "pe_ratio": 35.730957,
+    "pb_ratio": 2.6602702,
     "roe": 0.07638,
     "debt_to_equity": 39.467,
     "revenue": 7935548928,
@@ -16,6 +16,6 @@
     "eps": 8.14,
     "52_week_high": 303.49,
     "52_week_low": 107.0,
-    "dividend_yield": 1.05
+    "dividend_yield": 1.01
   }
 }

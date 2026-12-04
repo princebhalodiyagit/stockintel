@@ -1,14 +1,14 @@
 {
   "ticker": "KCP",
-  "collected_at": "2026-12-02 23:21:47",
+  "collected_at": "2026-12-04 02:40:02",
   "company_info": {
     "name": "The KCP Limited",
     "sector": "Basic Materials",
     "industry": "Building Materials",
-    "market_cap": 19286605824,
-    "current_price": 149.6,
-    "pe_ratio": 10.872093,
-    "pb_ratio": 1.0493828,
+    "market_cap": 19308523520,
+    "current_price": 149.77,
+    "pe_ratio": 10.884448,
+    "pb_ratio": 1.0505753,
     "roe": 0.11618,
     "debt_to_equity": 33.592,
     "revenue": 29505099776,
@@ -16,6 +16,6 @@
     "eps": 13.76,
     "52_week_high": 188.1,
     "52_week_low": 125.0,
-    "dividend_yield": 0.68
+    "dividend_yield": 0.67
   }
 }

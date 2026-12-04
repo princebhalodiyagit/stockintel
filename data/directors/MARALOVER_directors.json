@@ -1,7 +1,7 @@
 {
   "ticker": "MARALOVER",
   "company": "Maral Overseas Limited",
-  "collected_at": "2026-12-02 23:24:32",
+  "collected_at": "2026-12-04 02:43:14",
   "directors": [
     {
       "name": "Mr. Shekhar  Agarwal B.Tech. (ME), M.Sc.",
@@ -9,13 +9,6 @@
       "age": 73,
       "year_born": 1952,
       "total_pay": 25462000
-    },
-    {
-      "name": "Mr. Manoj  Gupta",
-      "role": "Chief Financial Officer",
-      "age": 47,
-      "year_born": 1978,
-      "total_pay": "N/A"
     },
     {
       "name": "Mr. Arvind Kumar Bhokse",
@@ -64,6 +57,13 @@
       "role": "Vice President of Engineering",
       "age": 52,
       "year_born": 1973,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Yugal Kishor Garg",
+      "role": "Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     },
     {

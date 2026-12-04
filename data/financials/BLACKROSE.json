@@ -1,14 +1,14 @@
 {
   "ticker": "BLACKROSE",
-  "collected_at": "2026-12-02 23:09:36",
+  "collected_at": "2026-12-04 02:25:15",
   "company_info": {
     "name": "Black Rose Industries Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 5256569856,
-    "current_price": 103.07,
-    "pe_ratio": 15.135096,
-    "pb_ratio": 3.0196583,
+    "market_cap": 5187209728,
+    "current_price": 101.71,
+    "pe_ratio": 14.9353895,
+    "pb_ratio": 2.9798143,
     "roe": 0.21082,
     "debt_to_equity": 1.132,
     "revenue": 3559526912,
@@ -16,6 +16,6 @@
     "eps": 6.81,
     "52_week_high": 121.0,
     "52_week_low": 92.15,
-    "dividend_yield": 1.24
+    "dividend_yield": 1.21
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "LTTS",
-  "collected_at": "2026-12-02 23:23:45",
+  "collected_at": "2026-12-04 02:42:17",
   "company_info": {
     "name": "L&T Technology Services Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 462509506560,
-    "current_price": 4359.4,
-    "pe_ratio": 34.194054,
-    "pb_ratio": 6.5317974,
+    "market_cap": 462445838336,
+    "current_price": 4358.8,
+    "pe_ratio": 34.189346,
+    "pb_ratio": 6.530898,
     "roe": 0.20207001,
     "debt_to_equity": 7.863,
     "revenue": 116254998528,
@@ -16,6 +16,6 @@
     "eps": 127.49,
     "52_week_high": 4726.0,
     "52_week_low": 3010.0,
-    "dividend_yield": 1.36
+    "dividend_yield": 1.38
   }
 }

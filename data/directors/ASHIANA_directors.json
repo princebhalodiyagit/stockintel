@@ -1,7 +1,7 @@
 {
   "ticker": "ASHIANA",
   "company": "Ashiana Housing Limited",
-  "collected_at": "2026-12-02 23:07:13",
+  "collected_at": "2026-12-04 02:22:24",
   "directors": [
     {
       "name": "Mr. Ankur  Gupta",
@@ -53,13 +53,6 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Ms. Surbhi  Dewan",
-      "role": "Vice President of Human Resources",
-      "age": 44,
-      "year_born": 1981,
-      "total_pay": "N/A"
-    },
-    {
       "name": "Colonel Shantanu  Haldule",
       "role": "Senior Vice President of Bhiwadi & Neemrana",
       "age": 57,
@@ -71,6 +64,13 @@
       "role": "Executive Officer",
       "age": 47,
       "year_born": 1978,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Sushil  Joshi",
+      "role": "Senior VP of Facility Management",
+      "age": 46,
+      "year_born": 1979,
       "total_pay": "N/A"
     }
   ]

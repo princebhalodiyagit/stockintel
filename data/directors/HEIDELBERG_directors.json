@@ -1,7 +1,7 @@
 {
   "ticker": "HEIDELBERG",
   "company": "HeidelbergCement India Limited",
-  "collected_at": "2026-12-02 23:17:51",
+  "collected_at": "2026-12-04 02:35:16",
   "directors": [
     {
       "name": "Mr. Joydeep  Mukherjee",
@@ -39,6 +39,13 @@
       "total_pay": "N/A"
     },
     {
+      "name": "Ms. Poonam  Sharma B.Sc, MBA",
+      "role": "Director of Human Resources",
+      "age": 60,
+      "year_born": 1965,
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Ravindra K. Shukla",
       "role": "Senior Vice President of Sales & Marketing",
       "age": 59,
@@ -64,13 +71,6 @@
       "role": "Head of Internal Audit",
       "age": "N/A",
       "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Ravi  Arora",
-      "role": "Company Secretary, Compliance Officer & VP of Corporate Affairs",
-      "age": 57,
-      "year_born": 1968,
       "total_pay": "N/A"
     }
   ]

@@ -1,14 +1,14 @@
 {
   "ticker": "HCLTECH",
-  "collected_at": "2026-12-02 23:17:41",
+  "collected_at": "2026-12-04 02:35:04",
   "company_info": {
     "name": "HCL Technologies Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 3775742607360,
-    "current_price": 1395.0,
-    "pe_ratio": 20.639149,
-    "pb_ratio": 5.0413036,
+    "market_cap": 3731083231232,
+    "current_price": 1378.5,
+    "pe_ratio": 20.39503,
+    "pb_ratio": 4.981675,
     "roe": 0.24648,
     "debt_to_equity": 7.905,
     "revenue": 14849000448,
@@ -16,6 +16,6 @@
     "eps": 67.59,
     "52_week_high": 1780.1,
     "52_week_low": 1030.0,
-    "dividend_yield": 3.35
+    "dividend_yield": 3.44
   }
 }

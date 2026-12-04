@@ -1,7 +1,7 @@
 {
   "ticker": "ALKEM",
   "company": "Alkem Laboratories Limited",
-  "collected_at": "2026-12-02 23:05:58",
+  "collected_at": "2026-12-04 02:20:53",
   "directors": [
     {
       "name": "Mr. Basudeo Narian Singh",
@@ -39,6 +39,13 @@
       "total_pay": 111500000
     },
     {
+      "name": "Dr. Amrut  Naik",
+      "role": "Chief Executive Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
       "name": "Dr. Akhilesh D. Sharma",
       "role": "President & Chief Medical Officer",
       "age": 56,
@@ -57,13 +64,6 @@
       "role": "President & Global Quality Head",
       "age": "N/A",
       "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Gopal  Kothari",
-      "role": "Chief Financial Officer",
-      "age": 47,
-      "year_born": 1978,
       "total_pay": "N/A"
     },
     {

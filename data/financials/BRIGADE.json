@@ -1,14 +1,14 @@
 {
   "ticker": "BRIGADE",
-  "collected_at": "2026-12-02 23:10:03",
+  "collected_at": "2026-12-04 02:25:47",
   "company_info": {
     "name": "Brigade Enterprises Limited",
     "sector": "Real Estate",
     "industry": "Real Estate - Development",
-    "market_cap": 200231092224,
-    "current_price": 613.9,
-    "pe_ratio": 27.603418,
-    "pb_ratio": 2.796518,
+    "market_cap": 199692910592,
+    "current_price": 612.25,
+    "pe_ratio": 27.529226,
+    "pb_ratio": 2.7890017,
     "roe": 0.11078,
     "debt_to_equity": 82.897,
     "revenue": 53446201344,
@@ -16,6 +16,6 @@
     "eps": 22.24,
     "52_week_high": 735.0,
     "52_week_low": 450.75,
-    "dividend_yield": 0.32
+    "dividend_yield": 0.33
   }
 }

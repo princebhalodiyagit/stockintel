@@ -1,7 +1,7 @@
 {
   "ticker": "DIGITIDE",
   "company": "Digitide Solutions Limited",
-  "collected_at": "2026-12-02 23:13:04",
+  "collected_at": "2026-12-04 02:29:23",
   "directors": [
     {
       "name": "Mr. Sameer Singh Ahluwalia",
@@ -22,6 +22,13 @@
       "role": "Chief Operating Officer",
       "age": 47,
       "year_born": 1978,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Rajesh V. Lachhani",
+      "role": "Head of Investor Relations and M&A",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     },
     {
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Sandeep  Dutta",
       "role": "Chief Business Officer of Non BFSI",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Sunil Kumar Sharma",
-      "role": "Chief Business Officer of BFSI-BPM",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

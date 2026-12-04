@@ -1,18 +1,11 @@
 {
   "ticker": "GRWRHITECH",
   "company": "Garware Hi-Tech Films Limited",
-  "collected_at": "2026-12-02 23:17:03",
+  "collected_at": "2026-12-04 02:34:17",
   "directors": [
     {
-      "name": "Dr. Shashikant Bhalchandra Garware",
-      "role": "Chairman & MD",
-      "age": 91,
-      "year_born": 1934,
-      "total_pay": 153200000
-    },
-    {
       "name": "Ms. Monika Rajiv Garware Modi",
-      "role": "Vice Chairperson & Joint MD",
+      "role": "Chairman & MD",
       "age": 62,
       "year_born": 1963,
       "total_pay": 140500000
@@ -41,6 +34,13 @@
     {
       "name": "Mr. Deepak  Joshi",
       "role": "Head of Sales & Marketing",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Prashant L. Pai",
+      "role": "Interim Chief Financial Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

@@ -1,14 +1,14 @@
 {
   "ticker": "JKIL",
-  "collected_at": "2026-12-02 23:20:55",
+  "collected_at": "2026-12-04 02:39:00",
   "company_info": {
     "name": "J. Kumar Infraprojects Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 32929628160,
-    "current_price": 435.2,
-    "pe_ratio": 8.15898,
-    "pb_ratio": 0.92577434,
+    "market_cap": 32657231872,
+    "current_price": 431.6,
+    "pe_ratio": 8.091489,
+    "pb_ratio": 0.9181162,
     "roe": 0.119849995,
     "debt_to_equity": 23.135,
     "revenue": 59470581760,
@@ -16,6 +16,6 @@
     "eps": 53.34,
     "52_week_high": 610.0,
     "52_week_low": 400.0,
-    "dividend_yield": 0.9
+    "dividend_yield": 0.92
   }
 }

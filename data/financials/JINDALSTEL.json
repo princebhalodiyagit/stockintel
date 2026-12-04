@@ -1,14 +1,14 @@
 {
   "ticker": "JINDALSTEL",
-  "collected_at": "2026-12-02 23:20:48",
+  "collected_at": "2026-12-04 02:38:51",
   "company_info": {
     "name": "Jindal Steel Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 1154686124032,
-    "current_price": 1134.3,
-    "pe_ratio": 40.438507,
-    "pb_ratio": 2.204305,
+    "market_cap": 1144200888320,
+    "current_price": 1124.0,
+    "pe_ratio": 40.0713,
+    "pb_ratio": 2.1842887,
     "roe": 0.054640003,
     "debt_to_equity": 41.616,
     "revenue": 614052331520,
@@ -16,6 +16,6 @@
     "eps": 28.05,
     "52_week_high": 1306.2,
     "52_week_low": 977.1,
-    "dividend_yield": 0.17
+    "dividend_yield": 0.18
   }
 }

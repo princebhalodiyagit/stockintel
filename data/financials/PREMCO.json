@@ -1,14 +1,14 @@
 {
   "ticker": "PREMCO",
-  "collected_at": "2026-12-02 23:29:49",
+  "collected_at": "2026-12-04 02:49:42",
   "company_info": {
     "name": "Premco Global Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
     "market_cap": "N/A",
-    "current_price": 367.0,
-    "pe_ratio": 16.005234,
-    "pb_ratio": 1.1295228,
+    "current_price": 373.55,
+    "pe_ratio": 16.290884,
+    "pb_ratio": 1.1496818,
     "roe": 0.06949,
     "debt_to_equity": 27.479,
     "revenue": 797475008,
@@ -16,6 +16,6 @@
     "eps": 22.93,
     "52_week_high": 484.5,
     "52_week_low": 360.1,
-    "dividend_yield": 10.52
+    "dividend_yield": 10.9
   }
 }

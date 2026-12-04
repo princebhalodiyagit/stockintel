@@ -1,7 +1,7 @@
 {
   "ticker": "PSB",
   "company": "Punjab & Sind Bank",
-  "collected_at": "2026-12-02 23:30:06",
+  "collected_at": "2026-12-04 02:50:02",
   "directors": [
     {
       "name": "Mr. Swarup Kumar Saha",
@@ -46,13 +46,6 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Praveen Kumar Anand C.A.I.I.B.-I",
-      "role": "Chief General Manager",
-      "age": 72,
-      "year_born": 1953,
-      "total_pay": 286961
-    },
-    {
       "name": "Mr. Sanjay Prakash Srivastava",
       "role": "GM & Interim Chief Risk Officer",
       "age": "N/A",
@@ -69,6 +62,13 @@
     {
       "name": "Mr. Hemant  Verma",
       "role": "Chief Vigilance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Rajendra Kumar Raigar",
+      "role": "Chief General Manager",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

@@ -1,14 +1,14 @@
 {
   "ticker": "PREMEXPLN",
-  "collected_at": "2026-12-02 23:29:50",
+  "collected_at": "2026-12-04 02:49:43",
   "company_info": {
     "name": "Premier Explosives Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 31151777792,
-    "current_price": 579.2,
-    "pe_ratio": 112.46602,
-    "pb_ratio": 10.348586,
+    "market_cap": 31278168064,
+    "current_price": 581.55,
+    "pe_ratio": 112.922325,
+    "pb_ratio": 10.390573,
     "roe": 0.09571999,
     "debt_to_equity": 16.071,
     "revenue": 4184576000,
@@ -16,6 +16,6 @@
     "eps": 5.15,
     "52_week_high": 829.8,
     "52_week_low": 378.4,
-    "dividend_yield": 0.08
+    "dividend_yield": 0.09
   }
 }

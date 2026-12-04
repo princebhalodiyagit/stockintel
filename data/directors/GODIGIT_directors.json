@@ -1,7 +1,7 @@
 {
   "ticker": "GODIGIT",
   "company": "Go Digit General Insurance Limited",
-  "collected_at": "2026-12-02 23:16:26",
+  "collected_at": "2026-12-04 02:33:31",
   "directors": [
     {
       "name": "Ms. Jasleen  Kohli",
@@ -13,6 +13,13 @@
     {
       "name": "Mr. Ravi Prakash Khetan",
       "role": "Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Easwara Narayanan Muthuswamy",
+      "role": "Chief Operating Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -40,7 +47,7 @@
     },
     {
       "name": "Mr. Vivek  Chaturvedi",
-      "role": "Chief Marketing Officer and Head of Direct Sales, Health & Travel Business",
+      "role": "Chief Marketing Officer and Head of Direct Sales, Health & Travel business",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Sharad  Bajaj",
       "role": "Head of Motor Claims",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Ms. Nalini  Venkat",
-      "role": "President of Digit Insurance",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

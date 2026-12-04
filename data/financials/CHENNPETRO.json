@@ -1,14 +1,14 @@
 {
   "ticker": "CHENNPETRO",
-  "collected_at": "2026-12-02 23:11:05",
+  "collected_at": "2026-12-04 02:27:03",
   "company_info": {
     "name": "Chennai Petroleum Corporation Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Refining & Marketing",
-    "market_cap": 189251485696,
-    "current_price": 1270.9,
-    "pe_ratio": 3.3191435,
-    "pb_ratio": 1.3922392,
+    "market_cap": 190591696896,
+    "current_price": 1279.9,
+    "pe_ratio": 3.3426483,
+    "pb_ratio": 1.4020985,
     "roe": 0.50865,
     "debt_to_equity": 16.197,
     "revenue": 804272603136,
@@ -16,6 +16,6 @@
     "eps": 382.9,
     "52_week_high": 1677.5,
     "52_week_low": 765.5,
-    "dividend_yield": 6.13
+    "dividend_yield": 6.22
   }
 }

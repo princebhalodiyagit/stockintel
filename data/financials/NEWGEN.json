@@ -1,14 +1,14 @@
 {
   "ticker": "NEWGEN",
-  "collected_at": "2026-12-02 23:26:54",
+  "collected_at": "2026-12-04 02:46:06",
   "company_info": {
     "name": "Newgen Software Technologies Limited",
     "sector": "Technology",
     "industry": "Software - Infrastructure",
-    "market_cap": 58335858688,
-    "current_price": 412.7,
-    "pe_ratio": 23.60984,
-    "pb_ratio": 3.277712,
+    "market_cap": 58194509824,
+    "current_price": 411.7,
+    "pe_ratio": 23.552633,
+    "pb_ratio": 3.26977,
     "roe": "N/A",
     "debt_to_equity": 2.214,
     "revenue": 16104229888,
@@ -16,6 +16,6 @@
     "eps": 17.48,
     "52_week_high": 918.0,
     "52_week_low": 401.05,
-    "dividend_yield": 1.44
+    "dividend_yield": 1.45
   }
 }

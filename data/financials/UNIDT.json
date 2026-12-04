@@ -1,14 +1,14 @@
 {
   "ticker": "UNIDT",
-  "collected_at": "2026-12-02 23:38:37",
+  "collected_at": "2026-12-04 03:00:15",
   "company_info": {
     "name": "United Drilling Tools Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Equipment & Services",
-    "market_cap": 3051559936,
-    "current_price": 150.3,
-    "pe_ratio": 14.895937,
-    "pb_ratio": 1.0912497,
+    "market_cap": 3074502144,
+    "current_price": 151.43,
+    "pe_ratio": 15.007928,
+    "pb_ratio": 1.099454,
     "roe": 0.05876,
     "debt_to_equity": 4.947,
     "revenue": 1458649984,
@@ -16,6 +16,6 @@
     "eps": 10.09,
     "52_week_high": 272.0,
     "52_week_low": 146.0,
-    "dividend_yield": 1.59
+    "dividend_yield": 1.6
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "HUDCO",
-  "collected_at": "2026-12-02 23:18:33",
+  "collected_at": "2026-12-04 02:36:08",
   "company_info": {
     "name": "Housing and Urban Development Corporation Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 302687289344,
-    "current_price": 151.2,
-    "pe_ratio": 6.792453,
-    "pb_ratio": 1.3187274,
+    "market_cap": 302787395584,
+    "current_price": 151.25,
+    "pe_ratio": 6.7946987,
+    "pb_ratio": 1.3191634,
     "roe": 0.21743,
     "debt_to_equity": 720.522,
     "revenue": 47879901184,
@@ -16,6 +16,6 @@
     "eps": 22.26,
     "52_week_high": 235.5,
     "52_week_low": 141.81,
-    "dividend_yield": 3.45
+    "dividend_yield": 3.57
   }
 }

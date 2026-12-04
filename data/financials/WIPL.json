@@ -1,14 +1,14 @@
 {
   "ticker": "WIPL",
-  "collected_at": "2026-12-02 23:40:28",
+  "collected_at": "2026-12-04 03:02:23",
   "company_info": {
     "name": "The Western India Plywoods Limited",
     "sector": "Basic Materials",
     "industry": "Lumber & Wood Production",
-    "market_cap": 1400835456,
-    "current_price": 165.05,
-    "pe_ratio": 970.8824,
-    "pb_ratio": 3.1305718,
+    "market_cap": 1375373440,
+    "current_price": 162.05,
+    "pe_ratio": 953.2353,
+    "pb_ratio": 3.0736694,
     "roe": 0.00711,
     "debt_to_equity": 19.553,
     "revenue": 1173344000,
@@ -16,6 +16,6 @@
     "eps": 0.17,
     "52_week_high": 179.89,
     "52_week_low": 133.1,
-    "dividend_yield": 0.62
+    "dividend_yield": 0.61
   }
 }

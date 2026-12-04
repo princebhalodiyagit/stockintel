@@ -1,14 +1,14 @@
 {
   "ticker": "WSTCSTPAPR",
-  "collected_at": "2026-12-02 23:40:35",
+  "collected_at": "2026-12-04 03:02:31",
   "company_info": {
     "name": "West Coast Paper Mills Limited",
     "sector": "Basic Materials",
     "industry": "Paper & Paper Products",
-    "market_cap": 42931789824,
-    "current_price": 650.0,
-    "pe_ratio": 13.292433,
-    "pb_ratio": 1.1201161,
+    "market_cap": 42225065984,
+    "current_price": 639.3,
+    "pe_ratio": 13.073619,
+    "pb_ratio": 1.1016772,
     "roe": 0.07909,
     "debt_to_equity": 11.21,
     "revenue": 46091497472,
@@ -16,6 +16,6 @@
     "eps": 48.9,
     "52_week_high": 978.05,
     "52_week_low": 375.0,
-    "dividend_yield": 0.47
+    "dividend_yield": 0.46
   }
 }

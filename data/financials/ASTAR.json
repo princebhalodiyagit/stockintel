@@ -1,14 +1,14 @@
 {
   "ticker": "ASTAR",
-  "collected_at": "2026-12-02 23:07:26",
+  "collected_at": "2026-12-04 02:22:40",
   "company_info": {
     "name": "Asian Star Company Limited",
     "sector": "Consumer Cyclical",
     "industry": "Luxury Goods",
-    "market_cap": 10387612672,
-    "current_price": 648.95,
-    "pe_ratio": 29.754702,
-    "pb_ratio": 0.6147176,
+    "market_cap": 10370805760,
+    "current_price": 647.9,
+    "pe_ratio": 29.706558,
+    "pb_ratio": 0.61372304,
     "roe": 0.02214,
     "debt_to_equity": 29.099,
     "revenue": 26484514816,
@@ -16,6 +16,6 @@
     "eps": 21.81,
     "52_week_high": 848.0,
     "52_week_low": 485.0,
-    "dividend_yield": 0.24
+    "dividend_yield": 0.23
   }
 }

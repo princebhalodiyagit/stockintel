@@ -1,14 +1,14 @@
 {
   "ticker": "EPIGRAL",
-  "collected_at": "2026-12-02 23:14:22",
+  "collected_at": "2026-12-04 02:30:58",
   "company_info": {
     "name": "Epigral Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 40565796864,
-    "current_price": 940.3,
-    "pe_ratio": 14.240497,
-    "pb_ratio": 1.7149464,
+    "market_cap": 40298319872,
+    "current_price": 934.1,
+    "pe_ratio": 14.1466,
+    "pb_ratio": 1.7036387,
     "roe": 0.12758,
     "debt_to_equity": 24.112,
     "revenue": 27846299648,
@@ -16,6 +16,6 @@
     "eps": 66.03,
     "52_week_high": 1492.1,
     "52_week_low": 807.0,
-    "dividend_yield": 0.54
+    "dividend_yield": 0.53
   }
 }

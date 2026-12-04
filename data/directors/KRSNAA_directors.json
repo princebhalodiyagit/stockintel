@@ -1,7 +1,7 @@
 {
   "ticker": "KRSNAA",
   "company": "Krsnaa Diagnostics Limited",
-  "collected_at": "2026-12-02 23:22:50",
+  "collected_at": "2026-12-04 02:41:15",
   "directors": [
     {
       "name": "Mr. Rajendra Khivraj Mutha",
@@ -13,6 +13,13 @@
     {
       "name": "Mr. Mitesh Dilipkumar Dave",
       "role": "Group Chief Executive Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Sujoy Sudipta Bose",
+      "role": "Company Secretary & Compliance Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

@@ -1,14 +1,14 @@
 {
   "ticker": "ASHOKLEY",
-  "collected_at": "2026-12-02 23:07:18",
+  "collected_at": "2026-12-04 02:22:30",
   "company_info": {
     "name": "Ashok Leyland Limited",
     "sector": "Industrials",
     "industry": "Farm & Heavy Construction Machinery",
     "market_cap": "N/A",
-    "current_price": 151.78,
-    "pe_ratio": 25.046206,
-    "pb_ratio": 6.7774053,
+    "current_price": 150.33,
+    "pe_ratio": 24.80693,
+    "pb_ratio": 6.712659,
     "roe": 0.22613001,
     "debt_to_equity": 376.705,
     "revenue": 621761396736,
@@ -16,6 +16,6 @@
     "eps": 6.06,
     "52_week_high": 215.42,
     "52_week_low": 138.03,
-    "dividend_yield": 2.36
+    "dividend_yield": 2.31
   }
 }

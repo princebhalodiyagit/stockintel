@@ -1,14 +1,14 @@
 {
   "ticker": "ALICON",
-  "collected_at": "2026-12-02 23:05:54",
+  "collected_at": "2026-12-04 02:20:49",
   "company_info": {
     "name": "Alicon Castalloy Limited",
     "sector": "Industrials",
     "industry": "Metal Fabrication",
-    "market_cap": 16131812352,
-    "current_price": 987.45,
-    "pe_ratio": 38.738724,
-    "pb_ratio": 2.5114517,
+    "market_cap": 16657041408,
+    "current_price": 1019.6,
+    "pe_ratio": 40.0,
+    "pb_ratio": 2.593221,
     "roe": 0.06406,
     "debt_to_equity": 64.148,
     "revenue": 21545521152,
@@ -16,6 +16,6 @@
     "eps": 25.49,
     "52_week_high": 1112.0,
     "52_week_low": 580.0,
-    "dividend_yield": 0.6
+    "dividend_yield": 0.61
   }
 }

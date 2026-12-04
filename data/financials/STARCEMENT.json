@@ -1,14 +1,14 @@
 {
   "ticker": "STARCEMENT",
-  "collected_at": "2026-12-02 23:35:18",
+  "collected_at": "2026-12-04 02:56:13",
   "company_info": {
     "name": "Star Cement Limited",
     "sector": "Basic Materials",
     "industry": "Building Materials",
-    "market_cap": 68540915712,
-    "current_price": 169.58,
-    "pe_ratio": 20.28469,
-    "pb_ratio": 2.0719652,
+    "market_cap": 69329068032,
+    "current_price": 171.53,
+    "pe_ratio": 20.517942,
+    "pb_ratio": 2.0957909,
     "roe": 0.106079996,
     "debt_to_equity": 21.548,
     "revenue": 38274772992,
@@ -16,6 +16,6 @@
     "eps": 8.36,
     "52_week_high": 243.44,
     "52_week_low": 156.2,
-    "dividend_yield": 1.17
+    "dividend_yield": 1.18
   }
 }

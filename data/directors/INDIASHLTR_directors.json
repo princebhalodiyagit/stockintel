@@ -1,7 +1,7 @@
 {
   "ticker": "INDIASHLTR",
   "company": "India Shelter Finance Corporation Limited",
-  "collected_at": "2026-12-02 23:19:20",
+  "collected_at": "2026-12-04 02:37:05",
   "directors": [
     {
       "name": "Mr. Rupinder  Singh",
@@ -19,21 +19,14 @@
     },
     {
       "name": "Ms. Mukti Umrao Singh Chaplot",
-      "role": "Company Secretary",
-      "age": 35,
-      "year_born": 1990,
+      "role": "Company Secretary & Compliance Officer",
+      "age": 36,
+      "year_born": 1989,
       "total_pay": 4700000
     },
     {
       "name": "Mr. Abhinav  Arya",
       "role": "Chief Information Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Aakash  Jain",
-      "role": "Chief Compliance Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -69,6 +62,13 @@
     {
       "name": "Mr. Nitin  Goel",
       "role": "Head of Credit & Policy",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Ravinder  Dhillon",
+      "role": "Head of Collection",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

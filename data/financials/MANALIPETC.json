@@ -1,14 +1,14 @@
 {
   "ticker": "MANALIPETC",
-  "collected_at": "2026-12-02 23:24:18",
+  "collected_at": "2026-12-04 02:42:57",
   "company_info": {
     "name": "Manali Petrochemicals Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 12494023680,
-    "current_price": 72.64,
-    "pe_ratio": 5.5450377,
-    "pb_ratio": 0.8864807,
+    "market_cap": 12435545088,
+    "current_price": 72.3,
+    "pe_ratio": 5.519084,
+    "pb_ratio": 0.88233143,
     "roe": 0.1766,
     "debt_to_equity": 8.734,
     "revenue": 12099699712,
@@ -16,6 +16,6 @@
     "eps": 13.1,
     "52_week_high": 93.0,
     "52_week_low": 39.13,
-    "dividend_yield": 0.68
+    "dividend_yield": 0.69
   }
 }

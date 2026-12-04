@@ -1,21 +1,21 @@
 {
   "ticker": "TSFINV",
-  "collected_at": "2026-12-02 23:38:11",
+  "collected_at": "2026-12-04 02:59:44",
   "company_info": {
     "name": "TSF Investments Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 100337541120,
-    "current_price": 454.65,
-    "pe_ratio": 18.841692,
-    "pb_ratio": 1.5801382,
+    "market_cap": 99344433152,
+    "current_price": 450.15,
+    "pe_ratio": 18.639751,
+    "pb_ratio": 1.5644984,
     "roe": 0.08809,
     "debt_to_equity": 2.447,
     "revenue": 11786513408,
     "net_income": 5447563776,
-    "eps": 24.13,
-    "52_week_high": 507.45,
+    "eps": 24.15,
+    "52_week_high": 493.45,
     "52_week_low": 331.7,
-    "dividend_yield": 2.47
+    "dividend_yield": 2.45
   }
 }

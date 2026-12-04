@@ -1,14 +1,14 @@
 {
   "ticker": "GAIL",
-  "collected_at": "2026-12-02 23:15:22",
+  "collected_at": "2026-12-04 02:32:14",
   "company_info": {
     "name": "GAIL (India) Limited",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Gas",
-    "market_cap": 1245583114240,
-    "current_price": 189.44,
-    "pe_ratio": 9.866667,
-    "pb_ratio": 1.2873151,
+    "market_cap": 1249002127360,
+    "current_price": 189.96,
+    "pe_ratio": 9.89375,
+    "pb_ratio": 1.2908487,
     "roe": 0.13597,
     "debt_to_equity": 24.939,
     "revenue": 1590866345984,
@@ -16,6 +16,6 @@
     "eps": 19.2,
     "52_week_high": 192.3,
     "52_week_low": 134.36,
-    "dividend_yield": 2.88
+    "dividend_yield": 2.9
   }
 }
