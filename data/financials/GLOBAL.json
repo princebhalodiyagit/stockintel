@@ -1,14 +1,14 @@
 {
   "ticker": "GLOBAL",
-  "collected_at": "2026-12-04 02:33:07",
+  "collected_at": "2026-12-05 09:45:16",
   "company_info": {
     "name": "Global Education Limited",
     "sector": "Consumer Defensive",
     "industry": "Education & Training Services",
-    "market_cap": 7227504128,
-    "current_price": 141.99,
-    "pe_ratio": 18.321291,
-    "pb_ratio": 4.73095,
+    "market_cap": 7380717568,
+    "current_price": 145.0,
+    "pe_ratio": 18.709677,
+    "pb_ratio": 4.8312397,
     "roe": 0.2889,
     "debt_to_equity": -0.002,
     "revenue": 954966016,
@@ -16,6 +16,6 @@
     "eps": 7.75,
     "52_week_high": 151.09,
     "52_week_low": 73.36,
-    "dividend_yield": 0.69
+    "dividend_yield": 0.72
   }
 }

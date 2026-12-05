@@ -1,14 +1,14 @@
 {
   "ticker": "MASFIN",
-  "collected_at": "2026-12-04 02:43:24",
+  "collected_at": "2026-12-05 09:55:22",
   "company_info": {
     "name": "MAS Financial Services Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 45272616960,
-    "current_price": 249.5,
-    "pe_ratio": 10.786858,
-    "pb_ratio": 1.4058952,
+    "market_cap": 44682895360,
+    "current_price": 246.25,
+    "pe_ratio": 10.646347,
+    "pb_ratio": 1.387582,
     "roe": 0.1378,
     "debt_to_equity": 358.623,
     "revenue": 11148000256,
@@ -16,6 +16,6 @@
     "eps": 23.13,
     "52_week_high": 358.85,
     "52_week_low": 238.4,
-    "dividend_yield": 0.79
+    "dividend_yield": 0.8
   }
 }

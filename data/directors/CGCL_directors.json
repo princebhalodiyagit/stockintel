@@ -1,7 +1,7 @@
 {
   "ticker": "CGCL",
   "company": "Capri Global Capital Limited",
-  "collected_at": "2026-12-04 02:26:52",
+  "collected_at": "2026-12-05 09:39:14",
   "directors": [
     {
       "name": "Mr. Rajesh Chandra Sharma CA",
@@ -27,6 +27,13 @@
     {
       "name": "Ms. Divya  Sutar",
       "role": "President & Executive Director of Business Strategy",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Shweta  Mane-Daptardar",
+      "role": "Senior Vice President of Corporate Finance & Investor Relations",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Amit  Setia",
       "role": "Chief Business Officer of Car Loan Distribution",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Sanjeev  Srivastava",
-      "role": "Chief Risk Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

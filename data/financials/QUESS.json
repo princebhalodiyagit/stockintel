@@ -1,14 +1,14 @@
 {
   "ticker": "QUESS",
-  "collected_at": "2026-12-04 02:50:18",
+  "collected_at": "2026-12-05 10:02:15",
   "company_info": {
     "name": "Quess Corp Limited",
     "sector": "Industrials",
     "industry": "Staffing & Employment Services",
-    "market_cap": 49827639296,
-    "current_price": 337.55,
-    "pe_ratio": 18.395094,
-    "pb_ratio": 4.2173715,
+    "market_cap": 50012160000,
+    "current_price": 338.8,
+    "pe_ratio": 18.463215,
+    "pb_ratio": 4.232989,
     "roe": 0.24,
     "debt_to_equity": 10.807,
     "revenue": 164003315712,
@@ -16,6 +16,6 @@
     "eps": 18.35,
     "52_week_high": 388.75,
     "52_week_low": 166.3,
-    "dividend_yield": 3.12
+    "dividend_yield": 2.96
   }
 }

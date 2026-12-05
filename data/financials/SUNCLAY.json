@@ -1,14 +1,14 @@
 {
   "ticker": "SUNCLAY",
-  "collected_at": "2026-12-04 02:56:48",
+  "collected_at": "2026-12-05 10:08:45",
   "company_info": {
     "name": "Sundaram-Clayton Limited",
     "sector": "Industrials",
     "industry": "Metal Fabrication",
-    "market_cap": 22363627520,
-    "current_price": 1014.4,
-    "pe_ratio": 8.458267,
-    "pb_ratio": 1.8646237,
+    "market_cap": 22046162944,
+    "current_price": 1000.0,
+    "pe_ratio": 8.338198,
+    "pb_ratio": 1.8381542,
     "roe": 0.25501,
     "debt_to_equity": 128.904,
     "revenue": 23106600960,
@@ -16,6 +16,6 @@
     "eps": 119.93,
     "52_week_high": 1573.4,
     "52_week_low": 993.1,
-    "dividend_yield": 0.44
+    "dividend_yield": 0.45
   }
 }

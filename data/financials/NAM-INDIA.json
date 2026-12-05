@@ -1,14 +1,14 @@
 {
   "ticker": "NAM-INDIA",
-  "collected_at": "2026-12-04 02:45:23",
+  "collected_at": "2026-12-05 09:57:21",
   "company_info": {
     "name": "Nippon Life India Asset Management Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 614581665792,
-    "current_price": 960.0,
-    "pe_ratio": 38.61625,
-    "pb_ratio": 12.875882,
+    "market_cap": 622776090624,
+    "current_price": 972.8,
+    "pe_ratio": 39.131134,
+    "pb_ratio": 13.047561,
     "roe": 0.35324,
     "debt_to_equity": 1.614,
     "revenue": 32417200128,
@@ -16,6 +16,6 @@
     "eps": 24.86,
     "52_week_high": 1269.5,
     "52_week_low": 795.8,
-    "dividend_yield": 2.31
+    "dividend_yield": 2.26
   }
 }

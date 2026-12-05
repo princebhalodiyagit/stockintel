@@ -1,14 +1,14 @@
 {
   "ticker": "VISAKAIND",
-  "collected_at": "2026-12-04 03:01:28",
+  "collected_at": "2026-12-05 10:13:22",
   "company_info": {
     "name": "Visaka Industries Limited",
     "sector": "Industrials",
     "industry": "Building Products & Equipment",
-    "market_cap": 7129256960,
-    "current_price": 82.51,
-    "pe_ratio": 4.2973957,
-    "pb_ratio": 0.8622095,
+    "market_cap": 7128392704,
+    "current_price": 82.5,
+    "pe_ratio": 4.296875,
+    "pb_ratio": 0.862105,
     "roe": "N/A",
     "debt_to_equity": 36.591,
     "revenue": 17623994368,
@@ -16,6 +16,6 @@
     "eps": 19.2,
     "52_week_high": 104.41,
     "52_week_low": 50.2,
-    "dividend_yield": 2.7
+    "dividend_yield": 2.68
   }
 }

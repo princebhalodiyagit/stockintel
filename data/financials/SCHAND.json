@@ -1,14 +1,14 @@
 {
   "ticker": "SCHAND",
-  "collected_at": "2026-12-04 02:53:30",
+  "collected_at": "2026-12-05 10:05:29",
   "company_info": {
     "name": "S Chand And Company Limited",
     "sector": "Communication Services",
     "industry": "Publishing",
-    "market_cap": 4385744384,
-    "current_price": 124.34,
-    "pe_ratio": 7.5540705,
-    "pb_ratio": 0.4588327,
+    "market_cap": 4349061632,
+    "current_price": 123.3,
+    "pe_ratio": 7.4908876,
+    "pb_ratio": 0.45499498,
     "roe": 0.059320003,
     "debt_to_equity": 11.809,
     "revenue": 8091429888,
@@ -16,6 +16,6 @@
     "eps": 16.46,
     "52_week_high": 184.5,
     "52_week_low": 116.0,
-    "dividend_yield": 3.29
+    "dividend_yield": 3.24
   }
 }

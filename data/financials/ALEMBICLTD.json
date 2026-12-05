@@ -1,14 +1,14 @@
 {
   "ticker": "ALEMBICLTD",
-  "collected_at": "2026-12-04 02:20:46",
+  "collected_at": "2026-12-05 09:33:20",
   "company_info": {
     "name": "Alembic Limited",
     "sector": "Real Estate",
     "industry": "Real Estate - Development",
-    "market_cap": 27224008704,
-    "current_price": 106.02,
-    "pe_ratio": 7.6714907,
-    "pb_ratio": 1.0179157,
+    "market_cap": 27000608768,
+    "current_price": 105.15,
+    "pe_ratio": 7.6085386,
+    "pb_ratio": 1.0095627,
     "roe": 0.13623,
     "debt_to_equity": "N/A",
     "revenue": 2133597952,
@@ -16,6 +16,6 @@
     "eps": 13.82,
     "52_week_high": 118.23,
     "52_week_low": 70.46,
-    "dividend_yield": 2.2
+    "dividend_yield": 2.28
   }
 }

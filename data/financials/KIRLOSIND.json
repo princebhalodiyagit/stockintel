@@ -1,14 +1,14 @@
 {
   "ticker": "KIRLOSIND",
-  "collected_at": "2026-12-04 02:40:30",
+  "collected_at": "2026-12-05 09:52:31",
   "company_info": {
     "name": "Kirloskar Industries Limited",
     "sector": "Industrials",
     "industry": "Metal Fabrication",
-    "market_cap": 35510190080,
-    "current_price": 3377.2,
-    "pe_ratio": 23.848598,
-    "pb_ratio": 0.45051455,
+    "market_cap": 35408199680,
+    "current_price": 3367.5,
+    "pe_ratio": 23.7801,
+    "pb_ratio": 0.4492206,
     "roe": 0.037,
     "debt_to_equity": 14.253,
     "revenue": 73218498560,
@@ -16,6 +16,6 @@
     "eps": 141.61,
     "52_week_high": 4574.8,
     "52_week_low": 2463.0,
-    "dividend_yield": 0.38
+    "dividend_yield": 0.39
   }
 }

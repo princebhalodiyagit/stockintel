@@ -1,14 +1,14 @@
 {
   "ticker": "MAZDA",
-  "collected_at": "2026-12-04 02:43:35",
+  "collected_at": "2026-12-05 09:55:34",
   "company_info": {
     "name": "Mazda Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 5703119872,
-    "current_price": 284.8,
-    "pe_ratio": 14.802494,
-    "pb_ratio": 2.1599813,
+    "market_cap": 5610003456,
+    "current_price": 280.15,
+    "pe_ratio": 14.560811,
+    "pb_ratio": 2.1247146,
     "roe": 0.15423,
     "debt_to_equity": "N/A",
     "revenue": 2735810048,
@@ -16,6 +16,6 @@
     "eps": 19.24,
     "52_week_high": 343.2,
     "52_week_low": 159.2,
-    "dividend_yield": 1.38
+    "dividend_yield": 1.42
   }
 }

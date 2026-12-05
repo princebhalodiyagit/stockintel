@@ -1,14 +1,14 @@
 {
   "ticker": "GPTINFRA",
-  "collected_at": "2026-12-04 02:33:52",
+  "collected_at": "2026-12-05 09:45:59",
   "company_info": {
     "name": "GPT Infraprojects Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 14597638144,
-    "current_price": 115.52,
-    "pe_ratio": 15.547779,
-    "pb_ratio": 2.3290792,
+    "market_cap": 14531929088,
+    "current_price": 115.0,
+    "pe_ratio": 15.477793,
+    "pb_ratio": 2.3185952,
     "roe": 0.15946001,
     "debt_to_equity": 51.884,
     "revenue": 12920723456,
@@ -16,6 +16,6 @@
     "eps": 7.43,
     "52_week_high": 150.0,
     "52_week_low": 96.22,
-    "dividend_yield": 3.42
+    "dividend_yield": 3.46
   }
 }

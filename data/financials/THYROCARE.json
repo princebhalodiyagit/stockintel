@@ -1,14 +1,14 @@
 {
   "ticker": "THYROCARE",
-  "collected_at": "2026-12-04 02:58:50",
+  "collected_at": "2026-12-05 10:10:45",
   "company_info": {
     "name": "Thyrocare Technologies Limited",
     "sector": "Healthcare",
     "industry": "Diagnostics & Research",
-    "market_cap": 83751436288,
-    "current_price": 525.55,
-    "pe_ratio": 58.58974,
-    "pb_ratio": 15.718087,
+    "market_cap": 83663790080,
+    "current_price": 525.0,
+    "pe_ratio": 58.528427,
+    "pb_ratio": 15.701638,
     "roe": 0.26378,
     "debt_to_equity": 10.297,
     "revenue": 9303100416,
@@ -16,6 +16,6 @@
     "eps": 8.97,
     "52_week_high": 662.0,
     "52_week_low": 342.55,
-    "dividend_yield": 1.83
+    "dividend_yield": 1.78
   }
 }

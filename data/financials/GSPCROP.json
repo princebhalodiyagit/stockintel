@@ -1,14 +1,14 @@
 {
   "ticker": "GSPCROP",
-  "collected_at": "2026-12-04 02:34:20",
+  "collected_at": "2026-12-05 09:46:27",
   "company_info": {
     "name": "GSP Crop Science Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 23959482368,
-    "current_price": 515.05,
-    "pe_ratio": 25.765383,
-    "pb_ratio": 2.873778,
+    "market_cap": 23585007616,
+    "current_price": 507.0,
+    "pe_ratio": 25.362682,
+    "pb_ratio": 2.8288622,
     "roe": 0.124230005,
     "debt_to_equity": 35.269,
     "revenue": 16172309504,
@@ -16,6 +16,6 @@
     "eps": 19.99,
     "52_week_high": 667.95,
     "52_week_low": 328.0,
-    "dividend_yield": 0.19
+    "dividend_yield": 0.2
   }
 }

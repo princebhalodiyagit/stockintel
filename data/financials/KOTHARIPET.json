@@ -1,14 +1,14 @@
 {
   "ticker": "KOTHARIPET",
-  "collected_at": "2026-12-04 02:40:49",
+  "collected_at": "2026-12-05 09:52:50",
   "company_info": {
     "name": "Kothari Petrochemicals Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 6697308672,
-    "current_price": 113.81,
-    "pe_ratio": 9.163445,
-    "pb_ratio": 1.6629649,
+    "market_cap": 6667297280,
+    "current_price": 113.3,
+    "pe_ratio": 9.122383,
+    "pb_ratio": 1.6555129,
     "roe": 0.19784,
     "debt_to_equity": 0.45,
     "revenue": 5995619840,
@@ -16,6 +16,6 @@
     "eps": 12.42,
     "52_week_high": 155.47,
     "52_week_low": 94.75,
-    "dividend_yield": 1.73
+    "dividend_yield": 1.76
   }
 }

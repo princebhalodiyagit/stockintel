@@ -1,14 +1,14 @@
 {
   "ticker": "ORIENTCER",
-  "collected_at": "2026-12-04 02:47:39",
+  "collected_at": "2026-12-05 09:59:33",
   "company_info": {
     "name": "Orient Ceratech Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 4395544576,
-    "current_price": 36.74,
-    "pe_ratio": 16.043669,
-    "pb_ratio": 1.3950486,
+    "market_cap": 4344099328,
+    "current_price": 36.31,
+    "pe_ratio": 15.855896,
+    "pb_ratio": 1.3787211,
     "roe": 0.09342,
     "debt_to_equity": 23.133,
     "revenue": 4233785088,
@@ -16,6 +16,6 @@
     "eps": 2.29,
     "52_week_high": 56.64,
     "52_week_low": 34.0,
-    "dividend_yield": 0.94
+    "dividend_yield": 0.96
   }
 }

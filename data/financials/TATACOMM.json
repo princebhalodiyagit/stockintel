@@ -1,14 +1,14 @@
 {
   "ticker": "TATACOMM",
-  "collected_at": "2026-12-04 02:57:55",
+  "collected_at": "2026-12-05 10:09:51",
   "company_info": {
     "name": "Tata Communications Limited",
     "sector": "Communication Services",
     "industry": "Telecom Services",
-    "market_cap": 497629102080,
-    "current_price": 1745.2,
-    "pe_ratio": 44.87529,
-    "pb_ratio": 14.63112,
+    "market_cap": 499839467520,
+    "current_price": 1752.9,
+    "pe_ratio": 45.073284,
+    "pb_ratio": 14.695674,
     "roe": 0.3376,
     "debt_to_equity": 371.497,
     "revenue": 260138303488,
@@ -16,6 +16,6 @@
     "eps": 38.89,
     "52_week_high": 2110.0,
     "52_week_low": 1322.5,
-    "dividend_yield": 1.02
+    "dividend_yield": 0.99
   }
 }

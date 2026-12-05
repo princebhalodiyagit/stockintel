@@ -1,14 +1,14 @@
 {
   "ticker": "OAL",
-  "collected_at": "2026-12-04 02:47:06",
+  "collected_at": "2026-12-05 09:59:00",
   "company_info": {
     "name": "Oriental Aromatics Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 16900826112,
-    "current_price": 502.2,
-    "pe_ratio": 163.05196,
-    "pb_ratio": 2.5183158,
+    "market_cap": 16550828032,
+    "current_price": 491.8,
+    "pe_ratio": 159.67532,
+    "pb_ratio": 2.466164,
     "roe": 0.01556,
     "debt_to_equity": 66.061,
     "revenue": 11119429632,
@@ -16,6 +16,6 @@
     "eps": 3.08,
     "52_week_high": 645.0,
     "52_week_low": 228.0,
-    "dividend_yield": 0.11
+    "dividend_yield": 0.1
   }
 }

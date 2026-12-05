@@ -1,14 +1,14 @@
 {
   "ticker": "CHEMBOND",
-  "collected_at": "2026-12-04 02:26:57",
+  "collected_at": "2026-12-05 09:39:19",
   "company_info": {
     "name": "Chembond Material Technologies Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 2835706112,
-    "current_price": 210.86,
-    "pe_ratio": 18.776493,
-    "pb_ratio": 1.6986208,
+    "market_cap": 2810692096,
+    "current_price": 209.0,
+    "pe_ratio": 18.610865,
+    "pb_ratio": 1.6836373,
     "roe": "N/A",
     "debt_to_equity": 2.49,
     "revenue": 2648145920,
@@ -16,6 +16,6 @@
     "eps": 11.23,
     "52_week_high": 236.8,
     "52_week_low": 105.15,
-    "dividend_yield": 0.97
+    "dividend_yield": 0.96
   }
 }

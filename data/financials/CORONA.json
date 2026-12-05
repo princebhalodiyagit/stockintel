@@ -1,14 +1,14 @@
 {
   "ticker": "CORONA",
-  "collected_at": "2026-12-04 02:27:46",
+  "collected_at": "2026-12-05 09:40:08",
   "company_info": {
     "name": "CORONA Remedies Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - General",
     "market_cap": "N/A",
-    "current_price": 2251.4,
-    "pe_ratio": 70.0934,
-    "pb_ratio": 17.104523,
+    "current_price": 2350.0,
+    "pe_ratio": 73.16314,
+    "pb_ratio": 17.853615,
     "roe": 0.28267,
     "debt_to_equity": 14.304,
     "revenue": 15591100416,
@@ -16,6 +16,6 @@
     "eps": 32.12,
     "52_week_high": 2719.3,
     "52_week_low": 1336.6,
-    "dividend_yield": 0.46
+    "dividend_yield": 0.42
   }
 }

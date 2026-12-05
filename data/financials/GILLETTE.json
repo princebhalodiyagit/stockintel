@@ -1,14 +1,14 @@
 {
   "ticker": "GILLETTE",
-  "collected_at": "2026-12-04 02:32:56",
+  "collected_at": "2026-12-05 09:45:05",
   "company_info": {
     "name": "Gillette India Limited",
     "sector": "Consumer Defensive",
     "industry": "Household & Personal Products",
-    "market_cap": 241163190272,
-    "current_price": 7401.0,
-    "pe_ratio": 34.96811,
-    "pb_ratio": 22.467783,
+    "market_cap": 246018375680,
+    "current_price": 7550.0,
+    "pe_ratio": 35.6721,
+    "pb_ratio": 22.920115,
     "roe": 0.61142,
     "debt_to_equity": 0.002,
     "revenue": 32111200256,
@@ -16,6 +16,6 @@
     "eps": 211.65,
     "52_week_high": 8925.0,
     "52_week_low": 6860.0,
-    "dividend_yield": 2.46
+    "dividend_yield": 2.39
   }
 }

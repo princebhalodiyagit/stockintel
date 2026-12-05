@@ -1,14 +1,14 @@
 {
   "ticker": "GREENLAM",
-  "collected_at": "2026-12-04 02:34:03",
+  "collected_at": "2026-12-05 09:46:10",
   "company_info": {
     "name": "Greenlam Industries Limited",
     "sector": "Basic Materials",
     "industry": "Lumber & Wood Production",
-    "market_cap": 59607605248,
-    "current_price": 233.62,
-    "pe_ratio": 69.52976,
-    "pb_ratio": 4.8988237,
+    "market_cap": 58683969536,
+    "current_price": 230.0,
+    "pe_ratio": 68.452385,
+    "pb_ratio": 4.822915,
     "roe": 0.07293,
     "debt_to_equity": 90.087,
     "revenue": 32359100416,
@@ -16,6 +16,6 @@
     "eps": 3.36,
     "52_week_high": 278.55,
     "52_week_low": 195.61,
-    "dividend_yield": 0.17
+    "dividend_yield": 0.18
   }
 }

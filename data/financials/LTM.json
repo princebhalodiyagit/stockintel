@@ -1,14 +1,14 @@
 {
   "ticker": "LTM",
-  "collected_at": "2026-12-04 02:42:16",
+  "collected_at": "2026-12-05 09:54:15",
   "company_info": {
     "name": "LTM Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 1244931424256,
-    "current_price": 4198.8,
-    "pe_ratio": 24.649525,
-    "pb_ratio": 4.811231,
+    "market_cap": 1263314141184,
+    "current_price": 4260.8,
+    "pe_ratio": 25.013502,
+    "pb_ratio": 4.882274,
     "roe": 0.21041,
     "debt_to_equity": 9.186,
     "revenue": 454882983936,
@@ -16,6 +16,6 @@
     "eps": 170.34,
     "52_week_high": 6429.5,
     "52_week_low": 3528.0,
-    "dividend_yield": 1.84
+    "dividend_yield": 1.83
   }
 }

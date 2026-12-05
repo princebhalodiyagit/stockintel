@@ -1,14 +1,14 @@
 {
   "ticker": "DODLA",
-  "collected_at": "2026-12-04 02:29:37",
+  "collected_at": "2026-12-05 09:41:54",
   "company_info": {
     "name": "Dodla Dairy Limited",
     "sector": "Consumer Defensive",
     "industry": "Food Distribution",
-    "market_cap": 62783148032,
-    "current_price": 1040.7,
-    "pe_ratio": 29.110489,
-    "pb_ratio": 3.6498115,
+    "market_cap": 63344197632,
+    "current_price": 1050.0,
+    "pe_ratio": 29.37063,
+    "pb_ratio": 3.6824274,
     "roe": 0.13262,
     "debt_to_equity": 4.17,
     "revenue": 44934709248,
@@ -16,6 +16,6 @@
     "eps": 35.75,
     "52_week_high": 1270.0,
     "52_week_low": 923.7,
-    "dividend_yield": 0.48
+    "dividend_yield": 0.47
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "EIHOTEL",
-  "collected_at": "2026-12-04 02:30:19",
+  "collected_at": "2026-12-05 09:42:34",
   "company_info": {
     "name": "EIH Limited",
     "sector": "Consumer Cyclical",
     "industry": "Lodging",
-    "market_cap": 224505741312,
-    "current_price": 359.0,
-    "pe_ratio": 29.13961,
-    "pb_ratio": 4.1349444,
+    "market_cap": 219440283648,
+    "current_price": 350.9,
+    "pe_ratio": 28.482143,
+    "pb_ratio": 4.041649,
     "roe": 0.14716,
     "debt_to_equity": 5.276,
     "revenue": 31710619648,
@@ -16,6 +16,6 @@
     "eps": 12.32,
     "52_week_high": 391.9,
     "52_week_low": 271.15,
-    "dividend_yield": 0.42
+    "dividend_yield": 0.43
   }
 }

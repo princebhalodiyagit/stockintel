@@ -1,14 +1,14 @@
 {
   "ticker": "CREST",
-  "collected_at": "2026-12-04 02:27:59",
+  "collected_at": "2026-12-05 09:40:19",
   "company_info": {
     "name": "Crest Ventures Limited",
     "sector": "Financial Services",
     "industry": "Financial Conglomerates",
-    "market_cap": 9557273600,
-    "current_price": 338.05,
-    "pe_ratio": 23.806337,
-    "pb_ratio": 0.7136991,
+    "market_cap": 9612403712,
+    "current_price": 340.0,
+    "pe_ratio": 23.943663,
+    "pb_ratio": 0.717816,
     "roe": 0.029560002,
     "debt_to_equity": 15.467,
     "revenue": 1352307968,
@@ -16,6 +16,6 @@
     "eps": 14.2,
     "52_week_high": 414.0,
     "52_week_low": 298.15,
-    "dividend_yield": 0.29
+    "dividend_yield": 0.3
   }
 }

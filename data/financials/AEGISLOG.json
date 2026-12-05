@@ -1,14 +1,14 @@
 {
   "ticker": "AEGISLOG",
-  "collected_at": "2026-12-04 02:20:00",
+  "collected_at": "2026-12-05 09:32:36",
   "company_info": {
     "name": "Aegis Logistics Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Refining & Marketing",
-    "market_cap": 521409953792,
-    "current_price": 1372.4,
-    "pe_ratio": 34.586693,
-    "pb_ratio": 7.2399244,
+    "market_cap": 531515965440,
+    "current_price": 1399.0,
+    "pe_ratio": 35.257057,
+    "pb_ratio": 7.380249,
     "roe": 0.17274,
     "debt_to_equity": 51.01,
     "revenue": 88899854336,
@@ -16,6 +16,6 @@
     "eps": 39.68,
     "52_week_high": 1528.7,
     "52_week_low": 576.1,
-    "dividend_yield": 1.0
+    "dividend_yield": 0.96
   }
 }

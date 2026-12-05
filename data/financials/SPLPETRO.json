@@ -1,14 +1,14 @@
 {
   "ticker": "SPLPETRO",
-  "collected_at": "2026-12-04 02:55:54",
+  "collected_at": "2026-12-05 10:07:53",
   "company_info": {
     "name": "Supreme Petrochem Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 130679332864,
-    "current_price": 694.95,
-    "pe_ratio": 24.521877,
-    "pb_ratio": 5.1098514,
+    "market_cap": 129156194304,
+    "current_price": 686.85,
+    "pe_ratio": 24.236061,
+    "pb_ratio": 5.0502934,
     "roe": 0.22323,
     "debt_to_equity": 4.537,
     "revenue": 65810923520,
@@ -16,6 +16,6 @@
     "eps": 28.34,
     "52_week_high": 899.0,
     "52_week_low": 462.3,
-    "dividend_yield": 1.54
+    "dividend_yield": 1.53
   }
 }

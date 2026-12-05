@@ -1,14 +1,14 @@
 {
   "ticker": "UNIONBANK",
-  "collected_at": "2026-12-04 03:00:20",
+  "collected_at": "2026-12-05 10:12:14",
   "company_info": {
     "name": "Union Bank of India",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 1583591456768,
-    "current_price": 207.45,
-    "pe_ratio": 7.075375,
-    "pb_ratio": 1.1098449,
+    "market_cap": 1595194605568,
+    "current_price": 208.97,
+    "pe_ratio": 7.127217,
+    "pb_ratio": 1.1179769,
     "roe": 0.16291,
     "debt_to_equity": "N/A",
     "revenue": 530627002368,
@@ -16,6 +16,6 @@
     "eps": 29.32,
     "52_week_high": 219.72,
     "52_week_low": 145.87,
-    "dividend_yield": 2.36
+    "dividend_yield": 2.39
   }
 }

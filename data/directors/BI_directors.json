@@ -1,7 +1,7 @@
 {
   "ticker": "BI",
   "company": "Bilcare Limited",
-  "collected_at": "2026-12-04 02:25:01",
+  "collected_at": "2026-12-05 09:37:27",
   "directors": [
     {
       "name": "Mr. Mohan Harakchand Bhandari",
@@ -18,18 +18,18 @@
       "total_pay": 6389000
     },
     {
-      "name": "Mr. Shreyans Mohan Bhandari",
-      "role": "MD & Director",
-      "age": 33,
-      "year_born": 1992,
-      "total_pay": 360000
-    },
-    {
       "name": "Mr. Mayur  Dave",
       "role": "Company Secretary & Compliance Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Shreyans Mohan Bhandari",
+      "role": "MD & Director",
+      "age": 33,
+      "year_born": 1992,
+      "total_pay": 360000
     }
   ]
 }

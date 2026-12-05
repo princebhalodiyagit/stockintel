@@ -1,14 +1,14 @@
 {
   "ticker": "BIMETAL",
-  "collected_at": "2026-12-04 02:25:05",
+  "collected_at": "2026-12-05 09:37:32",
   "company_info": {
     "name": "Bimetal Bearings Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 2348358912,
-    "current_price": 613.95,
-    "pe_ratio": 20.182446,
-    "pb_ratio": 1.0172567,
+    "market_cap": 2346637568,
+    "current_price": 613.5,
+    "pe_ratio": 20.167652,
+    "pb_ratio": 1.0165111,
     "roe": 0.05136,
     "debt_to_equity": 4.94,
     "revenue": 3259156992,
@@ -16,6 +16,6 @@
     "eps": 30.42,
     "52_week_high": 750.75,
     "52_week_low": 470.9,
-    "dividend_yield": 2.15
+    "dividend_yield": 2.2
   }
 }

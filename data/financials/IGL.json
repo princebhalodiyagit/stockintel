@@ -1,14 +1,14 @@
 {
   "ticker": "IGL",
-  "collected_at": "2026-12-04 02:36:38",
+  "collected_at": "2026-12-05 09:48:41",
   "company_info": {
     "name": "Indraprastha Gas Limited",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Gas",
-    "market_cap": 209594236928,
-    "current_price": 149.71,
-    "pe_ratio": 20.967789,
-    "pb_ratio": 2.095546,
+    "market_cap": 205100220416,
+    "current_price": 146.5,
+    "pe_ratio": 20.518208,
+    "pb_ratio": 2.0506144,
     "roe": 0.086969994,
     "debt_to_equity": 0.803,
     "revenue": 179349094400,
@@ -16,6 +16,6 @@
     "eps": 7.14,
     "52_week_high": 199.2,
     "52_week_low": 125.63,
-    "dividend_yield": 3.12
+    "dividend_yield": 3.23
   }
 }

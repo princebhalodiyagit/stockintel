@@ -1,14 +1,14 @@
 {
   "ticker": "SASKEN",
-  "collected_at": "2026-12-04 02:53:13",
+  "collected_at": "2026-12-05 10:05:12",
   "company_info": {
     "name": "Sasken Technologies Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 28976250880,
-    "current_price": 1907.4,
-    "pe_ratio": 34.53558,
-    "pb_ratio": 3.2820737,
+    "market_cap": 29167663104,
+    "current_price": 1920.0,
+    "pe_ratio": 34.763714,
+    "pb_ratio": 3.3037546,
     "roe": 0.10139,
     "debt_to_equity": 12.939,
     "revenue": 12443394048,
@@ -16,6 +16,6 @@
     "eps": 55.23,
     "52_week_high": 2780.2,
     "52_week_low": 991.0,
-    "dividend_yield": 1.29
+    "dividend_yield": 1.31
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "IEX",
-  "collected_at": "2026-12-04 02:36:28",
+  "collected_at": "2026-12-05 09:48:31",
   "company_info": {
     "name": "Indian Energy Exchange Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 96684728320,
-    "current_price": 108.72,
-    "pe_ratio": 18.521296,
-    "pb_ratio": 6.644665,
+    "market_cap": 98072035328,
+    "current_price": 110.28,
+    "pe_ratio": 18.787052,
+    "pb_ratio": 6.7400074,
     "roe": 0.38612998,
     "debt_to_equity": 0.599,
     "revenue": 7852710912,
@@ -16,6 +16,6 @@
     "eps": 5.87,
     "52_week_high": 160.27,
     "52_week_low": 99.5,
-    "dividend_yield": 3.63
+    "dividend_yield": 3.61
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "REDINGTON",
-  "collected_at": "2026-12-04 02:51:06",
+  "collected_at": "2026-12-05 10:03:02",
   "company_info": {
     "name": "Redington Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 248760631296,
-    "current_price": 318.2,
-    "pe_ratio": 13.931699,
-    "pb_ratio": 2.3103175,
+    "market_cap": 243131842560,
+    "current_price": 311.0,
+    "pe_ratio": 13.616463,
+    "pb_ratio": 2.2580411,
     "roe": 0.15549,
     "debt_to_equity": 58.45,
     "revenue": 1421132955648,
@@ -16,6 +16,6 @@
     "eps": 22.84,
     "52_week_high": 419.5,
     "52_week_low": 191.31,
-    "dividend_yield": 1.91
+    "dividend_yield": 1.93
   }
 }

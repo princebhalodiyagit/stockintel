@@ -1,14 +1,14 @@
 {
   "ticker": "NHPC",
-  "collected_at": "2026-12-04 02:46:14",
+  "collected_at": "2026-12-05 09:58:11",
   "company_info": {
     "name": "NHPC Limited",
     "sector": "Utilities",
     "industry": "Utilities - Renewable",
-    "market_cap": 791046455296,
-    "current_price": 78.75,
-    "pe_ratio": 18.313953,
-    "pb_ratio": 1.811011,
+    "market_cap": 787028443136,
+    "current_price": 78.35,
+    "pe_ratio": 18.220928,
+    "pb_ratio": 1.801812,
     "roe": 0.09624,
     "debt_to_equity": 118.326,
     "revenue": 133271199744,
@@ -16,6 +16,6 @@
     "eps": 4.3,
     "52_week_high": 86.83,
     "52_week_low": 68.79,
-    "dividend_yield": 2.06
+    "dividend_yield": 2.05
   }
 }

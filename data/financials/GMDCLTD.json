@@ -1,14 +1,14 @@
 {
   "ticker": "GMDCLTD",
-  "collected_at": "2026-12-04 02:33:15",
+  "collected_at": "2026-12-05 09:45:24",
   "company_info": {
     "name": "Gujarat Mineral Development Corporation Limited",
     "sector": "Energy",
     "industry": "Thermal Coal",
-    "market_cap": 145707597824,
-    "current_price": 458.2,
-    "pe_ratio": 22.039442,
-    "pb_ratio": 2.0540638,
+    "market_cap": 143895003136,
+    "current_price": 452.5,
+    "pe_ratio": 21.76527,
+    "pb_ratio": 2.028511,
     "roe": 0.09573,
     "debt_to_equity": 4.829,
     "revenue": 32028100608,
@@ -16,6 +16,6 @@
     "eps": 20.79,
     "52_week_high": 771.9,
     "52_week_low": 394.55,
-    "dividend_yield": 2.07
+    "dividend_yield": 2.1
   }
 }

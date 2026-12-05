@@ -1,14 +1,14 @@
 {
   "ticker": "AUSOMENT",
-  "collected_at": "2026-12-04 02:23:04",
+  "collected_at": "2026-12-05 09:35:33",
   "company_info": {
     "name": "AuSom Enterprise Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 1810569984,
-    "current_price": 132.9,
-    "pe_ratio": 6.7736998,
-    "pb_ratio": 0.9875681,
+    "market_cap": 1828961792,
+    "current_price": 134.25,
+    "pe_ratio": 6.8425074,
+    "pb_ratio": 0.99759984,
     "roe": 0.15634,
     "debt_to_equity": 14.103,
     "revenue": 51354652672,
@@ -16,6 +16,6 @@
     "eps": 19.62,
     "52_week_high": 178.0,
     "52_week_low": 93.05,
-    "dividend_yield": 0.75
+    "dividend_yield": 0.74
   }
 }

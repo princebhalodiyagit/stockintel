@@ -1,14 +1,14 @@
 {
   "ticker": "MPHASIS",
-  "collected_at": "2026-12-04 02:44:50",
+  "collected_at": "2026-12-05 09:56:48",
   "company_info": {
     "name": "Mphasis Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 454635945984,
-    "current_price": 2380.0,
-    "pe_ratio": 22.718594,
-    "pb_ratio": 4.2088513,
+    "market_cap": 452343660544,
+    "current_price": 2368.0,
+    "pe_ratio": 22.604048,
+    "pb_ratio": 4.18763,
     "roe": 0.19613001,
     "debt_to_equity": 29.582,
     "revenue": 172102303744,
@@ -16,6 +16,6 @@
     "eps": 104.76,
     "52_week_high": 2975.0,
     "52_week_low": 2013.0,
-    "dividend_yield": 2.56
+    "dividend_yield": 2.62
   }
 }

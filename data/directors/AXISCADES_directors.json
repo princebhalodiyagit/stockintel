@@ -1,7 +1,7 @@
 {
   "ticker": "AXISCADES",
   "company": "AXISCADES Technologies Limited",
-  "collected_at": "2026-12-04 02:23:24",
+  "collected_at": "2026-12-05 09:35:53",
   "directors": [
     {
       "name": "Dr. Sampath  Ravinarayanan",
@@ -39,13 +39,6 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Mukund  Santhanam",
-      "role": "Chief Business Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
       "name": "Ms. Sonal Kishore Dudani",
       "role": "Company Secretary & Compliance Officer",
       "age": "N/A",
@@ -71,6 +64,13 @@
       "role": "Senior Vice President",
       "age": 48,
       "year_born": 1977,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Abhay  Sharma",
+      "role": "Senior VP & VP of Aerospace-Europe",
+      "age": 52,
+      "year_born": 1973,
       "total_pay": "N/A"
     }
   ]

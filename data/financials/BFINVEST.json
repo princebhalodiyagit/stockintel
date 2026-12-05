@@ -1,14 +1,14 @@
 {
   "ticker": "BFINVEST",
-  "collected_at": "2026-12-04 02:24:43",
+  "collected_at": "2026-12-05 09:37:10",
   "company_info": {
     "name": "BF Investment Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 15988025344,
-    "current_price": 424.45,
-    "pe_ratio": 4.0012255,
-    "pb_ratio": 0.16766772,
+    "market_cap": 15967307776,
+    "current_price": 423.9,
+    "pe_ratio": 3.9960406,
+    "pb_ratio": 0.16745044,
     "roe": 0.04768,
     "debt_to_equity": 0.001,
     "revenue": 799329984,
@@ -16,6 +16,6 @@
     "eps": 106.08,
     "52_week_high": 584.7,
     "52_week_low": 315.0,
-    "dividend_yield": 7.15
+    "dividend_yield": 7.11
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "NATIONALUM",
-  "collected_at": "2026-12-04 02:45:29",
+  "collected_at": "2026-12-05 09:57:27",
   "company_info": {
     "name": "National Aluminium Company Limited",
     "sector": "Basic Materials",
     "industry": "Aluminum",
-    "market_cap": 556040257536,
-    "current_price": 302.75,
-    "pe_ratio": 7.7707906,
-    "pb_ratio": 2.2339382,
+    "market_cap": 552734359552,
+    "current_price": 300.95,
+    "pe_ratio": 7.72459,
+    "pb_ratio": 2.2206564,
     "roe": 0.31995,
     "debt_to_equity": 0.233,
     "revenue": 204655902720,
@@ -16,6 +16,6 @@
     "eps": 38.96,
     "52_week_high": 445.15,
     "52_week_low": 259.3,
-    "dividend_yield": 3.94
+    "dividend_yield": 3.99
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "GODREJPROP",
-  "collected_at": "2026-12-04 02:33:36",
+  "collected_at": "2026-12-05 09:45:43",
   "company_info": {
     "name": "Godrej Properties Limited",
     "sector": "Real Estate",
     "industry": "Real Estate - Development",
-    "market_cap": 558895661056,
-    "current_price": 1855.4,
-    "pe_ratio": 41.41518,
-    "pb_ratio": 2.8856084,
+    "market_cap": 549919064064,
+    "current_price": 1825.6,
+    "pe_ratio": 40.75,
+    "pb_ratio": 2.8392618,
     "roe": 0.06998,
     "debt_to_equity": 102.423,
     "revenue": 63978299392,
@@ -16,6 +16,6 @@
     "eps": 44.8,
     "52_week_high": 2180.0,
     "52_week_low": 1434.0,
-    "dividend_yield": 0.53
+    "dividend_yield": 0.55
   }
 }

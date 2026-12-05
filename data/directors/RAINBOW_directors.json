@@ -1,7 +1,7 @@
 {
   "ticker": "RAINBOW",
   "company": "Rainbow Childrens Medicare Limited",
-  "collected_at": "2026-12-04 02:50:31",
+  "collected_at": "2026-12-05 10:02:27",
   "directors": [
     {
       "name": "Dr. Ramesh  Kancharla M. D. Peds",
@@ -19,9 +19,9 @@
     },
     {
       "name": "Ms. Shreya  Mitra",
-      "role": "Group Company Secretary & Compliance Officer",
-      "age": 31,
-      "year_born": 1994,
+      "role": "Nodal Officer, Group Company Secretary & Compliance Officer",
+      "age": 32,
+      "year_born": 1993,
       "total_pay": "N/A"
     },
     {
@@ -34,6 +34,13 @@
     {
       "name": "Mr. Sudarshan  Patodia",
       "role": "Group Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Bhushan  Khandelwal",
+      "role": "Head of Investor Relations",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

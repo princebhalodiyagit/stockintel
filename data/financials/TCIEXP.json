@@ -1,14 +1,14 @@
 {
   "ticker": "TCIEXP",
-  "collected_at": "2026-12-04 02:58:10",
+  "collected_at": "2026-12-05 10:10:06",
   "company_info": {
     "name": "TCI Express Limited",
     "sector": "Industrials",
     "industry": "Integrated Freight & Logistics",
-    "market_cap": 14891346944,
-    "current_price": 387.35,
-    "pe_ratio": 17.991175,
-    "pb_ratio": 1.8331236,
+    "market_cap": 14877891584,
+    "current_price": 387.0,
+    "pe_ratio": 17.974918,
+    "pb_ratio": 1.8314672,
     "roe": 0.098179996,
     "debt_to_equity": 8.547,
     "revenue": 12935499776,
@@ -16,6 +16,6 @@
     "eps": 21.53,
     "52_week_high": 625.0,
     "52_week_low": 372.15,
-    "dividend_yield": 1.78
+    "dividend_yield": 1.81
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "WIPRO",
-  "collected_at": "2026-12-04 03:02:24",
+  "collected_at": "2026-12-05 10:14:17",
   "company_info": {
     "name": "Wipro Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 1885330735104,
-    "current_price": 190.55,
-    "pe_ratio": 14.968579,
-    "pb_ratio": 2.371795,
+    "market_cap": 1934207877120,
+    "current_price": 195.49,
+    "pe_ratio": 15.356639,
+    "pb_ratio": 2.4332838,
     "roe": 0.15939,
     "debt_to_equity": 27.753,
     "revenue": 970234003456,
@@ -16,6 +16,6 @@
     "eps": 12.73,
     "52_week_high": 273.1,
     "52_week_low": 156.79,
-    "dividend_yield": 4.14
+    "dividend_yield": 4.09
   }
 }

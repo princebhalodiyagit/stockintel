@@ -1,14 +1,14 @@
 {
   "ticker": "ONGC",
-  "collected_at": "2026-12-04 02:47:26",
+  "collected_at": "2026-12-05 09:59:20",
   "company_info": {
     "name": "Oil and Natural Gas Corporation Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Integrated",
-    "market_cap": 2810937606144,
-    "current_price": 223.44,
-    "pe_ratio": 5.681159,
-    "pb_ratio": 0.7016949,
+    "market_cap": 2794457399296,
+    "current_price": 222.13,
+    "pe_ratio": 5.6478515,
+    "pb_ratio": 0.697581,
     "roe": 0.121429995,
     "debt_to_equity": 42.217,
     "revenue": 6908935143424,
@@ -16,6 +16,6 @@
     "eps": 39.33,
     "52_week_high": 307.5,
     "52_week_low": 218.53,
-    "dividend_yield": 9.62
+    "dividend_yield": 9.57
   }
 }

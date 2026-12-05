@@ -1,14 +1,14 @@
 {
   "ticker": "ELDEHSG",
-  "collected_at": "2026-12-04 02:30:25",
+  "collected_at": "2026-12-05 09:42:40",
   "company_info": {
     "name": "Eldeco Housing and Industries Limited",
     "sector": "Real Estate",
     "industry": "Real Estate Services",
-    "market_cap": 7734146048,
-    "current_price": 786.55,
-    "pe_ratio": 18.86211,
-    "pb_ratio": 1.8321985,
+    "market_cap": 7523228160,
+    "current_price": 765.1,
+    "pe_ratio": 18.347721,
+    "pb_ratio": 1.7822326,
     "roe": 0.101,
     "debt_to_equity": 28.628,
     "revenue": 2041043968,
@@ -16,6 +16,6 @@
     "eps": 41.7,
     "52_week_high": 1044.1,
     "52_week_low": 701.55,
-    "dividend_yield": 1.13
+    "dividend_yield": 1.18
   }
 }

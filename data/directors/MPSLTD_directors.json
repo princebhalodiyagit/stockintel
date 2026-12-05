@@ -1,7 +1,7 @@
 {
   "ticker": "MPSLTD",
   "company": "MPS Limited",
-  "collected_at": "2026-12-04 02:44:52",
+  "collected_at": "2026-12-05 09:56:50",
   "directors": [
     {
       "name": "Mr. Rahul  Arora",
@@ -18,8 +18,15 @@
       "total_pay": 11962000
     },
     {
-      "name": "Mr. Vijendra Narendra Kumar",
+      "name": "Mr. Ramneek  Thukral",
       "role": "Chief Technology Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Vijendra Narendra Kumar",
+      "role": "Chief Information Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Rajesh  Jumani",
       "role": "Global Chief Revenue Officer of MPS Interactive",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. David  Goodman",
-      "role": "Managing Director of North America",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

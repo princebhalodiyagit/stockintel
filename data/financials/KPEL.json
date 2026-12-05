@@ -1,14 +1,14 @@
 {
   "ticker": "KPEL",
-  "collected_at": "2026-12-04 02:40:55",
+  "collected_at": "2026-12-05 09:52:56",
   "company_info": {
     "name": "K.P. Energy Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 11320248320,
-    "current_price": 166.97,
-    "pe_ratio": 6.4666924,
-    "pb_ratio": 1.944768,
+    "market_cap": 11120921600,
+    "current_price": 164.03,
+    "pe_ratio": 6.352827,
+    "pb_ratio": 1.9105245,
     "roe": 0.36209,
     "debt_to_equity": 87.628,
     "revenue": 20349171712,
@@ -16,6 +16,6 @@
     "eps": 25.82,
     "52_week_high": 434.0,
     "52_week_low": 154.86,
-    "dividend_yield": 0.41
+    "dividend_yield": 0.43
   }
 }
