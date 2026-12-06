@@ -1,7 +1,7 @@
 {
   "ticker": "PWL",
   "company": "Physicswallah Limited",
-  "collected_at": "2026-12-05 10:02:11",
+  "collected_at": "2026-12-06 09:46:36",
   "directors": [
     {
       "name": "Mr. Alakh  Pandey",
@@ -34,6 +34,13 @@
     {
       "name": "Mr. Gopal  Sharma",
       "role": "Chief Operating Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Puneet  Kala",
+      "role": "Chief Technology Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

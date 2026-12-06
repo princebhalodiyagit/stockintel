@@ -1,14 +1,21 @@
 {
   "ticker": "MANORAMA",
   "company": "Manorama Industries Limited",
-  "collected_at": "2026-12-05 09:55:07",
+  "collected_at": "2026-12-06 09:38:43",
   "directors": [
     {
-      "name": "Mr. Ashish Ramesh Saraf",
-      "role": "Chairman & MD",
-      "age": 54,
-      "year_born": 1971,
-      "total_pay": 98500000
+      "name": "Mr. Mudit Kumar Singh",
+      "role": "Chairman & Whole Time Director",
+      "age": 64,
+      "year_born": 1961,
+      "total_pay": 340000
+    },
+    {
+      "name": "Mr. Deep  Saraf",
+      "role": "MD & Director",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 23073000
     },
     {
       "name": "Ms. Vinita Ashish Saraf",
@@ -44,13 +51,6 @@
       "age": 50,
       "year_born": 1975,
       "total_pay": 418075000
-    },
-    {
-      "name": "Mr. Deep  Saraf",
-      "role": "Deputy CEO & Chief Coordinator",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": 23073000
     },
     {
       "name": "Mr. Sandeep  Agrawal",

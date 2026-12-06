@@ -1,7 +1,7 @@
 {
   "ticker": "PTCIL",
   "company": "PTC Industries Limited",
-  "collected_at": "2026-12-05 10:02:02",
+  "collected_at": "2026-12-06 09:46:27",
   "directors": [
     {
       "name": "Mr. Sachin  Agarwal",
@@ -39,6 +39,13 @@
       "total_pay": 4637937
     },
     {
+      "name": "Vatsal  Vashishtha",
+      "role": "Vice President of Strategy and Execution",
+      "age": 34,
+      "year_born": 1991,
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Rakesh Kumar Jha",
       "role": "Senior Manager of Operation",
       "age": 42,
@@ -64,13 +71,6 @@
       "role": "Senior Manager of Machine Shop",
       "age": 45,
       "year_born": 1980,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Vatsal  Vashishtha",
-      "role": "Vice President of Strategy and Execution",
-      "age": 34,
-      "year_born": 1991,
       "total_pay": "N/A"
     }
   ]

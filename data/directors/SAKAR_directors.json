@@ -1,7 +1,7 @@
 {
   "ticker": "SAKAR",
   "company": "Sakar Healthcare Limited",
-  "collected_at": "2026-12-05 10:04:41",
+  "collected_at": "2026-12-06 09:49:20",
   "directors": [
     {
       "name": "Mr. Sanjay Surendra Shah",
@@ -43,6 +43,13 @@
       "role": "Company Secretary & Compliance Officer",
       "age": 35,
       "year_born": 1990,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Bikramjit  Ghosh",
+      "role": "Vice President of Strategy & Business Development",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

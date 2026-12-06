@@ -1,7 +1,7 @@
 {
   "ticker": "SOUTHBANK",
   "company": "The South Indian Bank Limited",
-  "collected_at": "2026-12-05 10:07:40",
+  "collected_at": "2026-12-06 09:52:40",
   "directors": [
     {
       "name": "Mr. Dolphy  Jose",
@@ -32,11 +32,11 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Ms. Chithra  H. F.C.A.",
-      "role": "Senior GM & Chief Compliance Officer",
-      "age": 56,
-      "year_born": 1969,
-      "total_pay": 2217272
+      "name": "Mr. S.  Vijith",
+      "role": "Interim Chief Compliance Officer, GM & Head of Internal Audit",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     },
     {
       "name": "Mr. Jimmy  Mathew A.C.M.A., A.C.S.",
@@ -44,13 +44,6 @@
       "age": 48,
       "year_born": 1977,
       "total_pay": 2170906
-    },
-    {
-      "name": "Mr. S.  Vijith",
-      "role": "GM & Head of Internal Audit",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
     },
     {
       "name": "Mr. Nandakumar  G.",
@@ -65,6 +58,13 @@
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Chithra  H. F.C.A.",
+      "role": "Executive Officer",
+      "age": 57,
+      "year_born": 1968,
+      "total_pay": 2217272
     },
     {
       "name": "Mr. Sreekumar  Chengath",

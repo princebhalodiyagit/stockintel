@@ -1,7 +1,7 @@
 {
   "ticker": "DABUR",
   "company": "Dabur India Limited",
-  "collected_at": "2026-12-05 09:40:38",
+  "collected_at": "2026-12-06 09:22:17",
   "directors": [
     {
       "name": "Mr. Pritam Das Narang AICWA, B.Com, FCA, FCS, MIIA (USA)",
@@ -12,7 +12,7 @@
     },
     {
       "name": "Mr. Ankush  Jain",
-      "role": "Chief Financial Officer",
+      "role": "CFO & Compliance Officer",
       "age": 50,
       "year_born": 1975,
       "total_pay": "N/A"
@@ -29,13 +29,6 @@
       "role": "General Manager of IR & M&A",
       "age": "N/A",
       "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Ashok Kumar Jain B.Com., C.A., C.S., L.L.B.",
-      "role": "EVP of Finance, Joint Chief Risk Officer & Chief Compliance Officer",
-      "age": 62,
-      "year_born": 1963,
       "total_pay": "N/A"
     },
     {
@@ -71,6 +64,13 @@
       "role": "Head of Corporate Social Responsibility",
       "age": 74,
       "year_born": 1951,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Adarsh  Sharma B.Com., M.B.A.",
+      "role": "Executive Vice President of Sales",
+      "age": 62,
+      "year_born": 1963,
       "total_pay": "N/A"
     }
   ]

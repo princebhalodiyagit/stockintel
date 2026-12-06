@@ -1,7 +1,7 @@
 {
   "ticker": "HEIDELBERG",
   "company": "HeidelbergCement India Limited",
-  "collected_at": "2026-12-05 09:47:21",
+  "collected_at": "2026-12-06 09:29:58",
   "directors": [
     {
       "name": "Mr. Joydeep  Mukherjee",
@@ -39,13 +39,6 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Ms. Poonam  Sharma B.Sc, MBA",
-      "role": "Director of Human Resources",
-      "age": 60,
-      "year_born": 1965,
-      "total_pay": "N/A"
-    },
-    {
       "name": "Ms. Anu  Mehta",
       "role": "Director of \u00adHuman Resources",
       "age": "N/A",
@@ -71,6 +64,13 @@
       "role": "Head of Works-Damoh",
       "age": 52,
       "year_born": 1973,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Gulshan  Bajaj",
+      "role": "Head of Internal Audit",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

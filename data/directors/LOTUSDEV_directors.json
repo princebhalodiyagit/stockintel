@@ -1,7 +1,7 @@
 {
   "ticker": "LOTUSDEV",
   "company": "Sri Lotus Developers and Realty Limited",
-  "collected_at": "2026-12-05 09:54:08",
+  "collected_at": "2026-12-06 09:37:37",
   "directors": [
     {
       "name": "Mr. Anand Kamalnayan Pandit",
@@ -53,13 +53,6 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Paarth Deepak Chheda",
-      "role": "President of Business Development & Executive Director",
-      "age": 34,
-      "year_born": 1991,
-      "total_pay": "N/A"
-    },
-    {
       "name": "Mr. Yogesh  Shah",
       "role": "President of Liasoning",
       "age": "N/A",
@@ -69,6 +62,13 @@
     {
       "name": "Mr. Nirav  Chandan",
       "role": "President of Engineering",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Dharmesh  Chevli",
+      "role": "Chief Architect",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

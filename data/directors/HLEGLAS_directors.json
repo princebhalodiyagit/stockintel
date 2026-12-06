@@ -1,7 +1,7 @@
 {
   "ticker": "HLEGLAS",
   "company": "HLE Glascoat Limited",
-  "collected_at": "2026-12-05 09:47:54",
+  "collected_at": "2026-12-06 09:30:36",
   "directors": [
     {
       "name": "Mr. Himanshu Khushalbhai Patel",
@@ -23,13 +23,6 @@
       "age": 48,
       "year_born": 1977,
       "total_pay": 7630000
-    },
-    {
-      "name": "Mr. Amit  Kalra",
-      "role": "Chief Financial Officer",
-      "age": 45,
-      "year_born": 1980,
-      "total_pay": "N/A"
     },
     {
       "name": "Mr. Vijaykumar  Saini",
@@ -71,6 +64,13 @@
       "role": "Vice President of Sales & Marketing",
       "age": 55,
       "year_born": 1970,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Nilesh Kantilal Parekh",
+      "role": "General Manager of Human Resources",
+      "age": 54,
+      "year_born": 1971,
       "total_pay": "N/A"
     }
   ]

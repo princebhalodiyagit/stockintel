@@ -1,15 +1,8 @@
 {
   "ticker": "BLUEDART",
   "company": "Blue Dart Express Limited",
-  "collected_at": "2026-12-05 09:37:50",
+  "collected_at": "2026-12-06 09:19:07",
   "directors": [
-    {
-      "name": "Mr. Balfour  Manuel",
-      "role": "MD & Executive Director",
-      "age": 64,
-      "year_born": 1961,
-      "total_pay": "N/A"
-    },
     {
       "name": "Mr. Sagar  Patil",
       "role": "Chief Financial Officer",
@@ -18,10 +11,24 @@
       "total_pay": "N/A"
     },
     {
+      "name": "Mr. Balfour  Manuel",
+      "role": "Senior Strategic Adviser",
+      "age": 64,
+      "year_born": 1961,
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Tushar Jayant Gunderia",
       "role": "Corporate Affairs & Legal Counsel",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. R. S. Subramanian",
+      "role": "MD, Non-Independent & Non-Executive Director",
+      "age": 59,
+      "year_born": 1966,
       "total_pay": "N/A"
     },
     {
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Subrata  Biswas",
       "role": "Regional Head of East",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Nitin  Varkey",
-      "role": "Chief of Staff",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

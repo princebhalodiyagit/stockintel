@@ -1,7 +1,7 @@
 {
   "ticker": "DIFFNKG",
   "company": "Diffusion Engineers Limited",
-  "collected_at": "2026-12-05 09:41:39",
+  "collected_at": "2026-12-06 09:23:27",
   "directors": [
     {
       "name": "Mr. Prashant N. Garg",
@@ -13,13 +13,6 @@
     {
       "name": "Mr. Abhishek Anil Mehta",
       "role": "Chief Financial Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Ms. Chanchal Rajesh Jaiswal",
-      "role": "Company Secretary & Compliance Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -71,6 +64,13 @@
       "role": "General Manager of Procurement",
       "age": 41,
       "year_born": 1984,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ramesh  Ganesh",
+      "role": "General Manager of Engineering",
+      "age": 51,
+      "year_born": 1974,
       "total_pay": "N/A"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "ticker": "DATAMATICS",
   "company": "Datamatics Global Services Limited",
-  "collected_at": "2026-12-05 09:40:46",
+  "collected_at": "2026-12-06 09:22:27",
   "directors": [
     {
       "name": "Dr. Lalit Surajmal Kanodia M.I.T., Ph.D.",
@@ -32,6 +32,13 @@
       "total_pay": 13700000
     },
     {
+      "name": "Dr. Rajesh  Gharpure",
+      "role": "President & Chief Operating Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Sanjeev  Subhedar",
       "role": "President & Head of Engineering Solutions",
       "age": 65,
@@ -57,13 +64,6 @@
       "role": "President of IT Operations",
       "age": 67,
       "year_born": 1958,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Dr. Rajesh  Gharpure",
-      "role": "Chief Operating Officer",
-      "age": "N/A",
-      "year_born": "N/A",
       "total_pay": "N/A"
     },
     {

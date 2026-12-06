@@ -1,7 +1,7 @@
 {
   "ticker": "CEIGALL",
   "company": "Ceigall India Limited",
-  "collected_at": "2026-12-05 09:38:57",
+  "collected_at": "2026-12-06 09:20:22",
   "directors": [
     {
       "name": "Mr. Ramneek  Sehgal",
@@ -36,6 +36,13 @@
       "role": "Chief Operating Officer",
       "age": 62,
       "year_born": 1963,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Chandan  Singh",
+      "role": "Whole-Time Director & Director of Strategy and Corporate Affairs",
+      "age": 41,
+      "year_born": 1984,
       "total_pay": "N/A"
     },
     {
