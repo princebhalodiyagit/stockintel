@@ -1,15 +1,8 @@
 {
   "ticker": "BSOFT",
   "company": "BIRLASOFT LIMITED",
-  "collected_at": "2026-12-06 09:19:41",
+  "collected_at": "2026-12-07 11:01:57",
   "directors": [
-    {
-      "name": "Mr. Angan Arun Guha",
-      "role": "CEO, MD & Director",
-      "age": 56,
-      "year_born": 1969,
-      "total_pay": 468010000
-    },
     {
       "name": "Mr. Chandrasekar  Thyagarajan",
       "role": "Chief Financial Officer",
@@ -71,6 +64,13 @@
       "role": "Head of Sales",
       "age": 49,
       "year_born": 1976,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Probodh  Chiplunkar",
+      "role": "Global Head of Digital Transformation Business Unit",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]
