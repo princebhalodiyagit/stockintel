@@ -1,14 +1,14 @@
 {
   "ticker": "BAJAJ-AUTO",
-  "collected_at": "2026-12-07 10:46:23",
+  "collected_at": "2026-12-08 12:10:08",
   "company_info": {
     "name": "Bajaj Auto Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 2789259083776,
-    "current_price": 10150.0,
-    "pe_ratio": 21.651024,
-    "pb_ratio": 7.6464233,
+    "market_cap": 2816739377152,
+    "current_price": 10250.0,
+    "pe_ratio": 21.864334,
+    "pb_ratio": 7.721758,
     "roe": 0.3556,
     "debt_to_equity": 69.647,
     "revenue": 817279074304,
@@ -16,6 +16,6 @@
     "eps": 468.8,
     "52_week_high": 12470.0,
     "52_week_low": 8624.0,
-    "dividend_yield": 1.5
+    "dividend_yield": 1.48
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "SENCO",
-  "collected_at": "2026-12-07 14:07:05",
+  "collected_at": "2026-12-08 12:34:59",
   "company_info": {
     "name": "Senco Gold Limited",
     "sector": "Consumer Cyclical",
     "industry": "Luxury Goods",
-    "market_cap": 49129312256,
-    "current_price": 299.75,
-    "pe_ratio": 8.070813,
-    "pb_ratio": 1.8298862,
+    "market_cap": 49055555584,
+    "current_price": 299.3,
+    "pe_ratio": 8.058697,
+    "pb_ratio": 1.827139,
     "roe": 0.25410998,
     "debt_to_equity": 111.247,
     "revenue": 101823938560,
@@ -16,6 +16,6 @@
     "eps": 37.14,
     "52_week_high": 430.0,
     "52_week_low": 276.0,
-    "dividend_yield": 0.59
+    "dividend_yield": 0.58
   }
 }

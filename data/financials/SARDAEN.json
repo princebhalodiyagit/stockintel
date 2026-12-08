@@ -1,14 +1,14 @@
 {
   "ticker": "SARDAEN",
-  "collected_at": "2026-12-07 14:03:22",
+  "collected_at": "2026-12-08 12:34:32",
   "company_info": {
     "name": "Sarda Energy & Minerals Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 162007285760,
-    "current_price": 459.75,
-    "pe_ratio": 14.567491,
-    "pb_ratio": 2.007344,
+    "market_cap": 162465382400,
+    "current_price": 461.05,
+    "pe_ratio": 14.608682,
+    "pb_ratio": 2.0130198,
     "roe": 0.14929,
     "debt_to_equity": 29.905,
     "revenue": 56407400448,
@@ -16,6 +16,6 @@
     "eps": 31.56,
     "52_week_high": 624.0,
     "52_week_low": 424.05,
-    "dividend_yield": 0.44
+    "dividend_yield": 0.43
   }
 }

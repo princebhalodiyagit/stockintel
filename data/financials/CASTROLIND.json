@@ -1,14 +1,14 @@
 {
   "ticker": "CASTROLIND",
-  "collected_at": "2026-12-07 11:04:51",
+  "collected_at": "2026-12-08 12:12:28",
   "company_info": {
     "name": "Castrol India Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Refining & Marketing",
-    "market_cap": 189298245632,
-    "current_price": 191.38,
-    "pe_ratio": 18.74437,
-    "pb_ratio": 9.9314995,
+    "market_cap": 189090529280,
+    "current_price": 191.17,
+    "pe_ratio": 18.7238,
+    "pb_ratio": 9.920602,
     "roe": "N/A",
     "debt_to_equity": 2.784,
     "revenue": 65969700864,
@@ -16,6 +16,6 @@
     "eps": 10.21,
     "52_week_high": 203.4,
     "52_week_low": 170.1,
-    "dividend_yield": 6.59
+    "dividend_yield": 6.53
   }
 }

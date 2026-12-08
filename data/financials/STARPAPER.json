@@ -1,14 +1,14 @@
 {
   "ticker": "STARPAPER",
-  "collected_at": "2026-12-07 14:24:12",
+  "collected_at": "2026-12-08 12:37:07",
   "company_info": {
     "name": "Star Paper Mills Limited",
     "sector": "Basic Materials",
     "industry": "Paper & Paper Products",
-    "market_cap": 2335789568,
-    "current_price": 149.65,
-    "pe_ratio": 14.890547,
-    "pb_ratio": 0.32858768,
+    "market_cap": 2286935552,
+    "current_price": 146.52,
+    "pe_ratio": 14.579104,
+    "pb_ratio": 0.32171512,
     "roe": 0.022179998,
     "debt_to_equity": 0.713,
     "revenue": 3960197120,
@@ -16,6 +16,6 @@
     "eps": 10.05,
     "52_week_high": 174.0,
     "52_week_low": 119.05,
-    "dividend_yield": 1.66
+    "dividend_yield": 1.67
   }
 }

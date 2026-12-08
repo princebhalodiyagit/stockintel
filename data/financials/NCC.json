@@ -1,14 +1,14 @@
 {
   "ticker": "NCC",
-  "collected_at": "2026-12-07 13:13:35",
+  "collected_at": "2026-12-08 12:28:23",
   "company_info": {
     "name": "NCC Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 77765083136,
-    "current_price": 123.86,
-    "pe_ratio": 10.668389,
-    "pb_ratio": 0.95796436,
+    "market_cap": 77790191616,
+    "current_price": 123.9,
+    "pe_ratio": 10.671835,
+    "pb_ratio": 0.95827377,
     "roe": 0.09739,
     "debt_to_equity": 66.558,
     "revenue": 229274992640,
@@ -16,6 +16,6 @@
     "eps": 11.61,
     "52_week_high": 171.77,
     "52_week_low": 113.5,
-    "dividend_yield": 1.77
+    "dividend_yield": 1.78
   }
 }

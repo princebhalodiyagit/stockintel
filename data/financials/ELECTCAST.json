@@ -1,14 +1,14 @@
 {
   "ticker": "ELECTCAST",
-  "collected_at": "2026-12-07 11:31:39",
+  "collected_at": "2026-12-08 12:15:45",
   "company_info": {
     "name": "Electrosteel Castings Limited",
     "sector": "Industrials",
     "industry": "Building Products & Equipment",
-    "market_cap": 38630354944,
-    "current_price": 62.49,
-    "pe_ratio": 41.111843,
-    "pb_ratio": 0.6485864,
+    "market_cap": 38537625600,
+    "current_price": 62.34,
+    "pe_ratio": 41.013157,
+    "pb_ratio": 0.6470295,
     "roe": 0.01573,
     "debt_to_equity": 27.955,
     "revenue": 59099299840,
@@ -16,6 +16,6 @@
     "eps": 1.52,
     "52_week_high": 95.9,
     "52_week_low": 60.15,
-    "dividend_yield": 1.45
+    "dividend_yield": 1.44
   }
 }

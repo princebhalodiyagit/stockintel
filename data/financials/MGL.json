@@ -1,14 +1,14 @@
 {
   "ticker": "MGL",
-  "collected_at": "2026-12-07 13:01:59",
+  "collected_at": "2026-12-08 12:26:59",
   "company_info": {
     "name": "Mahanagar Gas Limited",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Gas",
-    "market_cap": 105603317760,
-    "current_price": 1069.1,
-    "pe_ratio": 16.009285,
-    "pb_ratio": 1.6052119,
+    "market_cap": 105435398144,
+    "current_price": 1067.4,
+    "pe_ratio": 15.983829,
+    "pb_ratio": 1.6026595,
     "roe": 0.10276,
     "debt_to_equity": 5.138,
     "revenue": 90233896960,
@@ -16,6 +16,6 @@
     "eps": 66.78,
     "52_week_high": 1252.0,
     "52_week_low": 900.0,
-    "dividend_yield": 3.35
+    "dividend_yield": 3.37
   }
 }

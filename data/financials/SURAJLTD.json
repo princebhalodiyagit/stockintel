@@ -1,14 +1,14 @@
 {
   "ticker": "SURAJLTD",
-  "collected_at": "2026-12-07 14:30:34",
+  "collected_at": "2026-12-08 12:37:51",
   "company_info": {
     "name": "Suraj Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 3525907200,
-    "current_price": 192.0,
-    "pe_ratio": 32.820515,
-    "pb_ratio": 2.4405127,
+    "market_cap": 3475222272,
+    "current_price": 189.24,
+    "pe_ratio": 32.34872,
+    "pb_ratio": 2.4054303,
     "roe": 0.07638,
     "debt_to_equity": 48.526,
     "revenue": 1999730944,
@@ -16,6 +16,6 @@
     "eps": 5.85,
     "52_week_high": 308.99,
     "52_week_low": 177.99,
-    "dividend_yield": 1.57
+    "dividend_yield": 1.56
   }
 }

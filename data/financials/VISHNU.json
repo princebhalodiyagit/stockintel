@@ -1,14 +1,14 @@
 {
   "ticker": "VISHNU",
-  "collected_at": "2026-12-07 15:01:40",
+  "collected_at": "2026-12-08 12:41:33",
   "company_info": {
     "name": "Vishnu Chemicals Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 37969182720,
-    "current_price": 564.05,
-    "pe_ratio": 32.547604,
-    "pb_ratio": 3.3129523,
+    "market_cap": 38325952512,
+    "current_price": 569.35,
+    "pe_ratio": 32.85343,
+    "pb_ratio": 3.3440819,
     "roe": 0.14156,
     "debt_to_equity": 62.292,
     "revenue": 17245663232,
@@ -16,6 +16,6 @@
     "eps": 17.33,
     "52_week_high": 744.0,
     "52_week_low": 471.2,
-    "dividend_yield": 0.06
+    "dividend_yield": 0.05
   }
 }

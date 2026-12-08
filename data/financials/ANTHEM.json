@@ -1,14 +1,14 @@
 {
   "ticker": "ANTHEM",
-  "collected_at": "2026-12-07 10:32:41",
+  "collected_at": "2026-12-08 12:08:26",
   "company_info": {
     "name": "Anthem Biosciences Limited",
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "market_cap": 620782485504,
-    "current_price": 1101.6,
-    "pe_ratio": 101.81146,
-    "pb_ratio": 18.93304,
+    "market_cap": 573727899648,
+    "current_price": 1018.1,
+    "pe_ratio": 94.09427,
+    "pb_ratio": 17.497938,
     "roe": 0.20352,
     "debt_to_equity": 1.255,
     "revenue": 20501989376,
@@ -16,6 +16,6 @@
     "eps": 10.82,
     "52_week_high": 1109.0,
     "52_week_low": 579.15,
-    "dividend_yield": 0.19
+    "dividend_yield": 0.18
   }
 }

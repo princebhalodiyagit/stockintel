@@ -1,14 +1,14 @@
 {
   "ticker": "INDIASHLTR",
-  "collected_at": "2026-12-07 12:15:33",
+  "collected_at": "2026-12-08 12:21:10",
   "company_info": {
     "name": "India Shelter Finance Corporation Limited",
     "sector": "Financial Services",
     "industry": "Mortgage Finance",
-    "market_cap": 66760708096,
-    "current_price": 610.85,
-    "pe_ratio": 12.28333,
-    "pb_ratio": 0.98670447,
+    "market_cap": 66627883008,
+    "current_price": 609.25,
+    "pe_ratio": 12.251157,
+    "pb_ratio": 0.98412,
     "roe": 0.15932,
     "debt_to_equity": 201.391,
     "revenue": 10446921728,
@@ -16,6 +16,6 @@
     "eps": 49.73,
     "52_week_high": 865.0,
     "52_week_low": 592.4,
-    "dividend_yield": 1.65
+    "dividend_yield": 1.64
   }
 }

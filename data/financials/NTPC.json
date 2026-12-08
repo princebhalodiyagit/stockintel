@@ -1,14 +1,14 @@
 {
   "ticker": "NTPC",
-  "collected_at": "2026-12-07 13:21:41",
+  "collected_at": "2026-12-08 12:29:23",
   "company_info": {
     "name": "NTPC Limited",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Electric",
-    "market_cap": 3187779043328,
-    "current_price": 328.75,
-    "pe_ratio": 10.725938,
-    "pb_ratio": 1.4931915,
+    "market_cap": 3127175020544,
+    "current_price": 322.5,
+    "pe_ratio": 10.522023,
+    "pb_ratio": 1.4648038,
     "roe": 0.14458,
     "debt_to_equity": 126.0,
     "revenue": 2005471461376,
@@ -16,6 +16,6 @@
     "eps": 30.65,
     "52_week_high": 414.4,
     "52_week_low": 292.05,
-    "dividend_yield": 3.73
+    "dividend_yield": 3.65
   }
 }

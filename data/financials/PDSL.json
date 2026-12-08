@@ -1,14 +1,14 @@
 {
   "ticker": "PDSL",
-  "collected_at": "2026-12-07 13:31:19",
+  "collected_at": "2026-12-08 12:30:37",
   "company_info": {
     "name": "PDS Limited",
     "sector": "Industrials",
     "industry": "Specialty Business Services",
-    "market_cap": 69066915840,
-    "current_price": 489.05,
-    "pe_ratio": 53.50656,
-    "pb_ratio": 3.8330407,
+    "market_cap": 66666065920,
+    "current_price": 472.05,
+    "pe_ratio": 51.646606,
+    "pb_ratio": 3.6997993,
     "roe": 0.11406,
     "debt_to_equity": 61.702,
     "revenue": 145880743936,
@@ -16,6 +16,6 @@
     "eps": 9.14,
     "52_week_high": 511.0,
     "52_week_low": 246.05,
-    "dividend_yield": 0.83
+    "dividend_yield": 0.79
   }
 }

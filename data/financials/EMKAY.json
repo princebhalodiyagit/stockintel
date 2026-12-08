@@ -1,14 +1,14 @@
 {
   "ticker": "EMKAY",
-  "collected_at": "2026-12-07 11:33:07",
+  "collected_at": "2026-12-08 12:15:57",
   "company_info": {
     "name": "Emkay Global Financial Services Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 6419780096,
-    "current_price": 229.8,
-    "pe_ratio": 13.501762,
-    "pb_ratio": 1.403076,
+    "market_cap": 6407208960,
+    "current_price": 229.35,
+    "pe_ratio": 13.475323,
+    "pb_ratio": 1.4003285,
     "roe": 0.13385001,
     "debt_to_equity": 37.813,
     "revenue": 4766981120,
@@ -16,6 +16,6 @@
     "eps": 17.02,
     "52_week_high": 325.98,
     "52_week_low": 186.0,
-    "dividend_yield": 0.63
+    "dividend_yield": 0.65
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MARUTI",
-  "collected_at": "2026-12-07 12:57:54",
+  "collected_at": "2026-12-08 12:26:25",
   "company_info": {
     "name": "Maruti Suzuki India Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 4273045241856,
-    "current_price": 13591.0,
-    "pe_ratio": 31.767292,
-    "pb_ratio": 3.9200246,
+    "market_cap": 4283734949888,
+    "current_price": 13625.0,
+    "pe_ratio": 31.846762,
+    "pb_ratio": 3.9298313,
     "roe": 0.12888,
     "debt_to_equity": 0.076,
     "revenue": 2081918943232,
@@ -16,6 +16,6 @@
     "eps": 427.83,
     "52_week_high": 17370.0,
     "52_week_low": 10985.0,
-    "dividend_yield": 1.04
+    "dividend_yield": 1.03
   }
 }

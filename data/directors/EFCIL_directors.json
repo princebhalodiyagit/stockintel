@@ -1,6 +1,35 @@
 {
   "ticker": "EFCIL",
   "company": "EFC (I) Limited",
-  "collected_at": "2026-12-07 11:29:44",
-  "directors": []
+  "collected_at": "2026-12-08 12:15:33",
+  "directors": [
+    {
+      "name": "Mr. Umesh Kumar Sahay",
+      "role": "Chairman & MD",
+      "age": 42,
+      "year_born": 1983,
+      "total_pay": 121016000
+    },
+    {
+      "name": "Mr. Nikhil Dilipbhai Bhuta",
+      "role": "Whole-Time Director",
+      "age": 48,
+      "year_born": 1977,
+      "total_pay": 13800000
+    },
+    {
+      "name": "Mr. Uday Tushar Vora",
+      "role": "CFO & Director",
+      "age": 36,
+      "year_born": 1989,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Aman Kumar Gupta",
+      "role": "Company Secretary & Compliance Officer",
+      "age": 31,
+      "year_born": 1994,
+      "total_pay": "N/A"
+    }
+  ]
 }

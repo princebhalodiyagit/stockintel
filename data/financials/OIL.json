@@ -1,14 +1,14 @@
 {
   "ticker": "OIL",
-  "collected_at": "2026-12-07 13:23:29",
+  "collected_at": "2026-12-08 12:29:35",
   "company_info": {
     "name": "Oil India Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Integrated",
-    "market_cap": 705378451456,
-    "current_price": 433.65,
-    "pe_ratio": 7.6387177,
-    "pb_ratio": 1.1028261,
+    "market_cap": 708468998144,
+    "current_price": 435.55,
+    "pe_ratio": 7.672186,
+    "pb_ratio": 1.107658,
     "roe": 0.15784,
     "debt_to_equity": 58.791,
     "revenue": 416823902208,
@@ -16,6 +16,6 @@
     "eps": 56.77,
     "52_week_high": 531.0,
     "52_week_low": 395.6,
-    "dividend_yield": 4.35
+    "dividend_yield": 4.27
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "DEEPINDS",
-  "collected_at": "2026-12-07 11:20:43",
+  "collected_at": "2026-12-08 12:14:30",
   "company_info": {
     "name": "Deep Industries Limited",
     "sector": "Energy",
     "industry": "Oil & Gas E&P",
-    "market_cap": 39958396928,
-    "current_price": 624.35,
-    "pe_ratio": 18.537706,
-    "pb_ratio": 1.859917,
+    "market_cap": 39795200000,
+    "current_price": 621.8,
+    "pe_ratio": 18.461994,
+    "pb_ratio": 1.8523207,
     "roe": 0.10898,
     "debt_to_equity": 10.26,
     "revenue": 10445498368,
@@ -16,6 +16,6 @@
     "eps": 33.68,
     "52_week_high": 825.0,
     "52_week_low": 330.0,
-    "dividend_yield": 0.41
+    "dividend_yield": 0.4
   }
 }

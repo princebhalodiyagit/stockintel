@@ -1,14 +1,14 @@
 {
   "ticker": "CHEVIOT",
-  "collected_at": "2026-12-07 11:09:00",
+  "collected_at": "2026-12-08 12:13:00",
   "company_info": {
     "name": "Cheviot Company Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 6094828544,
-    "current_price": 1043.3,
-    "pe_ratio": 9.556655,
-    "pb_ratio": 0.81688744,
+    "market_cap": 6177198592,
+    "current_price": 1057.4,
+    "pe_ratio": 9.685811,
+    "pb_ratio": 0.8279275,
     "roe": 0.08916,
     "debt_to_equity": 0.93,
     "revenue": 6398385152,
@@ -16,6 +16,6 @@
     "eps": 109.17,
     "52_week_high": 1370.5,
     "52_week_low": 898.0,
-    "dividend_yield": 2.39
+    "dividend_yield": 2.4
   }
 }

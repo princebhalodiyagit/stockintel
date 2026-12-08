@@ -1,14 +1,14 @@
 {
   "ticker": "GIPCL",
-  "collected_at": "2026-12-07 11:48:28",
+  "collected_at": "2026-12-08 12:17:48",
   "company_info": {
     "name": "Gujarat Industries Power Company Limited",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Electric",
-    "market_cap": 23608344576,
-    "current_price": 152.1,
-    "pe_ratio": 4.5402985,
-    "pb_ratio": 0.59317905,
+    "market_cap": 23493484544,
+    "current_price": 151.36,
+    "pe_ratio": 4.518209,
+    "pb_ratio": 0.59029305,
     "roe": 0.13864,
     "debt_to_equity": 104.52,
     "revenue": 17342447616,
@@ -16,6 +16,6 @@
     "eps": 33.5,
     "52_week_high": 211.71,
     "52_week_low": 119.9,
-    "dividend_yield": 2.66
+    "dividend_yield": 2.7
   }
 }

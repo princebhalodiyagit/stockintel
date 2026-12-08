@@ -1,14 +1,14 @@
 {
   "ticker": "JSWDULUX",
-  "collected_at": "2026-12-07 12:31:03",
+  "collected_at": "2026-12-08 12:23:03",
   "company_info": {
     "name": "JSW Dulux Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 119816568832,
-    "current_price": 263.1,
-    "pe_ratio": 34.124516,
-    "pb_ratio": 0.51564276,
+    "market_cap": 121114468352,
+    "current_price": 265.95,
+    "pe_ratio": 34.494164,
+    "pb_ratio": 0.5212284,
     "roe": 0.15336001,
     "debt_to_equity": 3.805,
     "revenue": 37865000960,
@@ -16,6 +16,6 @@
     "eps": 7.71,
     "52_week_high": 367.97,
     "52_week_low": 257.15,
-    "dividend_yield": 1.87
+    "dividend_yield": 1.9
   }
 }

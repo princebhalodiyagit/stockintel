@@ -1,14 +1,14 @@
 {
   "ticker": "BSOFT",
-  "collected_at": "2026-12-07 11:01:51",
+  "collected_at": "2026-12-08 12:12:05",
   "company_info": {
     "name": "Birlasoft Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 84249706496,
-    "current_price": 301.25,
-    "pe_ratio": 13.787185,
-    "pb_ratio": 1.9434732,
+    "market_cap": 83900121088,
+    "current_price": 300.0,
+    "pe_ratio": 13.729977,
+    "pb_ratio": 1.935409,
     "roe": 0.15286,
     "debt_to_equity": 3.903,
     "revenue": 54917529600,
@@ -16,6 +16,6 @@
     "eps": 21.85,
     "52_week_high": 474.0,
     "52_week_low": 267.05,
-    "dividend_yield": 2.44
+    "dividend_yield": 2.32
   }
 }

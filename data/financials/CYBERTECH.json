@@ -1,14 +1,14 @@
 {
   "ticker": "CYBERTECH",
-  "collected_at": "2026-12-07 11:16:22",
+  "collected_at": "2026-12-08 12:13:57",
   "company_info": {
     "name": "CyberTech Systems and Software Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 3845271552,
-    "current_price": 126.57,
-    "pe_ratio": 12.3242445,
-    "pb_ratio": 1.8666215,
+    "market_cap": 3828258560,
+    "current_price": 126.01,
+    "pe_ratio": 12.269717,
+    "pb_ratio": 1.8583628,
     "roe": 0.15942,
     "debt_to_equity": 1.954,
     "revenue": 2619162112,
@@ -16,6 +16,6 @@
     "eps": 10.27,
     "52_week_high": 159.5,
     "52_week_low": 95.3,
-    "dividend_yield": 3.3
+    "dividend_yield": 3.16
   }
 }

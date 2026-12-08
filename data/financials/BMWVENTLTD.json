@@ -1,14 +1,14 @@
 {
   "ticker": "BMWVENTLTD",
-  "collected_at": "2026-12-07 10:59:08",
+  "collected_at": "2026-12-08 12:11:44",
   "company_info": {
     "name": "BMW Ventures Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 5219375616,
-    "current_price": 60.19,
-    "pe_ratio": 11.421252,
-    "pb_ratio": 1.1229267,
+    "market_cap": 5215040000,
+    "current_price": 60.14,
+    "pe_ratio": 11.411765,
+    "pb_ratio": 1.1219939,
     "roe": 0.09739,
     "debt_to_equity": 66.318,
     "revenue": 26325360640,
@@ -16,6 +16,6 @@
     "eps": 5.27,
     "52_week_high": 74.5,
     "52_week_low": 48.0,
-    "dividend_yield": 4.97
+    "dividend_yield": 4.98
   }
 }

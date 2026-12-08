@@ -1,14 +1,14 @@
 {
   "ticker": "VEEDOL",
-  "collected_at": "2026-12-07 14:57:47",
+  "collected_at": "2026-12-08 12:41:04",
   "company_info": {
     "name": "Veedol Corporation Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 22611660800,
-    "current_price": 1330.5,
-    "pe_ratio": 9.916524,
-    "pb_ratio": 2.004088,
+    "market_cap": 22581069824,
+    "current_price": 1328.7,
+    "pe_ratio": 9.903108,
+    "pb_ratio": 2.0013766,
     "roe": 0.21658,
     "debt_to_equity": 4.321,
     "revenue": 24028200960,
@@ -16,6 +16,6 @@
     "eps": 134.17,
     "52_week_high": 1721.9,
     "52_week_low": 1238.2,
-    "dividend_yield": 4.37
+    "dividend_yield": 4.36
   }
 }

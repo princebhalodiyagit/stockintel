@@ -1,14 +1,14 @@
 {
   "ticker": "PATANJALI",
-  "collected_at": "2026-12-07 13:30:09",
+  "collected_at": "2026-12-08 12:30:28",
   "company_info": {
     "name": "Patanjali Foods Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 436113899520,
-    "current_price": 400.8,
-    "pe_ratio": 23.288786,
-    "pb_ratio": 3.2417216,
+    "market_cap": 434318508032,
+    "current_price": 399.15,
+    "pe_ratio": 23.192911,
+    "pb_ratio": 3.2283764,
     "roe": 0.14656,
     "debt_to_equity": 22.17,
     "revenue": 442647511040,
@@ -16,6 +16,6 @@
     "eps": 17.21,
     "52_week_high": 582.35,
     "52_week_low": 328.2,
-    "dividend_yield": 1.03
+    "dividend_yield": 1.01
   }
 }

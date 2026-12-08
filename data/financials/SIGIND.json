@@ -1,14 +1,14 @@
 {
   "ticker": "SIGIND",
-  "collected_at": "2026-12-07 14:14:14",
+  "collected_at": "2026-12-08 12:35:52",
   "company_info": {
     "name": "Signet Industries Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 1707051648,
-    "current_price": 57.99,
-    "pe_ratio": 6.436182,
-    "pb_ratio": 0.68810445,
+    "market_cap": 1697631744,
+    "current_price": 57.67,
+    "pe_ratio": 6.4006658,
+    "pb_ratio": 0.6843073,
     "roe": 0.11102,
     "debt_to_equity": 177.652,
     "revenue": 14208776192,
@@ -16,6 +16,6 @@
     "eps": 9.01,
     "52_week_high": 74.99,
     "52_week_low": 40.66,
-    "dividend_yield": 0.85
+    "dividend_yield": 0.86
   }
 }

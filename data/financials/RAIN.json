@@ -1,14 +1,14 @@
 {
   "ticker": "RAIN",
-  "collected_at": "2026-12-07 13:45:21",
+  "collected_at": "2026-12-08 12:32:22",
   "company_info": {
     "name": "Rain Industries Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 54642720768,
-    "current_price": 162.46,
-    "pe_ratio": 8.514675,
-    "pb_ratio": 0.68322515,
+    "market_cap": 55453306880,
+    "current_price": 164.87,
+    "pe_ratio": 8.6409855,
+    "pb_ratio": 0.6933603,
     "roe": "N/A",
     "debt_to_equity": 130.481,
     "revenue": 194745040896,
@@ -16,6 +16,6 @@
     "eps": 19.08,
     "52_week_high": 252.0,
     "52_week_low": 99.9,
-    "dividend_yield": 0.95
+    "dividend_yield": 0.92
   }
 }
