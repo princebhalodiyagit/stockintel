@@ -1,7 +1,7 @@
 {
   "ticker": "PPL",
   "company": "Prakash Pipes Limited",
-  "collected_at": "2026-12-08 12:31:30",
+  "collected_at": "2026-12-09 13:49:52",
   "directors": [
     {
       "name": "Mr. Kanha  Agarwal",
@@ -36,6 +36,13 @@
       "role": "President of Flexible Packaging",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Amitava  Ray B.A., PGDM",
+      "role": "Whole-time Director",
+      "age": 79,
+      "year_born": 1946,
       "total_pay": "N/A"
     }
   ]

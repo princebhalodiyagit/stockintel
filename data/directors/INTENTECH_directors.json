@@ -1,7 +1,7 @@
 {
   "ticker": "INTENTECH",
   "company": "Intense Technologies Limited",
-  "collected_at": "2026-12-08 12:21:45",
+  "collected_at": "2026-12-09 13:37:53",
   "directors": [
     {
       "name": "Ms. Anisha Shastri Chidella",
@@ -9,13 +9,6 @@
       "age": 35,
       "year_born": 1990,
       "total_pay": 3976056
-    },
-    {
-      "name": "Mr. Philips  Eapen",
-      "role": "President & Chief Revenue Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
     },
     {
       "name": "Mr. Chidella Krishna Shastri",
@@ -69,6 +62,13 @@
     {
       "name": "Mr. Phaneendra  Maduri",
       "role": "Head of Government Business",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Prashanth  A.",
+      "role": "Head of Innovation",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

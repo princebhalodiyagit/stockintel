@@ -1,7 +1,7 @@
 {
   "ticker": "PSB",
   "company": "Punjab & Sind Bank",
-  "collected_at": "2026-12-08 12:31:58",
+  "collected_at": "2026-12-09 13:50:26",
   "directors": [
     {
       "name": "Mr. Swarup Kumar Saha",
@@ -46,13 +46,6 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Sanjay Prakash Srivastava",
-      "role": "GM & Interim Chief Risk Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
       "name": "Mr. Rajesh C. Pandey",
       "role": "Chief General Manager & GM of Credit",
       "age": "N/A",
@@ -71,6 +64,13 @@
       "role": "Chief General Manager",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Chaman Lal Shienhmar",
+      "role": "Chief General Manager",
+      "age": 52,
+      "year_born": 1973,
       "total_pay": "N/A"
     }
   ]

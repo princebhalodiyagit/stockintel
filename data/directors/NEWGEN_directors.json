@@ -1,7 +1,7 @@
 {
   "ticker": "NEWGEN",
   "company": "Newgen Software Technologies Limited",
-  "collected_at": "2026-12-08 12:28:42",
+  "collected_at": "2026-12-09 13:46:26",
   "directors": [
     {
       "name": "Mr. Diwakar  Nigam",
@@ -16,6 +16,13 @@
       "age": 53,
       "year_born": 1972,
       "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. T. S. Varadarajan",
+      "role": "Co-Founder & Executive Vice Chairman",
+      "age": 73,
+      "year_born": 1952,
+      "total_pay": 46663817
     },
     {
       "name": "Mr. Arun Kumar Gupta",
@@ -64,13 +71,6 @@
       "role": "Senior VP of Sales - India & South Asia and Head of Domestic Sales",
       "age": 53,
       "year_born": 1972,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Ritesh  Varma",
-      "role": "Head of Marketing I Pre-Sales and VP of Product & Solutions -India, EMEA & APAC",
-      "age": 50,
-      "year_born": 1975,
       "total_pay": "N/A"
     }
   ]

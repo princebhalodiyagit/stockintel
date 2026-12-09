@@ -1,7 +1,7 @@
 {
   "ticker": "FLUOROCHEM",
   "company": "Gujarat Fluorochemicals Limited",
-  "collected_at": "2026-12-08 12:16:57",
+  "collected_at": "2026-12-09 13:31:58",
   "directors": [
     {
       "name": "Mr. Vivek Kumar Jain",
@@ -23,13 +23,6 @@
       "age": 61,
       "year_born": 1964,
       "total_pay": 63100000
-    },
-    {
-      "name": "Mr. Shesh Narayan Pandey",
-      "role": "Whole-Time Director",
-      "age": 57,
-      "year_born": 1968,
-      "total_pay": 3700000
     },
     {
       "name": "Mr. Manoj  Agrawal",
@@ -71,6 +64,13 @@
       "role": "Head of Legal & Contracts",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Kallol  Chakraborty",
+      "role": "Head of Group Corporate Human Resources",
+      "age": 61,
+      "year_born": 1964,
       "total_pay": "N/A"
     }
   ]

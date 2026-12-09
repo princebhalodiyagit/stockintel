@@ -1,15 +1,8 @@
 {
   "ticker": "GNA",
   "company": "GNA Axles Limited",
-  "collected_at": "2026-12-08 12:18:07",
+  "collected_at": "2026-12-09 13:33:25",
   "directors": [
-    {
-      "name": "Mr. Gursaran  Singh",
-      "role": "Executive Chairman",
-      "age": 89,
-      "year_born": 1936,
-      "total_pay": 28604000
-    },
     {
       "name": "Mr. Ranbir Singh Seehra",
       "role": "CEO, MD & Director",
@@ -71,6 +64,13 @@
       "role": "Senior Vice President of Projects",
       "age": 69,
       "year_born": 1956,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Surinder  Singh",
+      "role": "Senior Vice President of Works",
+      "age": 68,
+      "year_born": 1957,
       "total_pay": "N/A"
     }
   ]

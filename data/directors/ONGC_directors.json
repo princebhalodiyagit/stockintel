@@ -1,15 +1,8 @@
 {
   "ticker": "ONGC",
   "company": "Oil & Natural Gas Corporation Limited",
-  "collected_at": "2026-12-08 12:29:47",
+  "collected_at": "2026-12-09 13:47:46",
   "directors": [
-    {
-      "name": "Mr. Arun Kumar Singh B.Sc., B.Sc. (Engg.)",
-      "role": "Chairman, CEO and Director of Strategy & Corporate Affairs",
-      "age": 63,
-      "year_born": 1962,
-      "total_pay": 11680000
-    },
     {
       "name": "Mr. Vikram  Saxena",
       "role": "Director of Exploration, Techn., Field Services, Strategy & Corporate Affairs & Executive Director",
@@ -71,6 +64,13 @@
       "role": "Chief Manager of MM",
       "age": 63,
       "year_born": 1962,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Sunil  Jain",
+      "role": "Chief Engineer of Drilling",
+      "age": 67,
+      "year_born": 1958,
       "total_pay": "N/A"
     }
   ]
