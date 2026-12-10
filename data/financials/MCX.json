@@ -1,21 +1,21 @@
 {
   "ticker": "MCX",
-  "collected_at": "2026-12-09 13:43:58",
+  "collected_at": "2026-12-10 16:03:00",
   "company_info": {
     "name": "Multi Commodity Exchange of India Limited",
     "sector": "Financial Services",
     "industry": "Financial Data & Stock Exchanges",
-    "market_cap": "N/A",
-    "current_price": 4146.9,
-    "pe_ratio": 70.77829,
-    "pb_ratio": 21.21209,
+    "market_cap": 1043507773440,
+    "current_price": 4100.0,
+    "pe_ratio": 70.205475,
+    "pb_ratio": 20.972189,
     "roe": 0.44389,
     "debt_to_equity": 0.182,
     "revenue": 32163999744,
     "net_income": 17988999168,
-    "eps": 58.59,
+    "eps": 58.4,
     "52_week_high": 4178.9,
     "52_week_low": 1950.0,
-    "dividend_yield": 0.2
+    "dividend_yield": 0.19
   }
 }

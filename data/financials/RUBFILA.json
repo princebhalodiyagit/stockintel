@@ -1,14 +1,14 @@
 {
   "ticker": "RUBFILA",
-  "collected_at": "2026-12-09 13:52:43",
+  "collected_at": "2026-12-10 16:09:49",
   "company_info": {
     "name": "Rubfila International Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 3335824896,
-    "current_price": 61.47,
-    "pe_ratio": 13.90724,
-    "pb_ratio": 1.0683932,
+    "market_cap": 3325513984,
+    "current_price": 61.28,
+    "pe_ratio": 13.864253,
+    "pb_ratio": 1.0650908,
     "roe": 0.07651,
     "debt_to_equity": 0.306,
     "revenue": 6109064192,
@@ -16,6 +16,6 @@
     "eps": 4.42,
     "52_week_high": 82.2,
     "52_week_low": 49.2,
-    "dividend_yield": 3.26
+    "dividend_yield": 3.31
   }
 }

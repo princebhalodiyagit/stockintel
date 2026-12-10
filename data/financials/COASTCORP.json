@@ -1,14 +1,14 @@
 {
   "ticker": "COASTCORP",
-  "collected_at": "2026-12-09 13:27:26",
+  "collected_at": "2026-12-10 15:49:59",
   "company_info": {
     "name": "Coastal Corporation Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 2226992896,
-    "current_price": 33.25,
-    "pe_ratio": 8.271144,
-    "pb_ratio": 0.7850128,
+    "market_cap": 2208909056,
+    "current_price": 32.98,
+    "pe_ratio": 8.20398,
+    "pb_ratio": 0.7598903,
     "roe": 0.09591,
     "debt_to_equity": 167.638,
     "revenue": 11493376000,
@@ -16,6 +16,6 @@
     "eps": 4.02,
     "52_week_high": 66.7,
     "52_week_low": 32.0,
-    "dividend_yield": 0.84
+    "dividend_yield": 0.86
   }
 }

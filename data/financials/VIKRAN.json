@@ -1,14 +1,14 @@
 {
   "ticker": "VIKRAN",
-  "collected_at": "2026-12-09 14:01:58",
+  "collected_at": "2026-12-10 16:17:06",
   "company_info": {
     "name": "Vikran Engineering Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 13664125952,
-    "current_price": 52.98,
-    "pe_ratio": 15.90991,
-    "pb_ratio": 0.39240083,
+    "market_cap": 13434585088,
+    "current_price": 52.09,
+    "pe_ratio": 15.642643,
+    "pb_ratio": 0.38580897,
     "roe": 0.069759995,
     "debt_to_equity": 49.186,
     "revenue": 12672900096,
@@ -16,6 +16,6 @@
     "eps": 3.33,
     "52_week_high": 110.36,
     "52_week_low": 47.76,
-    "dividend_yield": 0.35
+    "dividend_yield": 0.34
   }
 }

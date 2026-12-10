@@ -1,14 +1,14 @@
 {
   "ticker": "SOLARINDS",
-  "collected_at": "2026-12-09 13:55:59",
+  "collected_at": "2026-12-10 16:12:26",
   "company_info": {
     "name": "Solar Industries India Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 1827899179008,
-    "current_price": 20200.0,
-    "pe_ratio": 79.965164,
-    "pb_ratio": 23.820166,
+    "market_cap": 1819302559744,
+    "current_price": 20105.0,
+    "pe_ratio": 79.58909,
+    "pb_ratio": 23.70814,
     "roe": 0.35127,
     "debt_to_equity": 22.384,
     "revenue": 127881895936,
@@ -16,6 +16,6 @@
     "eps": 252.61,
     "52_week_high": 22700.0,
     "52_week_low": 11646.0,
-    "dividend_yield": 0.06
+    "dividend_yield": 0.05
   }
 }

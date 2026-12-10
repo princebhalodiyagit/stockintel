@@ -1,7 +1,7 @@
 {
   "ticker": "EXIDEIND",
   "company": "Exide Industries Limited",
-  "collected_at": "2026-12-09 13:31:28",
+  "collected_at": "2026-12-10 15:53:09",
   "directors": [
     {
       "name": "Mr. Avik Kumar Roy",
@@ -30,6 +30,13 @@
       "age": 55,
       "year_born": 1970,
       "total_pay": 39227408
+    },
+    {
+      "name": "Mr. Indranil  Chatterjee",
+      "role": "President & Head Operations",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     },
     {
       "name": "Mr. Amol  Mehra",
@@ -64,13 +71,6 @@
       "role": "Senior President & Head of Institutional",
       "age": 51,
       "year_born": 1974,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Indranil  Chatterjee",
-      "role": "President & Head Operations",
-      "age": "N/A",
-      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

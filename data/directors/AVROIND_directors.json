@@ -1,7 +1,7 @@
 {
   "ticker": "AVROIND",
   "company": "AVRO INDIA LIMITED",
-  "collected_at": "2026-12-09 13:23:17",
+  "collected_at": "2026-12-10 15:46:44",
   "directors": [
     {
       "name": "Mr. Sushil Kumar Aggarwal",
@@ -9,6 +9,13 @@
       "age": 64,
       "year_born": 1961,
       "total_pay": 1275000
+    },
+    {
+      "name": "Mr. Nikhil  Aggarwal",
+      "role": "MD & Director",
+      "age": 32,
+      "year_born": 1993,
+      "total_pay": 1050000
     },
     {
       "name": "Mr. Ghanshyam  Singh",

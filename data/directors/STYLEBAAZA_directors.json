@@ -1,7 +1,7 @@
 {
   "ticker": "STYLEBAAZA",
   "company": "Baazar Style Retail Limited",
-  "collected_at": "2026-12-09 13:57:05",
+  "collected_at": "2026-12-10 16:13:17",
   "directors": [
     {
       "name": "Mr. Shreyans  Surana",
@@ -39,13 +39,6 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Avishek  Prasad",
-      "role": "Head of General Merchandise",
-      "age": 30,
-      "year_born": 1995,
-      "total_pay": "N/A"
-    },
-    {
       "name": "Ms. Dipti  Agarwal",
       "role": "Chief Risk Officer",
       "age": 38,
@@ -71,6 +64,13 @@
       "role": "Head of Supply Chain Management",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Praveen Kumar Verma",
+      "role": "Vice President of Information Technology",
+      "age": 49,
+      "year_born": 1976,
       "total_pay": "N/A"
     }
   ]

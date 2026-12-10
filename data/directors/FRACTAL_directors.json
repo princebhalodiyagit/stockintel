@@ -1,7 +1,7 @@
 {
   "ticker": "FRACTAL",
   "company": "Fractal Analytics Limited",
-  "collected_at": "2026-12-09 13:32:09",
+  "collected_at": "2026-12-10 15:53:41",
   "directors": [
     {
       "name": "Mr. Srikanth  Velamakanni",
@@ -15,6 +15,13 @@
       "role": "Co-Founder, Non-Executive Director & CEO of Fractal USA",
       "age": 50,
       "year_born": 1975,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Shilpa  Kedia",
+      "role": "Group Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     },
     {
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Ajoy  Singh",
       "role": "Chief AI Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Sandeep  Dutta",
-      "role": "Chief Practice Officer of APAC & Middle East",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

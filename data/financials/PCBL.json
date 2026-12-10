@@ -1,14 +1,14 @@
 {
   "ticker": "PCBL",
-  "collected_at": "2026-12-09 13:48:44",
+  "collected_at": "2026-12-10 16:06:43",
   "company_info": {
     "name": "PCBL Chemical Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 108044828672,
-    "current_price": 274.6,
-    "pe_ratio": 38.840168,
-    "pb_ratio": 2.8021839,
+    "market_cap": 106825097216,
+    "current_price": 271.5,
+    "pe_ratio": 38.401695,
+    "pb_ratio": 2.7705495,
     "roe": 0.06819,
     "debt_to_equity": 124.808,
     "revenue": 88594997248,
@@ -16,6 +16,6 @@
     "eps": 7.07,
     "52_week_high": 374.0,
     "52_week_low": 226.5,
-    "dividend_yield": 1.64
+    "dividend_yield": 1.6
   }
 }

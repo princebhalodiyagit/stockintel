@@ -1,14 +1,14 @@
 {
   "ticker": "DMCC",
-  "collected_at": "2026-12-09 13:29:38",
+  "collected_at": "2026-12-10 15:51:43",
   "company_info": {
     "name": "DMCC Speciality Chemicals Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 5881584128,
-    "current_price": 235.83,
-    "pe_ratio": 15.701065,
-    "pb_ratio": 2.2260923,
+    "market_cap": 5749402624,
+    "current_price": 230.53,
+    "pe_ratio": 15.348202,
+    "pb_ratio": 2.1760635,
     "roe": 0.15001,
     "debt_to_equity": 40.712,
     "revenue": 8543883776,
@@ -16,6 +16,6 @@
     "eps": 15.02,
     "52_week_high": 374.15,
     "52_week_low": 191.35,
-    "dividend_yield": 1.06
+    "dividend_yield": 1.07
   }
 }

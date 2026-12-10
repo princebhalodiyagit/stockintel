@@ -1,14 +1,14 @@
 {
   "ticker": "KUANTUM",
-  "collected_at": "2026-12-09 13:41:38",
+  "collected_at": "2026-12-10 16:01:08",
   "company_info": {
     "name": "Kuantum Papers Limited",
     "sector": "Basic Materials",
     "industry": "Paper & Paper Products",
-    "market_cap": 6097982464,
-    "current_price": 69.88,
-    "pe_ratio": 18.684492,
-    "pb_ratio": 0.49552548,
+    "market_cap": 5987158016,
+    "current_price": 68.61,
+    "pe_ratio": 18.34492,
+    "pb_ratio": 0.4865198,
     "roe": 0.02693,
     "debt_to_equity": 80.54,
     "revenue": 11782099968,
@@ -16,6 +16,6 @@
     "eps": 3.74,
     "52_week_high": 99.95,
     "52_week_low": 62.5,
-    "dividend_yield": 3.57
+    "dividend_yield": 3.59
   }
 }

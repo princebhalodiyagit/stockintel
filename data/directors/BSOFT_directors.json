@@ -1,13 +1,20 @@
 {
   "ticker": "BSOFT",
   "company": "BIRLASOFT LIMITED",
-  "collected_at": "2026-12-09 13:25:55",
+  "collected_at": "2026-12-10 15:48:49",
   "directors": [
     {
       "name": "Mr. Chandrasekar  Thyagarajan",
       "role": "Chief Financial Officer",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Madhavan  Hariharan",
+      "role": "MD, CEO & Director",
+      "age": 59,
+      "year_born": 1966,
       "total_pay": "N/A"
     },
     {
@@ -64,13 +71,6 @@
       "role": "Head of Sales",
       "age": 49,
       "year_born": 1976,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Probodh  Chiplunkar",
-      "role": "Global Head of Digital Transformation Business Unit",
-      "age": "N/A",
-      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

@@ -1,7 +1,7 @@
 {
   "ticker": "AJAXENGG",
   "company": "Ajax Engineering Limited",
-  "collected_at": "2026-12-09 13:17:28",
+  "collected_at": "2026-12-10 15:44:36",
   "directors": [
     {
       "name": "Mr. Krishnaswamy  Vijay",
@@ -16,6 +16,13 @@
       "age": 58,
       "year_born": 1967,
       "total_pay": 75960000
+    },
+    {
+      "name": "Mr. Ganesh  B J",
+      "role": "Interim Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 1570000
     },
     {
       "name": "Ms. Shruti Vishwanath Shetty",
@@ -62,13 +69,6 @@
     {
       "name": "Murugan  J.",
       "role": "Head of Manufacturing & Projects",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Dinesh  Krishnan",
-      "role": "Head of IT",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

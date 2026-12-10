@@ -1,14 +1,14 @@
 {
   "ticker": "GPPL",
-  "collected_at": "2026-12-09 13:33:53",
+  "collected_at": "2026-12-10 15:55:02",
   "company_info": {
     "name": "Gujarat Pipavav Port Limited",
     "sector": "Industrials",
     "industry": "Marine Shipping",
-    "market_cap": 83556032512,
-    "current_price": 172.77,
-    "pe_ratio": 14.868331,
-    "pb_ratio": 3.413415,
+    "market_cap": 82342133760,
+    "current_price": 170.26,
+    "pe_ratio": 14.652324,
+    "pb_ratio": 3.3638248,
     "roe": 0.22736,
     "debt_to_equity": 1.203,
     "revenue": 12836020224,
@@ -16,6 +16,6 @@
     "eps": 11.62,
     "52_week_high": 200.09,
     "52_week_low": 141.55,
-    "dividend_yield": 3.63
+    "dividend_yield": 3.57
   }
 }

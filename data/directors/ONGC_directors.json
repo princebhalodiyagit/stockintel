@@ -1,7 +1,7 @@
 {
   "ticker": "ONGC",
   "company": "Oil & Natural Gas Corporation Limited",
-  "collected_at": "2026-12-09 13:47:46",
+  "collected_at": "2026-12-10 16:05:58",
   "directors": [
     {
       "name": "Mr. Vikram  Saxena",
@@ -30,6 +30,13 @@
       "age": 58,
       "year_born": 1967,
       "total_pay": 7630000
+    },
+    {
+      "name": "Mr. Sunil  Kumar",
+      "role": "MD & Chairman",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     },
     {
       "name": "Mr. Anupam  Agarwal",
@@ -64,13 +71,6 @@
       "role": "Chief Manager of MM",
       "age": 63,
       "year_born": 1962,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Sunil  Jain",
-      "role": "Chief Engineer of Drilling",
-      "age": 67,
-      "year_born": 1958,
       "total_pay": "N/A"
     }
   ]

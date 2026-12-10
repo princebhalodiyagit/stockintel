@@ -1,7 +1,7 @@
 {
   "ticker": "CROWN",
   "company": "Crown Lifters Limited",
-  "collected_at": "2026-12-09 13:28:07",
+  "collected_at": "2026-12-10 15:50:30",
   "directors": [
     {
       "name": "Mr. Karim Kamruddin Jaria",
@@ -23,6 +23,13 @@
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": 840000
+    },
+    {
+      "name": "Mr. Vinay  Shetty",
+      "role": "Chief Operating Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     }
   ]
 }

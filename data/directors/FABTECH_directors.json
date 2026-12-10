@@ -1,7 +1,7 @@
 {
   "ticker": "FABTECH",
   "company": "Fabtech Technologies Limited",
-  "collected_at": "2026-12-09 13:31:32",
+  "collected_at": "2026-12-10 15:53:12",
   "directors": [
     {
       "name": "Mr. Ashwani Kumar Singh",
@@ -20,6 +20,13 @@
     {
       "name": "Ms. Saroja Venkatesh Chandan",
       "role": "Executive Director of International Sales",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Alan  Dias",
+      "role": "Vice President of HR",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

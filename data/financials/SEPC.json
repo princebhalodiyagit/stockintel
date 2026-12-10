@@ -1,21 +1,21 @@
 {
   "ticker": "SEPC",
-  "collected_at": "2026-12-09 13:54:15",
+  "collected_at": "2026-12-10 16:11:00",
   "company_info": {
     "name": "SEPC Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 14796355584,
-    "current_price": 4.26,
-    "pe_ratio": 32.769234,
-    "pb_ratio": 0.4214067,
+    "market_cap": 13268092928,
+    "current_price": 3.82,
+    "pe_ratio": "N/A",
+    "pb_ratio": 0.37788108,
     "roe": -0.0212,
     "debt_to_equity": 24.75,
     "revenue": 11193775104,
     "net_income": -408980992,
-    "eps": 0.13,
+    "eps": -0.21,
     "52_week_high": 10.98,
-    "52_week_low": 4.22,
+    "52_week_low": 3.79,
     "dividend_yield": 0.0
   }
 }

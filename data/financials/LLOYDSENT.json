@@ -1,14 +1,14 @@
 {
   "ticker": "LLOYDSENT",
-  "collected_at": "2026-12-09 13:42:15",
+  "collected_at": "2026-12-10 16:01:38",
   "company_info": {
     "name": "Lloyds Enterprises Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 90899193856,
-    "current_price": 59.54,
-    "pe_ratio": 31.172775,
-    "pb_ratio": 0.37480485,
+    "market_cap": 89876307968,
+    "current_price": 58.87,
+    "pe_ratio": 30.82199,
+    "pb_ratio": 0.3705872,
     "roe": 0.04541,
     "debt_to_equity": 14.84,
     "revenue": 22757599232,
@@ -16,6 +16,6 @@
     "eps": 1.91,
     "52_week_high": 84.7,
     "52_week_low": 40.69,
-    "dividend_yield": 0.09
+    "dividend_yield": 0.08
   }
 }

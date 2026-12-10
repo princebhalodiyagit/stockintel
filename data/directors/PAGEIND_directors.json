@@ -1,7 +1,7 @@
 {
   "ticker": "PAGEIND",
   "company": "Page Industries Limited",
-  "collected_at": "2026-12-09 13:48:17",
+  "collected_at": "2026-12-10 16:06:21",
   "directors": [
     {
       "name": "Mr. Karthik  Yathindra",
@@ -46,6 +46,13 @@
       "total_pay": "N/A"
     },
     {
+      "name": "Mr. Arjun Sunil Makhecha",
+      "role": "Company Secretary & Compliance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Benjamin  Felix",
       "role": "Chief People Officer",
       "age": "N/A",
@@ -64,13 +71,6 @@
       "role": "Head of Product - Mens & Boys Wear",
       "age": 54,
       "year_born": 1971,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Fatgieya  Sabera",
-      "role": "Product Head - Womens Wear",
-      "age": 56,
-      "year_born": 1969,
       "total_pay": "N/A"
     }
   ]

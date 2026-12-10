@@ -1,14 +1,14 @@
 {
   "ticker": "ICRA",
-  "collected_at": "2026-12-09 13:36:28",
+  "collected_at": "2026-12-10 15:57:04",
   "company_info": {
     "name": "ICRA Limited",
     "sector": "Financial Services",
     "industry": "Financial Data & Stock Exchanges",
-    "market_cap": 45364158464,
-    "current_price": 4711.3,
-    "pe_ratio": 22.755507,
-    "pb_ratio": 3.8098633,
+    "market_cap": 44796059648,
+    "current_price": 4652.3,
+    "pe_ratio": 22.470537,
+    "pb_ratio": 3.7621522,
     "roe": 0.17543,
     "debt_to_equity": 1.197,
     "revenue": 6796651008,
@@ -16,6 +16,6 @@
     "eps": 207.04,
     "52_week_high": 6500.0,
     "52_week_low": 4198.2,
-    "dividend_yield": 1.52
+    "dividend_yield": 1.51
   }
 }

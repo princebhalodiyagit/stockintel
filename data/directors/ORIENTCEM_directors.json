@@ -1,7 +1,7 @@
 {
   "ticker": "ORIENTCEM",
   "company": "Orient Cement Limited",
-  "collected_at": "2026-12-09 13:47:59",
+  "collected_at": "2026-12-10 16:06:07",
   "directors": [
     {
       "name": "Mr. Vaibhav  Dixit",
@@ -9,6 +9,13 @@
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": 18105000
+    },
+    {
+      "name": "Mr. Natabar  Sahu",
+      "role": "Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     },
     {
       "name": "Mr. Deepak  Balwani",
@@ -64,13 +71,6 @@
       "role": "President of Projects",
       "age": 56,
       "year_born": 1969,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Arjun Vijay Golar",
-      "role": "Head of Internal Audit",
-      "age": "N/A",
-      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

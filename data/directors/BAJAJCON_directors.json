@@ -1,7 +1,7 @@
 {
   "ticker": "BAJAJCON",
   "company": "Bajaj Consumer Care Limited",
-  "collected_at": "2026-12-09 13:23:34",
+  "collected_at": "2026-12-10 15:46:58",
   "directors": [
     {
       "name": "Mr. Naveen  Pandey",
@@ -25,6 +25,13 @@
       "total_pay": 15000000
     },
     {
+      "name": "Mr. Vivek  Gaurav",
+      "role": "Head of Supply Chain & Operations",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Aakash  Gupta",
       "role": "Head of Finance",
       "age": "N/A",
@@ -32,8 +39,8 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Jignesh  Nagda",
-      "role": "Company Secretary & Compliance Officer",
+      "name": "Mr. Jignesh Gulabchand Nagda",
+      "role": "Head of Secretarial & Compliance, Company Secretary & Compliance Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Rajat  Ghosh",
       "role": "Head of Sales",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Pankaj  Nigam",
-      "role": "Head of Information Technology",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

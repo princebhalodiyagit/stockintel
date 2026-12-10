@@ -1,14 +1,14 @@
 {
   "ticker": "UTIAMC",
-  "collected_at": "2026-12-09 14:01:14",
+  "collected_at": "2026-12-10 16:16:32",
   "company_info": {
     "name": "UTI Asset Management Company Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 109009805312,
-    "current_price": 848.05,
-    "pe_ratio": 22.717651,
-    "pb_ratio": 2.4706554,
+    "market_cap": 108514918400,
+    "current_price": 844.2,
+    "pe_ratio": 22.61452,
+    "pb_ratio": 2.459439,
     "roe": 0.10973,
     "debt_to_equity": 3.129,
     "revenue": 17159700480,
@@ -16,6 +16,6 @@
     "eps": 37.33,
     "52_week_high": 1169.0,
     "52_week_low": 781.8,
-    "dividend_yield": 4.74
+    "dividend_yield": 4.73
   }
 }

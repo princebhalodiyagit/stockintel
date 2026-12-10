@@ -1,7 +1,7 @@
 {
   "ticker": "INDIANCARD",
   "company": "Indian Card Clothing Company Limited",
-  "collected_at": "2026-12-09 13:37:09",
+  "collected_at": "2026-12-10 15:57:37",
   "directors": [
     {
       "name": "Mr. Darshan  Sheth",
@@ -30,13 +30,6 @@
       "age": 54,
       "year_born": 1971,
       "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Sanjeevkumar Walchand Karkamkar",
-      "role": "Executive Director",
-      "age": 69,
-      "year_born": 1956,
-      "total_pay": 2846879
     },
     {
       "name": "Mr. Yogesh  Deshpande B.E., M.B.A.",
@@ -71,6 +64,13 @@
       "role": "Senior Manager of Finance & Accounts",
       "age": 41,
       "year_born": 1984,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. S.  Deivakumar",
+      "role": "Regional Head of South Zone & Head of Export",
+      "age": 55,
+      "year_born": 1970,
       "total_pay": "N/A"
     }
   ]

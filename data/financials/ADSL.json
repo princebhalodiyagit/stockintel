@@ -1,14 +1,14 @@
 {
   "ticker": "ADSL",
-  "collected_at": "2026-12-09 13:16:49",
+  "collected_at": "2026-12-10 15:44:05",
   "company_info": {
     "name": "Allied Digital Services Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 5884272640,
-    "current_price": 103.81,
-    "pe_ratio": 14.498603,
-    "pb_ratio": 0.8079416,
+    "market_cap": 5781676544,
+    "current_price": 102.0,
+    "pe_ratio": 14.2458105,
+    "pb_ratio": 0.79385465,
     "roe": 0.04519,
     "debt_to_equity": 26.394,
     "revenue": 10410000384,
@@ -16,6 +16,6 @@
     "eps": 7.16,
     "52_week_high": 162.5,
     "52_week_low": 86.27,
-    "dividend_yield": 1.5
+    "dividend_yield": 1.49
   }
 }

@@ -1,8 +1,15 @@
 {
   "ticker": "SEAMECLTD",
   "company": "Seamec Limited",
-  "collected_at": "2026-12-09 13:54:07",
+  "collected_at": "2026-12-10 16:10:54",
   "directors": [
+    {
+      "name": "Mr. Naveen  Mohta",
+      "role": "Whole Time Director",
+      "age": 52,
+      "year_born": 1973,
+      "total_pay": "N/A"
+    },
     {
       "name": "Mr. Ashok Kumar Verma",
       "role": "Chief Financial Officer",
@@ -44,13 +51,6 @@
       "age": 68,
       "year_born": 1957,
       "total_pay": 6639864
-    },
-    {
-      "name": "Mr. Naveen  Mohta",
-      "role": "Whole Time Director",
-      "age": 52,
-      "year_born": 1973,
-      "total_pay": "N/A"
     }
   ]
 }
