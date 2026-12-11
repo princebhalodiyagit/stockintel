@@ -1,14 +1,14 @@
 {
   "ticker": "ULTRACEMCO",
-  "collected_at": "2026-12-10 16:16:11",
+  "collected_at": "2026-12-11 17:31:05",
   "company_info": {
     "name": "UltraTech Cement Limited",
     "sector": "Basic Materials",
     "industry": "Building Materials",
-    "market_cap": 3591999062016,
-    "current_price": 12215.0,
-    "pe_ratio": 41.305965,
-    "pb_ratio": 4.882947,
+    "market_cap": 3587588227072,
+    "current_price": 12200.0,
+    "pe_ratio": 41.25524,
+    "pb_ratio": 4.8769507,
     "roe": 0.114980005,
     "debt_to_equity": 37.694,
     "revenue": 955724201984,
@@ -16,6 +16,6 @@
     "eps": 295.72,
     "52_week_high": 13110.0,
     "52_week_low": 10325.0,
-    "dividend_yield": 1.95
+    "dividend_yield": 1.96
   }
 }

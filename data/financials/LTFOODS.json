@@ -1,14 +1,14 @@
 {
   "ticker": "LTFOODS",
-  "collected_at": "2026-12-10 16:01:49",
+  "collected_at": "2026-12-11 17:14:48",
   "company_info": {
     "name": "LT Foods Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 144648208384,
-    "current_price": 416.55,
-    "pe_ratio": 22.216,
-    "pb_ratio": 2.9510741,
+    "market_cap": 144561389568,
+    "current_price": 416.3,
+    "pe_ratio": 22.202665,
+    "pb_ratio": 2.949303,
     "roe": 0.14446001,
     "debt_to_equity": 36.657,
     "revenue": 121086418944,
@@ -16,6 +16,6 @@
     "eps": 18.75,
     "52_week_high": 490.7,
     "52_week_low": 333.15,
-    "dividend_yield": 0.99
+    "dividend_yield": 0.96
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "RITES",
-  "collected_at": "2026-12-10 16:09:19",
+  "collected_at": "2026-12-11 17:23:32",
   "company_info": {
     "name": "RITES Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 87777476608,
-    "current_price": 182.64,
-    "pe_ratio": 21.66548,
-    "pb_ratio": 3.3068984,
+    "market_cap": 86503874560,
+    "current_price": 179.99,
+    "pe_ratio": 21.351128,
+    "pb_ratio": 3.2589173,
     "roe": 0.16274,
     "debt_to_equity": 0.214,
     "revenue": 24658800640,
@@ -16,6 +16,6 @@
     "eps": 8.43,
     "52_week_high": 257.38,
     "52_week_low": 175.0,
-    "dividend_yield": 4.15
+    "dividend_yield": 4.16
   }
 }

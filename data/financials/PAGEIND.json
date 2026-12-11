@@ -1,14 +1,14 @@
 {
   "ticker": "PAGEIND",
-  "collected_at": "2026-12-10 16:06:21",
+  "collected_at": "2026-12-11 17:20:08",
   "company_info": {
     "name": "Page Industries Limited",
     "sector": "Consumer Cyclical",
     "industry": "Apparel Manufacturing",
-    "market_cap": 351625871360,
-    "current_price": 31525.0,
-    "pe_ratio": 46.322826,
-    "pb_ratio": 23.317566,
+    "market_cap": 351068192768,
+    "current_price": 31475.0,
+    "pe_ratio": 46.24936,
+    "pb_ratio": 23.280584,
     "roe": 0.52355,
     "debt_to_equity": 26.172,
     "revenue": 54994116608,
@@ -16,6 +16,6 @@
     "eps": 680.55,
     "52_week_high": 43855.0,
     "52_week_low": 29805.0,
-    "dividend_yield": 1.88
+    "dividend_yield": 1.9
   }
 }

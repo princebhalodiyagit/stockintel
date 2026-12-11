@@ -1,14 +1,14 @@
 {
   "ticker": "HEIDELBERG",
-  "collected_at": "2026-12-10 15:56:12",
+  "collected_at": "2026-12-11 17:08:21",
   "company_info": {
     "name": "HeidelbergCement India Limited",
     "sector": "Basic Materials",
     "industry": "Building Materials",
-    "market_cap": 26282432512,
-    "current_price": 115.97,
-    "pe_ratio": 24.466246,
-    "pb_ratio": 2.084929,
+    "market_cap": 26293764096,
+    "current_price": 116.02,
+    "pe_ratio": 24.476793,
+    "pb_ratio": 2.0858276,
     "roe": 0.084139995,
     "debt_to_equity": 1.006,
     "revenue": 24162799616,
@@ -16,6 +16,6 @@
     "eps": 4.74,
     "52_week_high": 180.98,
     "52_week_low": 114.03,
-    "dividend_yield": 5.99
+    "dividend_yield": 6.04
   }
 }

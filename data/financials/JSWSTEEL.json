@@ -1,14 +1,14 @@
 {
   "ticker": "JSWSTEEL",
-  "collected_at": "2026-12-10 15:59:30",
+  "collected_at": "2026-12-11 17:12:12",
   "company_info": {
     "name": "JSW Steel Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 3211073945600,
-    "current_price": 1315.0,
-    "pe_ratio": 11.253744,
-    "pb_ratio": 2.832489,
+    "market_cap": 3192027086848,
+    "current_price": 1307.2,
+    "pe_ratio": 11.186992,
+    "pb_ratio": 2.8156877,
     "roe": 0.31928,
     "debt_to_equity": 61.529,
     "revenue": 1990209961984,
@@ -16,6 +16,6 @@
     "eps": 116.85,
     "52_week_high": 1370.0,
     "52_week_low": 1073.2,
-    "dividend_yield": 0.52
+    "dividend_yield": 0.54
   }
 }

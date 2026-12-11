@@ -1,14 +1,14 @@
 {
   "ticker": "MUKANDLTD",
-  "collected_at": "2026-12-10 16:04:05",
+  "collected_at": "2026-12-11 17:17:39",
   "company_info": {
     "name": "Mukand Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 19232360448,
-    "current_price": 133.1,
-    "pe_ratio": 3.0675273,
-    "pb_ratio": 1.2390387,
+    "market_cap": 19290159104,
+    "current_price": 133.5,
+    "pe_ratio": 3.0767457,
+    "pb_ratio": 1.2427622,
     "roe": 0.50208,
     "debt_to_equity": 107.117,
     "revenue": 52778598400,
@@ -16,6 +16,6 @@
     "eps": 43.39,
     "52_week_high": 190.7,
     "52_week_low": 114.31,
-    "dividend_yield": 1.49
+    "dividend_yield": 1.5
   }
 }

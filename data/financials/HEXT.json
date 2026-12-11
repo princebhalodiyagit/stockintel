@@ -1,14 +1,14 @@
 {
   "ticker": "HEXT",
-  "collected_at": "2026-12-10 15:56:19",
+  "collected_at": "2026-12-11 17:08:29",
   "company_info": {
     "name": "Hexaware Technologies Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 301311918080,
-    "current_price": 492.95,
-    "pe_ratio": 21.592203,
-    "pb_ratio": 4.168922,
+    "market_cap": 298072342528,
+    "current_price": 487.65,
+    "pe_ratio": 21.360052,
+    "pb_ratio": 4.1240993,
     "roe": 0.20788,
     "debt_to_equity": 9.045,
     "revenue": 148695007232,
@@ -16,6 +16,6 @@
     "eps": 22.83,
     "52_week_high": 805.0,
     "52_week_low": 400.2,
-    "dividend_yield": 3.66
+    "dividend_yield": 3.65
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "FISCHER",
-  "collected_at": "2026-12-10 15:53:28",
+  "collected_at": "2026-12-11 17:05:02",
   "company_info": {
     "name": "Fischer Medical Ventures Limited",
     "sector": "Healthcare",
     "industry": "Medical Devices",
-    "market_cap": 16237449216,
-    "current_price": 23.24,
-    "pe_ratio": 92.96,
-    "pb_ratio": 3.276008,
+    "market_cap": 16048803840,
+    "current_price": 22.97,
+    "pe_ratio": 91.88,
+    "pb_ratio": 3.2379475,
     "roe": 0.04032,
     "debt_to_equity": 18.276,
     "revenue": 3880867072,
@@ -16,6 +16,6 @@
     "eps": 0.25,
     "52_week_high": 47.64,
     "52_week_low": 19.85,
-    "dividend_yield": 0.21
+    "dividend_yield": 0.22
   }
 }

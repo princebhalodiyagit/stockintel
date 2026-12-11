@@ -1,14 +1,14 @@
 {
   "ticker": "PERSISTENT",
-  "collected_at": "2026-12-10 16:06:47",
+  "collected_at": "2026-12-11 17:20:42",
   "company_info": {
     "name": "Persistent Systems Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 1035700207616,
-    "current_price": 6292.5,
-    "pe_ratio": 55.042862,
-    "pb_ratio": 11.556538,
+    "market_cap": 1046974824448,
+    "current_price": 6361.0,
+    "pe_ratio": 55.64206,
+    "pb_ratio": 11.682342,
     "roe": 0.22918,
     "debt_to_equity": 6.696,
     "revenue": 168012726272,
@@ -16,6 +16,6 @@
     "eps": 114.32,
     "52_week_high": 6599.0,
     "52_week_low": 4244.5,
-    "dividend_yield": 0.56
+    "dividend_yield": 0.57
   }
 }

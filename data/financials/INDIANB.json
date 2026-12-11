@@ -1,14 +1,14 @@
 {
   "ticker": "INDIANB",
-  "collected_at": "2026-12-10 15:57:35",
+  "collected_at": "2026-12-11 17:09:58",
   "company_info": {
     "name": "Indian Bank",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 1248635650048,
-    "current_price": 927.0,
-    "pe_ratio": 9.39781,
-    "pb_ratio": 1.4373052,
+    "market_cap": 1250454011904,
+    "current_price": 928.35,
+    "pe_ratio": 9.411496,
+    "pb_ratio": 1.4393983,
     "roe": 0.16139999,
     "debt_to_equity": "N/A",
     "revenue": 363325587456,
@@ -16,6 +16,6 @@
     "eps": 98.64,
     "52_week_high": 1000.9,
     "52_week_low": 764.05,
-    "dividend_yield": 1.98
+    "dividend_yield": 1.97
   }
 }

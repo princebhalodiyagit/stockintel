@@ -1,7 +1,7 @@
 {
   "ticker": "WELENT",
   "company": "Welspun Enterprises Limited",
-  "collected_at": "2026-12-10 16:17:44",
+  "collected_at": "2026-12-11 17:32:46",
   "directors": [
     {
       "name": "Mr. Sandeep Kumar Garg C.A., L.L.B.",
@@ -29,13 +29,6 @@
       "role": "Director of Legal & Ethics and Executive Director",
       "age": 54,
       "year_born": 1971,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Ms. Nidhi Manas Tanna",
-      "role": "Company Secretary & Compliance Officer",
-      "age": "N/A",
-      "year_born": "N/A",
       "total_pay": "N/A"
     },
     {
@@ -71,6 +64,13 @@
       "role": "Chief Executive Officer of Transportation Vertical",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Arunav  Baruah",
+      "role": "President - Head of Supply Chain Management",
+      "age": 59,
+      "year_born": 1966,
       "total_pay": "N/A"
     }
   ]

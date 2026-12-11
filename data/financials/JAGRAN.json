@@ -1,14 +1,14 @@
 {
   "ticker": "JAGRAN",
-  "collected_at": "2026-12-10 15:58:44",
+  "collected_at": "2026-12-11 17:11:17",
   "company_info": {
     "name": "Jagran Prakashan Limited",
     "sector": "Communication Services",
     "industry": "Publishing",
-    "market_cap": 14454421504,
-    "current_price": 66.41,
-    "pe_ratio": 8.44911,
-    "pb_ratio": 0.76062316,
+    "market_cap": 14352122880,
+    "current_price": 65.94,
+    "pe_ratio": 8.389313,
+    "pb_ratio": 0.75524,
     "roe": 0.0809,
     "debt_to_equity": 4.637,
     "revenue": 19415994368,
@@ -16,6 +16,6 @@
     "eps": 7.86,
     "52_week_high": 78.9,
     "52_week_low": 57.73,
-    "dividend_yield": 10.62
+    "dividend_yield": 10.54
   }
 }

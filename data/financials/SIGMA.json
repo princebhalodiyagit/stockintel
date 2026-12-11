@@ -1,14 +1,14 @@
 {
   "ticker": "SIGMA",
-  "collected_at": "2026-12-10 16:11:50",
+  "collected_at": "2026-12-11 17:26:17",
   "company_info": {
     "name": "Sigma Solve Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 4288799744,
-    "current_price": 41.73,
-    "pe_ratio": 13.817881,
-    "pb_ratio": 4.68035,
+    "market_cap": 4193218816,
+    "current_price": 40.8,
+    "pe_ratio": 13.509933,
+    "pb_ratio": 4.5760427,
     "roe": 0.40794,
     "debt_to_equity": 1.715,
     "revenue": 958201024,
@@ -16,6 +16,6 @@
     "eps": 3.02,
     "52_week_high": 64.2,
     "52_week_low": 35.46,
-    "dividend_yield": 1.23
+    "dividend_yield": 1.2
   }
 }

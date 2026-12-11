@@ -1,14 +1,14 @@
 {
   "ticker": "DAICHI",
-  "collected_at": "2026-12-10 15:50:42",
+  "collected_at": "2026-12-11 17:01:47",
   "company_info": {
     "name": "Dai-ichi Karkaria Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
     "market_cap": "N/A",
-    "current_price": 275.05,
-    "pe_ratio": 67.085365,
-    "pb_ratio": 1.0932643,
+    "current_price": 278.0,
+    "pe_ratio": 67.80488,
+    "pb_ratio": 1.10499,
     "roe": 0.01642,
     "debt_to_equity": 4.387,
     "revenue": 1917799936,
@@ -16,6 +16,6 @@
     "eps": 4.1,
     "52_week_high": 380.0,
     "52_week_low": 266.1,
-    "dividend_yield": 0.53
+    "dividend_yield": 0.55
   }
 }
