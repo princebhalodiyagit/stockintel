@@ -1,14 +1,14 @@
 {
   "ticker": "CENTENKA",
-  "collected_at": "2026-12-11 17:00:06",
+  "collected_at": "2026-12-12 15:58:56",
   "company_info": {
     "name": "Century Enka Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 10215149568,
-    "current_price": 467.5,
-    "pe_ratio": 7.127611,
-    "pb_ratio": 0.65796787,
+    "market_cap": 10173633536,
+    "current_price": 465.6,
+    "pe_ratio": 7.098644,
+    "pb_ratio": 0.6552938,
     "roe": 0.0959,
     "debt_to_equity": 1.405,
     "revenue": 20077000704,
@@ -16,6 +16,6 @@
     "eps": 65.59,
     "52_week_high": 671.65,
     "52_week_low": 371.2,
-    "dividend_yield": 2.32
+    "dividend_yield": 2.35
   }
 }

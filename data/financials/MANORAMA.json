@@ -1,14 +1,14 @@
 {
   "ticker": "MANORAMA",
-  "collected_at": "2026-12-11 17:15:42",
+  "collected_at": "2026-12-12 16:11:43",
   "company_info": {
     "name": "Manorama Industries Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 114257838080,
-    "current_price": 1810.1,
-    "pe_ratio": 40.376976,
-    "pb_ratio": 8.854029,
+    "market_cap": 114125283328,
+    "current_price": 1808.0,
+    "pe_ratio": 40.330135,
+    "pb_ratio": 8.843757,
     "roe": 0.30063,
     "debt_to_equity": 38.996,
     "revenue": 16167483392,
@@ -16,6 +16,6 @@
     "eps": 44.83,
     "52_week_high": 2161.0,
     "52_week_low": 1060.6,
-    "dividend_yield": 0.05
+    "dividend_yield": 0.04
   }
 }

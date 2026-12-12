@@ -1,14 +1,14 @@
 {
   "ticker": "GOODYEAR",
-  "collected_at": "2026-12-11 17:06:43",
+  "collected_at": "2026-12-12 16:04:24",
   "company_info": {
     "name": "Goodyear India Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 15556054016,
-    "current_price": 674.4,
-    "pe_ratio": 26.698338,
-    "pb_ratio": 2.728884,
+    "market_cap": 15564126208,
+    "current_price": 674.75,
+    "pe_ratio": 26.712193,
+    "pb_ratio": 2.7303002,
     "roe": 0.1014,
     "debt_to_equity": 4.472,
     "revenue": 27587799040,
@@ -16,6 +16,6 @@
     "eps": 25.26,
     "52_week_high": 1273.7,
     "52_week_low": 650.0,
-    "dividend_yield": 3.97
+    "dividend_yield": 3.93
   }
 }

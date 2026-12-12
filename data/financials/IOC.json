@@ -1,11 +1,11 @@
 {
   "ticker": "IOC",
-  "collected_at": "2026-12-11 17:10:49",
+  "collected_at": "2026-12-12 16:07:38",
   "company_info": {
     "name": "Indian Oil Corporation Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Refining & Marketing",
-    "market_cap": "N/A",
+    "market_cap": 2073986203648,
     "current_price": 146.87,
     "pe_ratio": 4.2034917,
     "pb_ratio": 0.8674005,
@@ -16,6 +16,6 @@
     "eps": 34.94,
     "52_week_high": 188.96,
     "52_week_low": 124.92,
-    "dividend_yield": 2.23
+    "dividend_yield": 2.21
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "TORNTPOWER",
-  "collected_at": "2026-12-11 17:30:21",
+  "collected_at": "2026-12-12 16:24:17",
   "company_info": {
     "name": "Torrent Power Limited",
     "sector": "Utilities",
     "industry": "Utilities - Independent Power Producers",
-    "market_cap": 596722581504,
-    "current_price": 1184.2,
-    "pe_ratio": 24.660557,
-    "pb_ratio": 2.8389502,
+    "market_cap": 596369866752,
+    "current_price": 1183.5,
+    "pe_ratio": 24.64598,
+    "pb_ratio": 2.8372722,
     "roe": 0.120979995,
     "debt_to_equity": 107.875,
     "revenue": 311096705024,
@@ -16,6 +16,6 @@
     "eps": 48.02,
     "52_week_high": 1824.1,
     "52_week_low": 1147.5,
-    "dividend_yield": 1.7
+    "dividend_yield": 1.69
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "SHAREINDIA",
-  "collected_at": "2026-12-11 17:25:47",
+  "collected_at": "2026-12-12 16:20:18",
   "company_info": {
     "name": "Share India Securities Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 37464276992,
-    "current_price": 167.83,
-    "pe_ratio": 9.695552,
-    "pb_ratio": 1.251734,
+    "market_cap": 37529014272,
+    "current_price": 168.12,
+    "pe_ratio": 9.712305,
+    "pb_ratio": 1.253897,
     "roe": 0.14005,
     "debt_to_equity": 33.64,
     "revenue": 14988436480,
@@ -16,6 +16,6 @@
     "eps": 17.31,
     "52_week_high": 233.35,
     "52_week_low": 115.36,
-    "dividend_yield": 1.06
+    "dividend_yield": 1.07
   }
 }

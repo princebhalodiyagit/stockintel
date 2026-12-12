@@ -1,14 +1,14 @@
 {
   "ticker": "PPAP",
-  "collected_at": "2026-12-11 17:21:35",
+  "collected_at": "2026-12-12 16:16:37",
   "company_info": {
     "name": "PPAP Automotive Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 3344775424,
-    "current_price": 236.33,
-    "pe_ratio": 6.852131,
-    "pb_ratio": 0.97256744,
+    "market_cap": 3303307008,
+    "current_price": 233.4,
+    "pe_ratio": 6.7671785,
+    "pb_ratio": 0.9605096,
     "roe": 0.15551,
     "debt_to_equity": 64.552,
     "revenue": 6476706816,
@@ -16,6 +16,6 @@
     "eps": 34.49,
     "52_week_high": 379.5,
     "52_week_low": 176.0,
-    "dividend_yield": 1.29
+    "dividend_yield": 1.27
   }
 }

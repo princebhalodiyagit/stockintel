@@ -1,14 +1,14 @@
 {
   "ticker": "SICAGEN",
-  "collected_at": "2026-12-11 17:26:13",
+  "collected_at": "2026-12-12 16:20:42",
   "company_info": {
     "name": "Sicagen India Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 2180399616,
-    "current_price": 55.1,
-    "pe_ratio": 8.609375,
-    "pb_ratio": 0.41441968,
+    "market_cap": 2179608320,
+    "current_price": 55.08,
+    "pe_ratio": 8.60625,
+    "pb_ratio": 0.4142693,
     "roe": 0.04838,
     "debt_to_equity": 27.313,
     "revenue": 11560899584,
@@ -16,6 +16,6 @@
     "eps": 6.4,
     "52_week_high": 74.06,
     "52_week_low": 24.35,
-    "dividend_yield": 1.76
+    "dividend_yield": 1.81
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "DCW",
-  "collected_at": "2026-12-11 17:02:09",
+  "collected_at": "2026-12-12 16:00:33",
   "company_info": {
     "name": "DCW Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 15625051136,
-    "current_price": 53.74,
-    "pe_ratio": 23.26407,
-    "pb_ratio": 1.4206034,
+    "market_cap": 15663036416,
+    "current_price": 53.89,
+    "pe_ratio": 23.329004,
+    "pb_ratio": 1.4245685,
     "roe": 0.06235,
     "debt_to_equity": 30.042,
     "revenue": 23336454144,
@@ -16,6 +16,6 @@
     "eps": 2.31,
     "52_week_high": 62.1,
     "52_week_low": 37.11,
-    "dividend_yield": 0.61
+    "dividend_yield": 0.56
   }
 }

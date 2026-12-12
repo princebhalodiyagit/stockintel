@@ -1,14 +1,14 @@
 {
   "ticker": "GSFC",
-  "collected_at": "2026-12-11 17:07:20",
+  "collected_at": "2026-12-12 16:04:50",
   "company_info": {
     "name": "Gujarat State Fertilizers & Chemicals Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 53898067968,
-    "current_price": 135.26,
-    "pe_ratio": 9.478626,
-    "pb_ratio": 0.4127505,
+    "market_cap": 53874159616,
+    "current_price": 135.2,
+    "pe_ratio": 9.4744215,
+    "pb_ratio": 0.4125674,
     "roe": 0.04453,
     "debt_to_equity": 4.856,
     "revenue": 138978099200,
@@ -16,6 +16,6 @@
     "eps": 14.27,
     "52_week_high": 186.55,
     "52_week_low": 132.25,
-    "dividend_yield": 3.68
+    "dividend_yield": 3.7
   }
 }

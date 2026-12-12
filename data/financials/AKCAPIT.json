@@ -1,14 +1,14 @@
 {
   "ticker": "AKCAPIT",
-  "collected_at": "2026-12-11 16:54:33",
+  "collected_at": "2026-12-12 15:54:18",
   "company_info": {
     "name": "A. K. Capital Services Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 13299000320,
-    "current_price": 2015.0,
-    "pe_ratio": 11.574473,
-    "pb_ratio": 1.2303637,
+    "market_cap": 13200000000,
+    "current_price": 2000.0,
+    "pe_ratio": 11.488311,
+    "pb_ratio": 1.2212048,
     "roe": 0.10727999,
     "debt_to_equity": 256.748,
     "revenue": 5564947968,
@@ -16,6 +16,6 @@
     "eps": 174.09,
     "52_week_high": 2230.0,
     "52_week_low": 1496.8,
-    "dividend_yield": 3.63
+    "dividend_yield": 3.57
   }
 }

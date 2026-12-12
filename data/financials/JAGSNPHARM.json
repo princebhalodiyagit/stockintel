@@ -1,14 +1,14 @@
 {
   "ticker": "JAGSNPHARM",
-  "collected_at": "2026-12-11 17:11:22",
+  "collected_at": "2026-12-12 16:08:05",
   "company_info": {
     "name": "Jagsonpal Pharmaceuticals Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 13226924032,
-    "current_price": 200.18,
-    "pe_ratio": 30.011993,
-    "pb_ratio": 5.4962792,
+    "market_cap": 13215031296,
+    "current_price": 200.0,
+    "pe_ratio": 29.985006,
+    "pb_ratio": 5.4913373,
     "roe": 0.18180001,
     "debt_to_equity": 3.773,
     "revenue": 3157509888,
@@ -16,6 +16,6 @@
     "eps": 6.67,
     "52_week_high": 264.5,
     "52_week_low": 155.0,
-    "dividend_yield": 1.23
+    "dividend_yield": 1.25
   }
 }

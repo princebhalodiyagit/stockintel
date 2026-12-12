@@ -1,14 +1,14 @@
 {
   "ticker": "PRAJIND",
-  "collected_at": "2026-12-11 17:21:41",
+  "collected_at": "2026-12-12 16:16:42",
   "company_info": {
     "name": "Praj Industries Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 45822763008,
-    "current_price": 249.29,
-    "pe_ratio": 136.22403,
-    "pb_ratio": 3.5847917,
+    "market_cap": 45585645568,
+    "current_price": 248.0,
+    "pe_ratio": 135.51912,
+    "pb_ratio": 3.5662415,
     "roe": 0.02636,
     "debt_to_equity": 10.792,
     "revenue": 32508612608,
@@ -16,6 +16,6 @@
     "eps": 1.83,
     "52_week_high": 427.65,
     "52_week_low": 224.01,
-    "dividend_yield": 1.43
+    "dividend_yield": 1.44
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "RAMKY",
-  "collected_at": "2026-12-11 17:22:49",
+  "collected_at": "2026-12-12 16:17:39",
   "company_info": {
     "name": "Ramky Infrastructure Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 25966471168,
-    "current_price": 375.25,
-    "pe_ratio": 10.292101,
-    "pb_ratio": 1.1359646,
+    "market_cap": 25949171712,
+    "current_price": 375.0,
+    "pe_ratio": 10.285244,
+    "pb_ratio": 1.1352078,
     "roe": 0.12044,
     "debt_to_equity": 57.47,
     "revenue": 20713609216,
@@ -16,6 +16,6 @@
     "eps": 36.46,
     "52_week_high": 590.65,
     "52_week_low": 244.0,
-    "dividend_yield": 0.26
+    "dividend_yield": 0.27
   }
 }

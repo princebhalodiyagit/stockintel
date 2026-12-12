@@ -1,14 +1,14 @@
 {
   "ticker": "TRITURBINE",
-  "collected_at": "2026-12-11 17:30:38",
+  "collected_at": "2026-12-12 16:24:33",
   "company_info": {
     "name": "Triveni Turbine Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 146252627968,
-    "current_price": 460.05,
-    "pe_ratio": 49.04584,
-    "pb_ratio": 9.753848,
+    "market_cap": 146236735488,
+    "current_price": 460.0,
+    "pe_ratio": 49.040512,
+    "pb_ratio": 9.752788,
     "roe": 0.21292,
     "debt_to_equity": 2.239,
     "revenue": 22372749312,
@@ -16,6 +16,6 @@
     "eps": 9.38,
     "52_week_high": 787.6,
     "52_week_low": 428.35,
-    "dividend_yield": 0.86
+    "dividend_yield": 0.87
   }
 }

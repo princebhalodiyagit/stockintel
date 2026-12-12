@@ -1,14 +1,14 @@
 {
   "ticker": "MBEL",
-  "collected_at": "2026-12-11 17:16:13",
+  "collected_at": "2026-12-12 16:12:07",
   "company_info": {
     "name": "M & B Engineering Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 16808850432,
-    "current_price": 294.05,
-    "pe_ratio": 21.573734,
-    "pb_ratio": 2.4065175,
+    "market_cap": 16748829696,
+    "current_price": 293.0,
+    "pe_ratio": 21.496698,
+    "pb_ratio": 2.3979244,
     "roe": 0.15998,
     "debt_to_equity": 15.763,
     "revenue": 13909900288,
@@ -16,6 +16,6 @@
     "eps": 13.63,
     "52_week_high": 397.4,
     "52_week_low": 223.05,
-    "dividend_yield": 0.33
+    "dividend_yield": 0.34
   }
 }

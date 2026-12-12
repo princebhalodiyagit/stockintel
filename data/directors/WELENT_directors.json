@@ -1,7 +1,7 @@
 {
   "ticker": "WELENT",
   "company": "Welspun Enterprises Limited",
-  "collected_at": "2026-12-11 17:32:46",
+  "collected_at": "2026-12-12 16:26:31",
   "directors": [
     {
       "name": "Mr. Sandeep Kumar Garg C.A., L.L.B.",
@@ -30,6 +30,13 @@
       "age": 54,
       "year_born": 1971,
       "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Priya  Pakhare",
+      "role": "Company Secretary & Compliance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": 1570000
     },
     {
       "name": "Ms. Lekha  Raghavan",
@@ -64,13 +71,6 @@
       "role": "Chief Executive Officer of Transportation Vertical",
       "age": "N/A",
       "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Arunav  Baruah",
-      "role": "President - Head of Supply Chain Management",
-      "age": 59,
-      "year_born": 1966,
       "total_pay": "N/A"
     }
   ]
