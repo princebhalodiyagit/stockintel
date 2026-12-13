@@ -1,7 +1,7 @@
 {
   "ticker": "FINKURVE",
   "company": "Finkurve Financial Services Limited",
-  "collected_at": "2026-12-12 16:02:53",
+  "collected_at": "2026-12-13 14:56:48",
   "directors": [
     {
       "name": "Mr. Aakash Nemichand Jain",
@@ -39,6 +39,13 @@
       "total_pay": "N/A"
     },
     {
+      "name": "Siddharth  Purandare",
+      "role": "Chief Executive Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
       "name": "Shantanu  Suravase",
       "role": "Project Management and Communications in the Director's Office",
       "age": 33,
@@ -64,13 +71,6 @@
       "role": "Chief Risk Officer",
       "age": "N/A",
       "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Ms. Sugandhi Ravi Kumar",
-      "role": "Chartered Accountant",
-      "age": 36,
-      "year_born": 1989,
       "total_pay": "N/A"
     }
   ]

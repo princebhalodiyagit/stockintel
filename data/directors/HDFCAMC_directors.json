@@ -1,7 +1,7 @@
 {
   "ticker": "HDFCAMC",
   "company": "HDFC Asset Management Company Limited",
-  "collected_at": "2026-12-12 16:05:28",
+  "collected_at": "2026-12-13 14:59:27",
   "directors": [
     {
       "name": "Mr. Navneet  Munot CFA",
@@ -53,6 +53,13 @@
       "total_pay": "N/A"
     },
     {
+      "name": "Ms. Rohini  Kute",
+      "role": "Head of Corporate Communications",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Alok  Sheopurkar",
       "role": "Executive VP & Head of Human Resources",
       "age": 57,
@@ -64,13 +71,6 @@
       "role": "Head of New Initiatives \u0096 Fixed Income",
       "age": 59,
       "year_born": 1966,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Anil  Bamboli CFA",
-      "role": "Head of Fixed Income",
-      "age": 53,
-      "year_born": 1972,
       "total_pay": "N/A"
     }
   ]
