@@ -1,14 +1,14 @@
 {
   "ticker": "AVG",
-  "collected_at": "2026-12-14 16:07:32",
+  "collected_at": "2026-12-15 20:44:42",
   "company_info": {
     "name": "AVG Logistics Limited",
     "sector": "Industrials",
     "industry": "Integrated Freight & Logistics",
-    "market_cap": 2796857344,
-    "current_price": 149.5,
-    "pe_ratio": 8.223322,
-    "pb_ratio": 0.8329712,
+    "market_cap": 2674319360,
+    "current_price": 142.95,
+    "pe_ratio": 7.863036,
+    "pb_ratio": 0.7964764,
     "roe": 0.10029,
     "debt_to_equity": 77.351,
     "revenue": 5946488832,
@@ -16,6 +16,6 @@
     "eps": 18.18,
     "52_week_high": 234.55,
     "52_week_low": 116.66,
-    "dividend_yield": 0.79
+    "dividend_yield": 0.8
   }
 }

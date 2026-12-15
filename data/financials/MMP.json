@@ -1,14 +1,14 @@
 {
   "ticker": "MMP",
-  "collected_at": "2026-12-14 16:27:19",
+  "collected_at": "2026-12-15 21:01:32",
   "company_info": {
     "name": "MMP Industries Limited",
     "sector": "Basic Materials",
     "industry": "Aluminum",
-    "market_cap": 10643694592,
-    "current_price": 419.0,
-    "pe_ratio": 19.27323,
-    "pb_ratio": 2.8393497,
+    "market_cap": 10859616256,
+    "current_price": 427.5,
+    "pe_ratio": 19.664213,
+    "pb_ratio": 2.89695,
     "roe": 0.15886,
     "debt_to_equity": 63.031,
     "revenue": 9383088128,
@@ -16,6 +16,6 @@
     "eps": 21.74,
     "52_week_high": 520.0,
     "52_week_low": 185.2,
-    "dividend_yield": 0.46
+    "dividend_yield": 0.48
   }
 }

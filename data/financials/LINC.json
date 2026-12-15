@@ -1,14 +1,14 @@
 {
   "ticker": "LINC",
-  "collected_at": "2026-12-14 16:25:06",
+  "collected_at": "2026-12-15 20:59:34",
   "company_info": {
     "name": "Linc Limited",
     "sector": "Industrials",
     "industry": "Business Equipment & Supplies",
-    "market_cap": 4999660544,
-    "current_price": 84.02,
-    "pe_ratio": 18.30501,
-    "pb_ratio": 1.9435127,
+    "market_cap": 4989544960,
+    "current_price": 83.85,
+    "pe_ratio": 18.267973,
+    "pb_ratio": 1.9395804,
     "roe": 0.112320006,
     "debt_to_equity": 17.858,
     "revenue": 5600296960,
@@ -16,6 +16,6 @@
     "eps": 4.59,
     "52_week_high": 124.65,
     "52_week_low": 75.81,
-    "dividend_yield": 1.78
+    "dividend_yield": 1.79
   }
 }

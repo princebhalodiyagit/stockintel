@@ -1,14 +1,14 @@
 {
   "ticker": "ANGELONE",
-  "collected_at": "2026-12-14 16:05:50",
+  "collected_at": "2026-12-15 20:43:17",
   "company_info": {
     "name": "Angel One Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 371634143232,
-    "current_price": 406.0,
-    "pe_ratio": 32.847897,
-    "pb_ratio": 5.557837,
+    "market_cap": 367972712448,
+    "current_price": 402.0,
+    "pe_ratio": 32.524273,
+    "pb_ratio": 5.50308,
     "roe": 0.18416001,
     "debt_to_equity": 113.707,
     "revenue": 51571941376,
@@ -16,6 +16,6 @@
     "eps": 12.36,
     "52_week_high": 410.85,
     "52_week_low": 208.63,
-    "dividend_yield": 1.66
+    "dividend_yield": 1.59
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "BPCL",
-  "collected_at": "2026-12-14 16:09:51",
+  "collected_at": "2026-12-15 20:46:41",
   "company_info": {
     "name": "Bharat Petroleum Corporation Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Refining & Marketing",
-    "market_cap": 1304154865664,
-    "current_price": 300.6,
-    "pe_ratio": 8.128718,
-    "pb_ratio": 1.2660308,
+    "market_cap": 1305890258944,
+    "current_price": 301.0,
+    "pe_ratio": 8.139535,
+    "pb_ratio": 1.2677153,
     "roe": 0.16174999,
     "debt_to_equity": 62.165,
     "revenue": 5380877320192,
@@ -16,6 +16,6 @@
     "eps": 36.98,
     "52_week_high": 391.65,
     "52_week_low": 266.6,
-    "dividend_yield": 6.56
+    "dividend_yield": 6.65
   }
 }

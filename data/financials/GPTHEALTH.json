@@ -1,14 +1,14 @@
 {
   "ticker": "GPTHEALTH",
-  "collected_at": "2026-12-14 16:17:25",
+  "collected_at": "2026-12-15 20:53:03",
   "company_info": {
     "name": "GPT Healthcare Limited",
     "sector": "Healthcare",
     "industry": "Medical Care Facilities",
-    "market_cap": 11179969536,
-    "current_price": 136.25,
-    "pe_ratio": 21.456694,
-    "pb_ratio": 3.9142177,
+    "market_cap": 10964986880,
+    "current_price": 133.63,
+    "pe_ratio": 21.044096,
+    "pb_ratio": 3.8389502,
     "roe": 0.19320999,
     "debt_to_equity": 32.141,
     "revenue": 5083564032,
@@ -16,6 +16,6 @@
     "eps": 6.35,
     "52_week_high": 175.0,
     "52_week_low": 115.0,
-    "dividend_yield": 1.86
+    "dividend_yield": 1.83
   }
 }

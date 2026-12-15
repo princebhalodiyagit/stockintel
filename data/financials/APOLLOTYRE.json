@@ -1,14 +1,14 @@
 {
   "ticker": "APOLLOTYRE",
-  "collected_at": "2026-12-14 16:06:10",
+  "collected_at": "2026-12-15 20:43:34",
   "company_info": {
     "name": "Apollo Tyres Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 292568858624,
-    "current_price": 462.5,
-    "pe_ratio": 16.793755,
-    "pb_ratio": 1.666955,
+    "market_cap": 288045891584,
+    "current_price": 455.35,
+    "pe_ratio": 16.534132,
+    "pb_ratio": 1.6411848,
     "roe": 0.105340004,
     "debt_to_equity": 31.408,
     "revenue": 304446898176,
@@ -16,6 +16,6 @@
     "eps": 27.54,
     "52_week_high": 532.0,
     "52_week_low": 365.3,
-    "dividend_yield": 1.31
+    "dividend_yield": 1.3
   }
 }

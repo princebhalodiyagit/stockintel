@@ -1,14 +1,14 @@
 {
   "ticker": "BBTC",
-  "collected_at": "2026-12-14 16:08:33",
+  "collected_at": "2026-12-15 20:45:34",
   "company_info": {
     "name": "The Bombay Burmah Trading Corporation Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 90522066944,
-    "current_price": 1297.4,
-    "pe_ratio": 6.9812746,
-    "pb_ratio": 1.1779221,
+    "market_cap": 87117201408,
+    "current_price": 1248.6,
+    "pe_ratio": 6.718683,
+    "pb_ratio": 1.1336161,
     "roe": 0.29275,
     "debt_to_equity": 28.492,
     "revenue": 209843699712,
@@ -16,6 +16,6 @@
     "eps": 185.84,
     "52_week_high": 1938.0,
     "52_week_low": 1107.5,
-    "dividend_yield": 1.3
+    "dividend_yield": 1.31
   }
 }

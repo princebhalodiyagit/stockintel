@@ -1,14 +1,14 @@
 {
   "ticker": "FINPIPE",
-  "collected_at": "2026-12-14 16:15:32",
+  "collected_at": "2026-12-15 20:51:26",
   "company_info": {
     "name": "Finolex Industries Limited",
     "sector": "Industrials",
     "industry": "Building Products & Equipment",
-    "market_cap": 86576316416,
-    "current_price": 140.02,
-    "pe_ratio": 14.2586565,
-    "pb_ratio": 1.1462111,
+    "market_cap": 85580832768,
+    "current_price": 138.41,
+    "pe_ratio": 14.094706,
+    "pb_ratio": 1.1330316,
     "roe": 0.09012,
     "debt_to_equity": 1.885,
     "revenue": 41890799616,
@@ -16,6 +16,6 @@
     "eps": 9.82,
     "52_week_high": 200.4,
     "52_week_low": 137.0,
-    "dividend_yield": 1.42
+    "dividend_yield": 1.43
   }
 }

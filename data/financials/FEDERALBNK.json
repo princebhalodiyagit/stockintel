@@ -1,14 +1,14 @@
 {
   "ticker": "FEDERALBNK",
-  "collected_at": "2026-12-14 16:15:21",
+  "collected_at": "2026-12-15 20:51:17",
   "company_info": {
     "name": "The Federal Bank Limited",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 865681408000,
-    "current_price": 350.35,
-    "pe_ratio": 17.106934,
-    "pb_ratio": 2.0231915,
+    "market_cap": 865434337280,
+    "current_price": 350.25,
+    "pe_ratio": 17.10205,
+    "pb_ratio": 2.022614,
     "roe": 0.13272001,
     "debt_to_equity": "N/A",
     "revenue": 165163335680,
@@ -16,6 +16,6 @@
     "eps": 20.48,
     "52_week_high": 378.05,
     "52_week_low": 242.3,
-    "dividend_yield": 0.35
+    "dividend_yield": 0.34
   }
 }

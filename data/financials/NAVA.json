@@ -1,14 +1,14 @@
 {
   "ticker": "NAVA",
-  "collected_at": "2026-12-14 16:28:28",
+  "collected_at": "2026-12-15 21:02:32",
   "company_info": {
     "name": "Nava Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 151896506368,
-    "current_price": 536.1,
-    "pe_ratio": 16.089436,
-    "pb_ratio": 1.6356679,
+    "market_cap": 150749003776,
+    "current_price": 532.05,
+    "pe_ratio": 15.967887,
+    "pb_ratio": 1.6233112,
     "roe": 0.11189,
     "debt_to_equity": 26.219,
     "revenue": 45980717056,
@@ -16,6 +16,6 @@
     "eps": 33.32,
     "52_week_high": 739.4,
     "52_week_low": 456.0,
-    "dividend_yield": 1.57
+    "dividend_yield": 1.59
   }
 }

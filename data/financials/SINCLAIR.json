@@ -1,14 +1,14 @@
 {
   "ticker": "SINCLAIR",
-  "collected_at": "2026-12-14 16:37:22",
+  "collected_at": "2026-12-15 21:09:59",
   "company_info": {
     "name": "Sinclairs Hotels Limited",
     "sector": "Consumer Cyclical",
     "industry": "Lodging",
-    "market_cap": 3919852288,
-    "current_price": 76.47,
-    "pe_ratio": 33.986668,
-    "pb_ratio": 3.1438086,
+    "market_cap": 3886533120,
+    "current_price": 75.82,
+    "pe_ratio": 33.697777,
+    "pb_ratio": 3.1170862,
     "roe": 0.09625,
     "debt_to_equity": 17.909,
     "revenue": 635100032,
@@ -16,6 +16,6 @@
     "eps": 2.25,
     "52_week_high": 88.0,
     "52_week_low": 68.82,
-    "dividend_yield": 1.04
+    "dividend_yield": 1.05
   }
 }

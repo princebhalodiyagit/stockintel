@@ -1,14 +1,14 @@
 {
   "ticker": "SPIC",
-  "collected_at": "2026-12-14 16:38:13",
+  "collected_at": "2026-12-15 21:10:43",
   "company_info": {
     "name": "Southern Petrochemical Industries Corporation Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 11835576320,
-    "current_price": 58.12,
-    "pe_ratio": 6.1961617,
-    "pb_ratio": 0.8193647,
+    "market_cap": 11658408960,
+    "current_price": 57.25,
+    "pe_ratio": 6.1034117,
+    "pb_ratio": 0.8070997,
     "roe": 0.13902001,
     "debt_to_equity": 49.307,
     "revenue": 32060299264,
@@ -16,6 +16,6 @@
     "eps": 9.38,
     "52_week_high": 85.6,
     "52_week_low": 53.83,
-    "dividend_yield": 3.5
+    "dividend_yield": 3.44
   }
 }

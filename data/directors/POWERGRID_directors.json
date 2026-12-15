@@ -1,7 +1,7 @@
 {
   "ticker": "POWERGRID",
   "company": "Power Grid Corporation of India Limited",
-  "collected_at": "2026-12-14 16:32:05",
+  "collected_at": "2026-12-15 21:05:32",
   "directors": [
     {
       "name": "Mr. Vamsi Rama Mohan Burra",
@@ -29,6 +29,13 @@
       "role": "Company Secretary & Compliance Officer",
       "age": 47,
       "year_born": 1978,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Pankaj  Pandey",
+      "role": "Director of Operations & Director",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     },
     {
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Sanjay Kumar Gupta",
       "role": "COO of International Business & Executive Director",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Venkata Subrahamanayam Vallurie",
-      "role": "Chief General Manager of F&A",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
