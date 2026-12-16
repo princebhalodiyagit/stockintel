@@ -1,14 +1,14 @@
 {
   "ticker": "TECHM",
-  "collected_at": "2026-12-15 21:12:39",
+  "collected_at": "2026-12-16 13:20:18",
   "company_info": {
     "name": "Tech Mahindra Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 1789311320064,
-    "current_price": 958.35,
-    "pe_ratio": 30.954458,
-    "pb_ratio": 5.7230644,
+    "market_cap": 1764385882112,
+    "current_price": 945.0,
+    "pe_ratio": 30.523256,
+    "pb_ratio": 5.643341,
     "roe": 0.19186,
     "debt_to_equity": 7.249,
     "revenue": 613614026752,
@@ -16,6 +16,6 @@
     "eps": 30.96,
     "52_week_high": 978.9,
     "52_week_low": 652.05,
-    "dividend_yield": 2.69
+    "dividend_yield": 2.66
   }
 }

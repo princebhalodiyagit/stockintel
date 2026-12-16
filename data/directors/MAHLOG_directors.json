@@ -1,7 +1,7 @@
 {
   "ticker": "MAHLOG",
   "company": "Mahindra Logistics Limited",
-  "collected_at": "2026-12-15 21:00:13",
+  "collected_at": "2026-12-16 13:05:37",
   "directors": [
     {
       "name": "Mr. Hemant  Sikka",
@@ -20,6 +20,13 @@
     {
       "name": "Mr. Jignesh Ashok Parikh",
       "role": "Company Secretary & Compliance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Mohammed  Turra",
+      "role": "Managing Director & CEO",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Sajit  Siddharthan",
       "role": "Head of Ecommerce Business",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Mukund  Krishnamurthy",
-      "role": "Head of Auto & Farm Business",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

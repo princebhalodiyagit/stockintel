@@ -1,14 +1,14 @@
 {
   "ticker": "HINDCOPPER",
-  "collected_at": "2026-12-15 20:54:27",
+  "collected_at": "2026-12-16 12:58:45",
   "company_info": {
     "name": "Hindustan Copper Limited",
     "sector": "Basic Materials",
     "industry": "Copper",
-    "market_cap": 369499865088,
-    "current_price": 382.1,
-    "pe_ratio": 25.121632,
-    "pb_ratio": 8.756732,
+    "market_cap": 363746066432,
+    "current_price": 376.15,
+    "pe_ratio": 24.73044,
+    "pb_ratio": 8.620374,
     "roe": 0.40862,
     "debt_to_equity": 0.02,
     "revenue": 39552507904,
@@ -16,6 +16,6 @@
     "eps": 15.21,
     "52_week_high": 760.05,
     "52_week_low": 363.2,
-    "dividend_yield": 0.73
+    "dividend_yield": 0.75
   }
 }

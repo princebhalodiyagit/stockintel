@@ -1,14 +1,14 @@
 {
   "ticker": "INFY",
-  "collected_at": "2026-12-15 20:56:00",
+  "collected_at": "2026-12-16 13:00:33",
   "company_info": {
     "name": "Infosys Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 4715373395968,
-    "current_price": 1164.1,
-    "pe_ratio": 15.412418,
-    "pb_ratio": 4.8384757,
+    "market_cap": 4568334729216,
+    "current_price": 1127.8,
+    "pe_ratio": 14.931816,
+    "pb_ratio": 4.6875987,
     "roe": 0.29951,
     "debt_to_equity": 8.567,
     "revenue": 20366999552,
@@ -16,6 +16,6 @@
     "eps": 75.53,
     "52_week_high": 1728.0,
     "52_week_low": 980.4,
-    "dividend_yield": 4.37
+    "dividend_yield": 4.47
   }
 }

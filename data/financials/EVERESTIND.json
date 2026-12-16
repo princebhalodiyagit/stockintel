@@ -1,14 +1,14 @@
 {
   "ticker": "EVERESTIND",
-  "collected_at": "2026-12-15 20:51:05",
+  "collected_at": "2026-12-16 12:54:46",
   "company_info": {
     "name": "Everest Industries Limited",
     "sector": "Industrials",
     "industry": "Building Products & Equipment",
-    "market_cap": 5910232064,
-    "current_price": 372.75,
-    "pe_ratio": 31.0625,
-    "pb_ratio": 0.98371685,
+    "market_cap": 5804791808,
+    "current_price": 366.1,
+    "pe_ratio": 30.508333,
+    "pb_ratio": 0.966167,
     "roe": 0.03234,
     "debt_to_equity": 32.993,
     "revenue": 13645804544,
@@ -16,6 +16,6 @@
     "eps": 12.0,
     "52_week_high": 564.0,
     "52_week_low": 284.9,
-    "dividend_yield": 0.29
+    "dividend_yield": 0.27
   }
 }

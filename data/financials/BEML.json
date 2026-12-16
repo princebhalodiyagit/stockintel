@@ -1,14 +1,14 @@
 {
   "ticker": "BEML",
-  "collected_at": "2026-12-15 20:45:46",
+  "collected_at": "2026-12-16 12:48:28",
   "company_info": {
     "name": "BEML Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 197461557248,
-    "current_price": 2370.8,
-    "pe_ratio": 34.03388,
-    "pb_ratio": 6.875352,
+    "market_cap": 195429302272,
+    "current_price": 2346.4,
+    "pe_ratio": 33.6836,
+    "pb_ratio": 6.804591,
     "roe": 0.057740003,
     "debt_to_equity": 21.949,
     "revenue": 48886755328,
@@ -16,6 +16,6 @@
     "eps": 69.66,
     "52_week_high": 2607.0,
     "52_week_low": 1355.0,
-    "dividend_yield": 0.75
+    "dividend_yield": 0.72
   }
 }

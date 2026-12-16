@@ -1,14 +1,14 @@
 {
   "ticker": "KEC",
-  "collected_at": "2026-12-15 20:58:03",
+  "collected_at": "2026-12-16 13:03:07",
   "company_info": {
     "name": "KEC International Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 79300976640,
-    "current_price": 297.9,
-    "pe_ratio": 18.759445,
-    "pb_ratio": 1.2986107,
+    "market_cap": 78382596096,
+    "current_price": 294.45,
+    "pe_ratio": 18.542192,
+    "pb_ratio": 1.2835715,
     "roe": 0.07203,
     "debt_to_equity": 103.505,
     "revenue": 228823498752,
@@ -16,6 +16,6 @@
     "eps": 15.88,
     "52_week_high": 764.8,
     "52_week_low": 281.15,
-    "dividend_yield": 1.84
+    "dividend_yield": 1.85
   }
 }

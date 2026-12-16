@@ -1,14 +1,14 @@
 {
   "ticker": "360ONE",
-  "collected_at": "2026-12-15 20:41:20",
+  "collected_at": "2026-12-16 12:43:11",
   "company_info": {
     "name": "360 One Wam Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 550231998464,
-    "current_price": 1268.0,
-    "pe_ratio": 42.837837,
-    "pb_ratio": 4.9836497,
+    "market_cap": 539557134336,
+    "current_price": 1243.4,
+    "pe_ratio": 42.006756,
+    "pb_ratio": 4.886964,
     "roe": 0.1265,
     "debt_to_equity": 167.375,
     "revenue": 49172500480,
@@ -16,6 +16,6 @@
     "eps": 29.6,
     "52_week_high": 1296.9,
     "52_week_low": 906.05,
-    "dividend_yield": 1.05
+    "dividend_yield": 1.06
   }
 }

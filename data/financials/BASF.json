@@ -1,14 +1,14 @@
 {
   "ticker": "BASF",
-  "collected_at": "2026-12-15 20:45:27",
+  "collected_at": "2026-12-16 12:48:06",
   "company_info": {
     "name": "BASF India Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 131644620800,
-    "current_price": 3041.3,
-    "pe_ratio": 22.747196,
-    "pb_ratio": 3.0616262,
+    "market_cap": 131614318592,
+    "current_price": 3040.6,
+    "pe_ratio": 22.74196,
+    "pb_ratio": 3.0609214,
     "roe": 0.14299,
     "debt_to_equity": 4.103,
     "revenue": 169633595392,
@@ -16,6 +16,6 @@
     "eps": 133.7,
     "52_week_high": 4250.0,
     "52_week_low": 2850.1,
-    "dividend_yield": 0.85
+    "dividend_yield": 0.82
   }
 }

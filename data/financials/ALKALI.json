@@ -1,14 +1,14 @@
 {
   "ticker": "ALKALI",
-  "collected_at": "2026-12-15 20:42:52",
+  "collected_at": "2026-12-16 12:45:00",
   "company_info": {
     "name": "Alkali Metals Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 760225920,
-    "current_price": 74.66,
-    "pe_ratio": 29.864002,
-    "pb_ratio": 1.7603095,
+    "market_cap": 739657216,
+    "current_price": 72.64,
+    "pe_ratio": 29.056,
+    "pb_ratio": 1.7126825,
     "roe": 0.059720002,
     "debt_to_equity": 49.056,
     "revenue": 984752000,
@@ -16,6 +16,6 @@
     "eps": 2.5,
     "52_week_high": 106.3,
     "52_week_low": 46.8,
-    "dividend_yield": 1.35
+    "dividend_yield": 1.34
   }
 }

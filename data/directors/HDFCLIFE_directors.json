@@ -1,7 +1,7 @@
 {
   "ticker": "HDFCLIFE",
   "company": "HDFC Life Insurance Company Limited",
-  "collected_at": "2026-12-15 20:54:06",
+  "collected_at": "2026-12-16 12:58:20",
   "directors": [
     {
       "name": "Ms. Vibha U. Padalkar",
@@ -13,8 +13,8 @@
     {
       "name": "Mr. Niraj Ashwin Shah",
       "role": "CFO & Executive Director",
-      "age": 49,
-      "year_born": 1976,
+      "age": 50,
+      "year_born": 1975,
       "total_pay": 53700000
     },
     {
@@ -26,7 +26,7 @@
     },
     {
       "name": "Mr. Vineet  Arora",
-      "role": "Executive Director & Chief Business Officer",
+      "role": "Chief Business Officer & Executive Director",
       "age": 53,
       "year_born": 1972,
       "total_pay": 46700000
@@ -41,6 +41,13 @@
     {
       "name": "Mr. Prasun  Gajri",
       "role": "Chief Investment Officer & Chief Strategy Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Kunal  Jain",
+      "role": "Head of Investor Relations & Business Planning",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Khushru  Sidhwa",
       "role": "Chief Risk Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Nagesh  Pai",
-      "role": "Company Secretary & Compliance Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

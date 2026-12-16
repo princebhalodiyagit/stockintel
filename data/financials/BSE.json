@@ -1,14 +1,14 @@
 {
   "ticker": "BSE",
-  "collected_at": "2026-12-15 20:46:47",
+  "collected_at": "2026-12-16 12:49:40",
   "company_info": {
     "name": "BSE Limited",
     "sector": "Financial Services",
     "industry": "Financial Data & Stock Exchanges",
-    "market_cap": 1648884056064,
-    "current_price": 4060.0,
-    "pe_ratio": 54.263565,
-    "pb_ratio": 18.111174,
+    "market_cap": 1639949271040,
+    "current_price": 4038.0,
+    "pe_ratio": 53.96953,
+    "pb_ratio": 18.013035,
     "roe": 0.38667,
     "debt_to_equity": 0.0,
     "revenue": 61950898176,
@@ -16,6 +16,6 @@
     "eps": 74.82,
     "52_week_high": 4446.8,
     "52_week_low": 2377.4,
-    "dividend_yield": 0.24
+    "dividend_yield": 0.25
   }
 }

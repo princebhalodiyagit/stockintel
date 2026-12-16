@@ -1,14 +1,14 @@
 {
   "ticker": "NIITLTD",
-  "collected_at": "2026-12-15 21:03:08",
+  "collected_at": "2026-12-16 13:09:02",
   "company_info": {
     "name": "NIIT Limited",
     "sector": "Consumer Defensive",
     "industry": "Education & Training Services",
-    "market_cap": 10027941888,
-    "current_price": 73.2,
-    "pe_ratio": 187.6923,
-    "pb_ratio": 0.9372959,
+    "market_cap": 9897797632,
+    "current_price": 72.25,
+    "pe_ratio": 185.25642,
+    "pb_ratio": 0.92513156,
     "roe": 0.00661,
     "debt_to_equity": 0.482,
     "revenue": 3949789952,
@@ -16,6 +16,6 @@
     "eps": 0.39,
     "52_week_high": 111.1,
     "52_week_low": 49.0,
-    "dividend_yield": 1.35
+    "dividend_yield": 1.37
   }
 }

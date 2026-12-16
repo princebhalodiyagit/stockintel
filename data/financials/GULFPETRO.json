@@ -1,14 +1,14 @@
 {
   "ticker": "GULFPETRO",
-  "collected_at": "2026-12-15 20:53:39",
+  "collected_at": "2026-12-16 12:57:48",
   "company_info": {
     "name": "GP Petroleums Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Refining & Marketing",
-    "market_cap": 3316024320,
-    "current_price": 65.04,
-    "pe_ratio": 6.6571136,
-    "pb_ratio": 0.8563529,
+    "market_cap": 3213035776,
+    "current_price": 63.02,
+    "pe_ratio": 6.450358,
+    "pb_ratio": 0.82975644,
     "roe": 0.13670999,
     "debt_to_equity": 11.148,
     "revenue": 9030427648,
@@ -16,6 +16,6 @@
     "eps": 9.77,
     "52_week_high": 72.73,
     "52_week_low": 23.25,
-    "dividend_yield": 0.75
+    "dividend_yield": 0.77
   }
 }

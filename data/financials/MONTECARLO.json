@@ -1,14 +1,14 @@
 {
   "ticker": "MONTECARLO",
-  "collected_at": "2026-12-15 21:01:49",
+  "collected_at": "2026-12-16 13:07:29",
   "company_info": {
     "name": "Monte Carlo Fashions Limited",
     "sector": "Consumer Cyclical",
     "industry": "Apparel Manufacturing",
-    "market_cap": 9858096128,
-    "current_price": 475.5,
-    "pe_ratio": 10.981524,
-    "pb_ratio": 1.1242889,
+    "market_cap": 9784498176,
+    "current_price": 471.95,
+    "pe_ratio": 10.899539,
+    "pb_ratio": 1.1158952,
     "roe": 0.10453,
     "debt_to_equity": 96.933,
     "revenue": 13032599552,
@@ -16,6 +16,6 @@
     "eps": 43.3,
     "52_week_high": 759.0,
     "52_week_low": 445.35,
-    "dividend_yield": 4.18
+    "dividend_yield": 4.21
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "NUVAMA",
-  "collected_at": "2026-12-15 21:03:40",
+  "collected_at": "2026-12-16 13:09:41",
   "company_info": {
     "name": "Nuvama Wealth Management Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 326717931520,
-    "current_price": 1770.2,
-    "pe_ratio": 29.134298,
-    "pb_ratio": 7.1352563,
+    "market_cap": 326275006464,
+    "current_price": 1767.8,
+    "pe_ratio": 29.0948,
+    "pb_ratio": 7.1255827,
     "roe": 0.27118,
     "debt_to_equity": 291.971,
     "revenue": 40855699456,
@@ -16,6 +16,6 @@
     "eps": 60.76,
     "52_week_high": 2066.0,
     "52_week_low": 1096.9,
-    "dividend_yield": 1.57
+    "dividend_yield": 1.58
   }
 }

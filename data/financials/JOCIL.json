@@ -1,14 +1,14 @@
 {
   "ticker": "JOCIL",
-  "collected_at": "2026-12-15 20:57:19",
+  "collected_at": "2026-12-16 13:02:12",
   "company_info": {
     "name": "Jocil Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 1181192960,
-    "current_price": 133.0,
-    "pe_ratio": 27.650728,
-    "pb_ratio": 0.55646676,
+    "market_cap": 1172311808,
+    "current_price": 132.0,
+    "pe_ratio": 27.442827,
+    "pb_ratio": 0.55228275,
     "roe": 0.02029,
     "debt_to_equity": "N/A",
     "revenue": 10176349184,
@@ -16,6 +16,6 @@
     "eps": 4.81,
     "52_week_high": 175.12,
     "52_week_low": 91.25,
-    "dividend_yield": 2.69
+    "dividend_yield": 2.63
   }
 }

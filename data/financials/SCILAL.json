@@ -1,14 +1,14 @@
 {
   "ticker": "SCILAL",
-  "collected_at": "2026-12-15 21:08:50",
+  "collected_at": "2026-12-16 13:15:50",
   "company_info": {
     "name": "Shipping Corporation of India Land and Assets Limited",
     "sector": "Real Estate",
     "industry": "Real Estate Services",
-    "market_cap": 16293649408,
-    "current_price": 34.98,
-    "pe_ratio": 44.846153,
-    "pb_ratio": 0.5425106,
+    "market_cap": 16205148160,
+    "current_price": 34.79,
+    "pe_ratio": 44.602566,
+    "pb_ratio": 0.5395639,
     "roe": 0.01197,
     "debt_to_equity": 0.003,
     "revenue": 269900000,
@@ -16,6 +16,6 @@
     "eps": 0.78,
     "52_week_high": 55.0,
     "52_week_low": 34.16,
-    "dividend_yield": 1.56
+    "dividend_yield": 1.57
   }
 }

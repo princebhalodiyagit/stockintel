@@ -1,14 +1,14 @@
 {
   "ticker": "HISARMETAL",
-  "collected_at": "2026-12-15 20:54:34",
+  "collected_at": "2026-12-16 12:58:53",
   "company_info": {
     "name": "Hisar Metal Industries Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 766800000,
-    "current_price": 142.0,
-    "pe_ratio": 14.715027,
-    "pb_ratio": 1.114976,
+    "market_cap": 743526016,
+    "current_price": 137.69,
+    "pe_ratio": 14.268394,
+    "pb_ratio": 1.0811341,
     "roe": 0.0773,
     "debt_to_equity": 103.505,
     "revenue": 2771668992,
@@ -16,6 +16,6 @@
     "eps": 9.65,
     "52_week_high": 179.9,
     "52_week_low": 124.99,
-    "dividend_yield": 0.73
+    "dividend_yield": 0.7
   }
 }

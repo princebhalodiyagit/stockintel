@@ -1,14 +1,14 @@
 {
   "ticker": "TRENT",
-  "collected_at": "2026-12-15 21:13:40",
+  "collected_at": "2026-12-16 13:21:34",
   "company_info": {
     "name": "Trent Limited",
     "sector": "Consumer Cyclical",
     "industry": "Apparel Retail",
-    "market_cap": 1708582895616,
-    "current_price": 3204.2,
-    "pe_ratio": 90.13221,
-    "pb_ratio": 21.984219,
+    "market_cap": 1682507825152,
+    "current_price": 3155.3,
+    "pe_ratio": 88.75668,
+    "pb_ratio": 21.648714,
     "roe": 0.27062,
     "debt_to_equity": 29.486,
     "revenue": 220009005056,
@@ -16,6 +16,6 @@
     "eps": 35.55,
     "52_week_high": 4338.4,
     "52_week_low": 2183.6667,
-    "dividend_yield": 0.13
+    "dividend_yield": 0.12
   }
 }

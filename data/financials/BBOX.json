@@ -1,14 +1,14 @@
 {
   "ticker": "BBOX",
-  "collected_at": "2026-12-15 20:45:33",
+  "collected_at": "2026-12-16 12:48:13",
   "company_info": {
     "name": "Black Box Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 181390934016,
-    "current_price": 1021.35,
-    "pe_ratio": 73.58429,
-    "pb_ratio": 12.804488,
+    "market_cap": 184605474816,
+    "current_price": 1039.45,
+    "pe_ratio": 74.88832,
+    "pb_ratio": 13.0314045,
     "roe": 0.20944999,
     "debt_to_equity": 109.552,
     "revenue": 70053199872,
@@ -16,6 +16,6 @@
     "eps": 13.88,
     "52_week_high": 1165.0,
     "52_week_low": 444.3,
-    "dividend_yield": 0.09
+    "dividend_yield": 0.1
   }
 }

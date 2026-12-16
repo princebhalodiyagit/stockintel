@@ -1,14 +1,14 @@
 {
   "ticker": "BEEKAY",
-  "collected_at": "2026-12-15 20:45:42",
+  "collected_at": "2026-12-16 12:48:23",
   "company_info": {
     "name": "Beekay Steel Industries Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 7568743936,
-    "current_price": 396.85,
-    "pe_ratio": 17.37522,
-    "pb_ratio": 0.6669669,
+    "market_cap": 7327482368,
+    "current_price": 384.2,
+    "pe_ratio": 16.821367,
+    "pb_ratio": 0.6457067,
     "roe": 0.04112,
     "debt_to_equity": 34.274,
     "revenue": 14206476288,
@@ -16,6 +16,6 @@
     "eps": 22.84,
     "52_week_high": 480.0,
     "52_week_low": 356.5,
-    "dividend_yield": 0.27
+    "dividend_yield": 0.25
   }
 }

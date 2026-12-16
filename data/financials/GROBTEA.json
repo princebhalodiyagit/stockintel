@@ -1,14 +1,14 @@
 {
   "ticker": "GROBTEA",
-  "collected_at": "2026-12-15 20:53:20",
+  "collected_at": "2026-12-16 12:57:25",
   "company_info": {
     "name": "The Grob Tea Company Limited",
     "sector": "Consumer Defensive",
     "industry": "Farm Products",
-    "market_cap": 1083291520,
-    "current_price": 932.0,
-    "pe_ratio": 11.1938505,
-    "pb_ratio": 0.94069296,
+    "market_cap": 1083059072,
+    "current_price": 931.8,
+    "pe_ratio": 11.191448,
+    "pb_ratio": 0.9404911,
     "roe": 0.08798,
     "debt_to_equity": 84.391,
     "revenue": 1357835008,
@@ -16,6 +16,6 @@
     "eps": 83.26,
     "52_week_high": 1060.0,
     "52_week_low": 805.0,
-    "dividend_yield": 0.22
+    "dividend_yield": 0.21
   }
 }

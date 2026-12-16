@@ -1,14 +1,14 @@
 {
   "ticker": "MOIL",
-  "collected_at": "2026-12-15 21:01:42",
+  "collected_at": "2026-12-16 13:07:21",
   "company_info": {
     "name": "MOIL Limited",
     "sector": "Basic Materials",
     "industry": "Other Industrial Metals & Mining",
-    "market_cap": 47155666944,
-    "current_price": 231.74,
-    "pe_ratio": 15.993099,
-    "pb_ratio": 1.6635083,
+    "market_cap": 47100723200,
+    "current_price": 231.47,
+    "pe_ratio": 15.974465,
+    "pb_ratio": 1.6615701,
     "roe": 0.10661,
     "debt_to_equity": "N/A",
     "revenue": 15320502272,
@@ -16,6 +16,6 @@
     "eps": 14.49,
     "52_week_high": 389.4,
     "52_week_low": 202.0,
-    "dividend_yield": 2.46
+    "dividend_yield": 2.47
   }
 }

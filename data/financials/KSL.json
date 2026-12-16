@@ -1,14 +1,14 @@
 {
   "ticker": "KSL",
-  "collected_at": "2026-12-15 20:59:04",
+  "collected_at": "2026-12-16 13:04:18",
   "company_info": {
     "name": "Kalyani Steels Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 34610327552,
-    "current_price": 792.85,
-    "pe_ratio": 12.284629,
-    "pb_ratio": 1.5663834,
+    "market_cap": 34031925248,
+    "current_price": 779.6,
+    "pe_ratio": 12.07933,
+    "pb_ratio": 1.5402062,
     "roe": 0.13481,
     "debt_to_equity": 23.987,
     "revenue": 19057319936,
@@ -16,6 +16,6 @@
     "eps": 64.54,
     "52_week_high": 1032.9,
     "52_week_low": 574.0,
-    "dividend_yield": 1.24
+    "dividend_yield": 1.26
   }
 }

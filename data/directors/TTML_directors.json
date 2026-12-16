@@ -1,7 +1,7 @@
 {
   "ticker": "TTML",
   "company": "Tata Teleservices (Maharashtra) Limited",
-  "collected_at": "2026-12-15 21:13:51",
+  "collected_at": "2026-12-16 13:21:48",
   "directors": [
     {
       "name": "Mr. Harjit Singh Chauhan",
@@ -15,6 +15,13 @@
       "role": "Chief Financial Officer",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Aruna  Pidikiti",
+      "role": "Chief Technology Officer",
+      "age": 54,
+      "year_born": 1971,
       "total_pay": "N/A"
     },
     {

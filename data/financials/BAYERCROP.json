@@ -1,14 +1,14 @@
 {
   "ticker": "BAYERCROP",
-  "collected_at": "2026-12-15 20:45:31",
+  "collected_at": "2026-12-16 12:48:10",
   "company_info": {
     "name": "Bayer CropScience Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 150169501696,
-    "current_price": 3341.4,
-    "pe_ratio": 20.141048,
-    "pb_ratio": 4.7160544,
+    "market_cap": 153014337536,
+    "current_price": 3404.7,
+    "pe_ratio": 20.522604,
+    "pb_ratio": 4.805396,
     "roe": 0.23641,
     "debt_to_equity": 2.211,
     "revenue": 52927000576,
@@ -16,6 +16,6 @@
     "eps": 165.9,
     "52_week_high": 5063.0,
     "52_week_low": 3226.1,
-    "dividend_yield": 4.52
+    "dividend_yield": 4.49
   }
 }
