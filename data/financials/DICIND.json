@@ -1,14 +1,14 @@
 {
   "ticker": "DICIND",
-  "collected_at": "2026-12-16 12:52:55",
+  "collected_at": "2026-12-17 07:42:24",
   "company_info": {
     "name": "DIC India Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 4288418048,
-    "current_price": 467.2,
-    "pe_ratio": 17.1261,
-    "pb_ratio": 0.9655846,
+    "market_cap": 4268224256,
+    "current_price": 465.0,
+    "pe_ratio": 17.045454,
+    "pb_ratio": 0.9610377,
     "roe": "N/A",
     "debt_to_equity": 0.736,
     "revenue": 10355893248,
@@ -16,6 +16,6 @@
     "eps": 27.28,
     "52_week_high": 675.0,
     "52_week_low": 450.5,
-    "dividend_yield": 0.62
+    "dividend_yield": 0.64
   }
 }

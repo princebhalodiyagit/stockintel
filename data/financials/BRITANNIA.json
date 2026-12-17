@@ -1,14 +1,14 @@
 {
   "ticker": "BRITANNIA",
-  "collected_at": "2026-12-16 12:49:38",
+  "collected_at": "2026-12-17 07:39:40",
   "company_info": {
     "name": "Britannia Industries Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 1188685021184,
-    "current_price": 4935.0,
-    "pe_ratio": 44.51159,
-    "pb_ratio": 27.976826,
+    "market_cap": 1173967863808,
+    "current_price": 4873.9,
+    "pe_ratio": 43.96049,
+    "pb_ratio": 27.630445,
     "roe": 0.66656,
     "debt_to_equity": 61.04,
     "revenue": 202256203776,
@@ -16,6 +16,6 @@
     "eps": 110.87,
     "52_week_high": 6271.0,
     "52_week_low": 4499.9,
-    "dividend_yield": 1.86
+    "dividend_yield": 1.83
   }
 }

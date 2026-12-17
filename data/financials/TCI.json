@@ -1,14 +1,14 @@
 {
   "ticker": "TCI",
-  "collected_at": "2026-12-16 13:20:09",
+  "collected_at": "2026-12-17 08:04:47",
   "company_info": {
     "name": "Transport Corporation of India Limited",
     "sector": "Industrials",
     "industry": "Integrated Freight & Logistics",
-    "market_cap": 56468049920,
-    "current_price": 750.1,
-    "pe_ratio": 12.539284,
-    "pb_ratio": 2.0643156,
+    "market_cap": 56599789568,
+    "current_price": 751.85,
+    "pe_ratio": 12.568539,
+    "pb_ratio": 2.0691316,
     "roe": 0.17733,
     "debt_to_equity": 16.694,
     "revenue": 52236648448,
@@ -16,6 +16,6 @@
     "eps": 59.82,
     "52_week_high": 1129.0,
     "52_week_low": 702.05,
-    "dividend_yield": 1.32
+    "dividend_yield": 1.33
   }
 }

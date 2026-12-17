@@ -1,14 +1,14 @@
 {
   "ticker": "RAMCOIND",
-  "collected_at": "2026-12-16 13:13:11",
+  "collected_at": "2026-12-17 07:59:00",
   "company_info": {
     "name": "Ramco Industries Limited",
     "sector": "Industrials",
     "industry": "Building Products & Equipment",
-    "market_cap": 26330361856,
-    "current_price": 303.2,
-    "pe_ratio": 7.7923417,
-    "pb_ratio": 0.56577086,
+    "market_cap": 26295623680,
+    "current_price": 302.8,
+    "pe_ratio": 7.782061,
+    "pb_ratio": 0.56502444,
     "roe": 0.07495,
     "debt_to_equity": 0.186,
     "revenue": 19522799616,
@@ -16,6 +16,6 @@
     "eps": 38.91,
     "52_week_high": 395.5,
     "52_week_low": 230.65,
-    "dividend_yield": 0.4
+    "dividend_yield": 0.41
   }
 }

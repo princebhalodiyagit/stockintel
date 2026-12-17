@@ -1,14 +1,14 @@
 {
   "ticker": "DOLLAR",
-  "collected_at": "2026-12-16 12:53:13",
+  "collected_at": "2026-12-17 07:42:39",
   "company_info": {
     "name": "Dollar Industries Limited",
     "sector": "Consumer Cyclical",
     "industry": "Apparel Manufacturing",
-    "market_cap": 13736643584,
-    "current_price": 242.2,
-    "pe_ratio": 12.183099,
-    "pb_ratio": 1.3811351,
+    "market_cap": 13833061376,
+    "current_price": 243.9,
+    "pe_ratio": 12.268612,
+    "pb_ratio": 1.3908292,
     "roe": 0.1179,
     "debt_to_equity": 30.023,
     "revenue": 19540641792,
@@ -16,6 +16,6 @@
     "eps": 19.88,
     "52_week_high": 369.8,
     "52_week_low": 220.5,
-    "dividend_yield": 1.2
+    "dividend_yield": 1.24
   }
 }

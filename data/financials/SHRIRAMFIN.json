@@ -1,14 +1,14 @@
 {
   "ticker": "SHRIRAMFIN",
-  "collected_at": "2026-12-16 13:16:52",
+  "collected_at": "2026-12-17 08:02:04",
   "company_info": {
     "name": "Shriram Finance Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 2089375760384,
-    "current_price": 887.9,
-    "pe_ratio": 14.798334,
-    "pb_ratio": 1.8743496,
+    "market_cap": 2053254545408,
+    "current_price": 872.75,
+    "pe_ratio": 14.5425,
+    "pb_ratio": 1.8419458,
     "roe": 0.1475,
     "debt_to_equity": 146.073,
     "revenue": 244450394112,
@@ -16,6 +16,6 @@
     "eps": 60.0,
     "52_week_high": 1153.7,
     "52_week_low": 810.1,
-    "dividend_yield": 1.39
+    "dividend_yield": 1.41
   }
 }

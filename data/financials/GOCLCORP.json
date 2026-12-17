@@ -1,14 +1,14 @@
 {
   "ticker": "GOCLCORP",
-  "collected_at": "2026-12-16 12:56:42",
+  "collected_at": "2026-12-17 07:45:31",
   "company_info": {
     "name": "GOCL Corporation Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 15097300992,
-    "current_price": 304.55,
-    "pe_ratio": 5.3392353,
-    "pb_ratio": 0.47423288,
+    "market_cap": 15218753536,
+    "current_price": 307.0,
+    "pe_ratio": 5.382188,
+    "pb_ratio": 0.47804794,
     "roe": 0.096379995,
     "debt_to_equity": "N/A",
     "revenue": 125425000,
@@ -16,6 +16,6 @@
     "eps": 57.04,
     "52_week_high": 461.4,
     "52_week_low": 223.35,
-    "dividend_yield": 9.83
+    "dividend_yield": 9.85
   }
 }

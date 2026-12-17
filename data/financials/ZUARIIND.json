@@ -1,14 +1,14 @@
 {
   "ticker": "ZUARIIND",
-  "collected_at": "2026-12-16 13:24:49",
+  "collected_at": "2026-12-17 08:08:36",
   "company_info": {
     "name": "Zuari Industries Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 6687662592,
-    "current_price": 224.56,
-    "pe_ratio": 5.1849456,
-    "pb_ratio": 0.15794563,
+    "market_cap": 6641501696,
+    "current_price": 223.01,
+    "pe_ratio": 5.149157,
+    "pb_ratio": 0.15685543,
     "roe": 0.028570002,
     "debt_to_equity": 39.675,
     "revenue": 11358403584,
@@ -16,6 +16,6 @@
     "eps": 43.31,
     "52_week_high": 335.45,
     "52_week_low": 210.0,
-    "dividend_yield": 0.44
+    "dividend_yield": 0.45
   }
 }

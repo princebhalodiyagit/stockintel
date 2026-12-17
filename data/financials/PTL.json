@@ -1,14 +1,14 @@
 {
   "ticker": "PTL",
-  "collected_at": "2026-12-16 13:12:35",
+  "collected_at": "2026-12-17 07:58:31",
   "company_info": {
     "name": "PTL Enterprises Limited",
     "sector": "Real Estate",
     "industry": "Real Estate Services",
-    "market_cap": 5100485632,
-    "current_price": 38.53,
-    "pe_ratio": 12.231746,
-    "pb_ratio": 0.60479057,
+    "market_cap": 5076657664,
+    "current_price": 38.35,
+    "pe_ratio": 12.1746025,
+    "pb_ratio": 0.6019652,
     "roe": 0.04808,
     "debt_to_equity": 0.072,
     "revenue": 643411008,
@@ -16,6 +16,6 @@
     "eps": 3.15,
     "52_week_high": 43.77,
     "52_week_low": 36.1,
-    "dividend_yield": 6.48
+    "dividend_yield": 6.49
   }
 }

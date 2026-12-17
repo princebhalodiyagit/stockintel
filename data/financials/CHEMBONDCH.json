@@ -1,14 +1,14 @@
 {
   "ticker": "CHEMBONDCH",
-  "collected_at": "2026-12-16 12:50:41",
+  "collected_at": "2026-12-17 07:40:33",
   "company_info": {
     "name": "Chembond Chemicals Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 6497405952,
-    "current_price": 241.57,
-    "pe_ratio": 18.976435,
-    "pb_ratio": 3.0004597,
+    "market_cap": 6428281856,
+    "current_price": 239.0,
+    "pe_ratio": 18.77455,
+    "pb_ratio": 2.9685383,
     "roe": 0.1696,
     "debt_to_equity": 0.712,
     "revenue": 3699813120,
@@ -16,6 +16,6 @@
     "eps": 12.73,
     "52_week_high": 290.0,
     "52_week_low": 104.85,
-    "dividend_yield": 0.49
+    "dividend_yield": 0.52
   }
 }

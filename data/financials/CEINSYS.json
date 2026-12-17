@@ -1,14 +1,14 @@
 {
   "ticker": "CEINSYS",
-  "collected_at": "2026-12-16 12:50:20",
+  "collected_at": "2026-12-17 07:40:15",
   "company_info": {
     "name": "Ceinsys Tech Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 12446392320,
-    "current_price": 594.45,
-    "pe_ratio": 8.594044,
-    "pb_ratio": 1.7046041,
+    "market_cap": 12353219584,
+    "current_price": 590.0,
+    "pe_ratio": 8.52971,
+    "pb_ratio": 1.6918436,
     "roe": 0.23332001,
     "debt_to_equity": 11.5,
     "revenue": 6579200000,
@@ -16,6 +16,6 @@
     "eps": 69.17,
     "52_week_high": 1249.9,
     "52_week_low": 587.5,
-    "dividend_yield": 0.58
+    "dividend_yield": 0.59
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "SILINV",
-  "collected_at": "2026-12-16 13:17:08",
+  "collected_at": "2026-12-17 08:02:16",
   "company_info": {
     "name": "SIL Investments Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 4617145856,
-    "current_price": 435.75,
-    "pe_ratio": 7.779861,
-    "pb_ratio": 0.17150435,
+    "market_cap": 4556219904,
+    "current_price": 430.0,
+    "pe_ratio": 7.677201,
+    "pb_ratio": 0.16924123,
     "roe": 0.02094,
     "debt_to_equity": "N/A",
     "revenue": 844550976,
@@ -16,6 +16,6 @@
     "eps": 56.01,
     "52_week_high": 529.85,
     "52_week_low": 380.0,
-    "dividend_yield": 0.56
+    "dividend_yield": 0.57
   }
 }

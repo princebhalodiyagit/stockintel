@@ -1,14 +1,14 @@
 {
   "ticker": "BAJAJINDEF",
-  "collected_at": "2026-12-16 12:47:40",
+  "collected_at": "2026-12-17 07:38:02",
   "company_info": {
     "name": "Indef Manufacturing Limited",
     "sector": "Industrials",
     "industry": "Farm & Heavy Construction Machinery",
-    "market_cap": 6106240000,
-    "current_price": 190.82,
-    "pe_ratio": 30.5312,
-    "pb_ratio": 2.2475326,
+    "market_cap": 6326400000,
+    "current_price": 197.7,
+    "pe_ratio": 31.632,
+    "pb_ratio": 2.328567,
     "roe": 0.07537,
     "debt_to_equity": 0.639,
     "revenue": 2048537984,
@@ -16,6 +16,6 @@
     "eps": 6.25,
     "52_week_high": 379.0,
     "52_week_low": 171.0,
-    "dividend_yield": 1.02
+    "dividend_yield": 1.05
   }
 }

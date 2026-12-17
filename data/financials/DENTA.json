@@ -1,14 +1,14 @@
 {
   "ticker": "DENTA",
-  "collected_at": "2026-12-16 12:52:38",
+  "collected_at": "2026-12-17 07:42:10",
   "company_info": {
     "name": "Denta Water and Infra Solutions Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 6019782144,
-    "current_price": 225.46,
-    "pe_ratio": 12.609621,
-    "pb_ratio": 1.2639593,
+    "market_cap": 5980800000,
+    "current_price": 224.0,
+    "pe_ratio": 12.527965,
+    "pb_ratio": 1.2557743,
     "roe": 0.10457,
     "debt_to_equity": 0.668,
     "revenue": 2378530048,
@@ -16,6 +16,6 @@
     "eps": 17.88,
     "52_week_high": 372.0,
     "52_week_low": 216.03,
-    "dividend_yield": 1.09
+    "dividend_yield": 1.11
   }
 }

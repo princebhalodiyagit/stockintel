@@ -1,14 +1,14 @@
 {
   "ticker": "HDFCAMC",
-  "collected_at": "2026-12-16 12:58:17",
+  "collected_at": "2026-12-17 07:46:49",
   "company_info": {
     "name": "HDFC Asset Management Company Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 1155513188352,
-    "current_price": 2691.9,
-    "pe_ratio": 38.877815,
-    "pb_ratio": 13.394936,
+    "market_cap": 1163712004096,
+    "current_price": 2711.0,
+    "pe_ratio": 39.15367,
+    "pb_ratio": 13.489978,
     "roe": 0.36407003,
     "debt_to_equity": "N/A",
     "revenue": 49011101696,
@@ -16,6 +16,6 @@
     "eps": 69.24,
     "52_week_high": 2901.5,
     "52_week_low": 2205.6,
-    "dividend_yield": 1.99
+    "dividend_yield": 2.01
   }
 }

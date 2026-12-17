@@ -1,14 +1,14 @@
 {
   "ticker": "KRBL",
-  "collected_at": "2026-12-16 13:04:01",
+  "collected_at": "2026-12-17 07:51:29",
   "company_info": {
     "name": "KRBL Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 87069712384,
-    "current_price": 380.4,
-    "pe_ratio": 10.303359,
-    "pb_ratio": 1.3980616,
+    "market_cap": 86177046528,
+    "current_price": 376.5,
+    "pe_ratio": 10.197725,
+    "pb_ratio": 1.3837283,
     "roe": 0.14428,
     "debt_to_equity": 0.537,
     "revenue": 62256500736,
@@ -16,6 +16,6 @@
     "eps": 36.92,
     "52_week_high": 452.8,
     "52_week_low": 274.65,
-    "dividend_yield": 1.17
+    "dividend_yield": 1.18
   }
 }
