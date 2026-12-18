@@ -1,14 +1,14 @@
 {
   "ticker": "PRAKASH",
-  "collected_at": "2026-12-17 07:58:07",
+  "collected_at": "2026-12-18 07:22:04",
   "company_info": {
     "name": "Prakash Industries Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 17963698176,
-    "current_price": 100.31,
-    "pe_ratio": 5.670435,
-    "pb_ratio": 0.48724213,
+    "market_cap": 17915346944,
+    "current_price": 100.04,
+    "pe_ratio": 5.6551723,
+    "pb_ratio": 0.48593065,
     "roe": 0.089049995,
     "debt_to_equity": 16.257,
     "revenue": 36465401856,
@@ -16,6 +16,6 @@
     "eps": 17.69,
     "52_week_high": 159.0,
     "52_week_low": 98.0,
-    "dividend_yield": 1.79
+    "dividend_yield": 1.77
   }
 }

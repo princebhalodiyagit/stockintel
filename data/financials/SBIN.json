@@ -1,14 +1,14 @@
 {
   "ticker": "SBIN",
-  "collected_at": "2026-12-17 08:01:07",
+  "collected_at": "2026-12-18 07:25:09",
   "company_info": {
     "name": "State Bank of India",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 10041989005312,
-    "current_price": 1087.9,
-    "pe_ratio": 11.10442,
-    "pb_ratio": 1.4952761,
+    "market_cap": 10124141789184,
+    "current_price": 1096.8,
+    "pe_ratio": 11.195264,
+    "pb_ratio": 1.5075088,
     "roe": 0.14671999,
     "debt_to_equity": "N/A",
     "revenue": 3924424130560,
@@ -16,6 +16,6 @@
     "eps": 97.97,
     "52_week_high": 1234.7,
     "52_week_low": 933.9,
-    "dividend_yield": 1.62
+    "dividend_yield": 1.6
   }
 }

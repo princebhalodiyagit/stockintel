@@ -1,14 +1,14 @@
 {
   "ticker": "CMSINFO",
-  "collected_at": "2026-12-17 07:40:51",
+  "collected_at": "2026-12-18 07:04:05",
   "company_info": {
     "name": "CMS Info Systems Limited",
     "sector": "Industrials",
     "industry": "Specialty Business Services",
-    "market_cap": 32012681216,
-    "current_price": 200.0,
-    "pe_ratio": 10.893246,
-    "pb_ratio": 1.3416697,
+    "market_cap": 31910240256,
+    "current_price": 199.36,
+    "pe_ratio": 10.858388,
+    "pb_ratio": 1.3373762,
     "roe": 0.12753001,
     "debt_to_equity": 11.199,
     "revenue": 25354690560,
@@ -16,6 +16,6 @@
     "eps": 18.36,
     "52_week_high": 365.0,
     "52_week_low": 197.31,
-    "dividend_yield": 2.44
+    "dividend_yield": 2.5
   }
 }

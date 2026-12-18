@@ -1,14 +1,14 @@
 {
   "ticker": "POLYPLEX",
-  "collected_at": "2026-12-17 07:57:54",
+  "collected_at": "2026-12-18 07:21:49",
   "company_info": {
     "name": "Polyplex Corporation Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 29634484224,
-    "current_price": 944.0,
-    "pe_ratio": 12.838298,
-    "pb_ratio": 0.6671402,
+    "market_cap": 28965824512,
+    "current_price": 922.7,
+    "pe_ratio": 12.54862,
+    "pb_ratio": 0.6520871,
     "roe": 0.059070002,
     "debt_to_equity": 16.343,
     "revenue": 81308598272,
@@ -16,6 +16,6 @@
     "eps": 73.53,
     "52_week_high": 1264.0,
     "52_week_low": 740.0,
-    "dividend_yield": 2.51
+    "dividend_yield": 2.54
   }
 }

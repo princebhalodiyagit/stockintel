@@ -1,14 +1,14 @@
 {
   "ticker": "SMCGLOBAL",
-  "collected_at": "2026-12-17 08:02:35",
+  "collected_at": "2026-12-18 07:26:40",
   "company_info": {
     "name": "SMC Global Securities Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 19111933952,
-    "current_price": 87.11,
-    "pe_ratio": 15.555358,
-    "pb_ratio": 1.343668,
+    "market_cap": 19046113280,
+    "current_price": 86.81,
+    "pe_ratio": 15.501785,
+    "pb_ratio": 1.3390405,
     "roe": 0.089499995,
     "debt_to_equity": 170.208,
     "revenue": 18323525632,
@@ -16,6 +16,6 @@
     "eps": 5.6,
     "52_week_high": 124.0,
     "52_week_low": 54.44,
-    "dividend_yield": 1.42
+    "dividend_yield": 1.36
   }
 }

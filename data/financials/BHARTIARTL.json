@@ -1,14 +1,14 @@
 {
   "ticker": "BHARTIARTL",
-  "collected_at": "2026-12-17 07:39:00",
+  "collected_at": "2026-12-18 07:02:08",
   "company_info": {
     "name": "Bharti Airtel Limited",
     "sector": "Communication Services",
     "industry": "Telecom Services",
-    "market_cap": 12644241113088,
-    "current_price": 2026.5,
-    "pe_ratio": 39.899586,
-    "pb_ratio": 7.9961014,
+    "market_cap": 12466417303552,
+    "current_price": 1998.0,
+    "pe_ratio": 39.33845,
+    "pb_ratio": 7.883647,
     "roe": 0.21389,
     "debt_to_equity": 100.02,
     "revenue": 2287814049792,
@@ -16,6 +16,6 @@
     "eps": 50.79,
     "52_week_high": 2172.9,
     "52_week_low": 1726.3,
-    "dividend_yield": 1.19
+    "dividend_yield": 1.18
   }
 }

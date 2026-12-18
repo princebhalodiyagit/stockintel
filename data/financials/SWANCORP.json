@@ -1,14 +1,14 @@
 {
   "ticker": "SWANCORP",
-  "collected_at": "2026-12-17 08:04:13",
+  "collected_at": "2026-12-18 07:28:21",
   "company_info": {
     "name": "Swan Corp Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 84993835008,
-    "current_price": 271.15,
-    "pe_ratio": 10.824351,
-    "pb_ratio": 0.98679304,
+    "market_cap": 84893523968,
+    "current_price": 270.83,
+    "pe_ratio": 10.811577,
+    "pb_ratio": 0.9856284,
     "roe": 0.08563,
     "debt_to_equity": 22.316,
     "revenue": 40793047040,
@@ -16,6 +16,6 @@
     "eps": 25.05,
     "52_week_high": 493.6,
     "52_week_low": 221.85,
-    "dividend_yield": 0.05
+    "dividend_yield": 0.06
   }
 }

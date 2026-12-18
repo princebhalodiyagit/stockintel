@@ -1,14 +1,14 @@
 {
   "ticker": "ANDHRSUGAR",
-  "collected_at": "2026-12-17 07:36:15",
+  "collected_at": "2026-12-18 06:59:20",
   "company_info": {
     "name": "The Andhra Sugars Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 10521612288,
-    "current_price": 77.63,
-    "pe_ratio": 11.058404,
-    "pb_ratio": 0.6097235,
+    "market_cap": 10463332352,
+    "current_price": 77.2,
+    "pe_ratio": 10.99715,
+    "pb_ratio": 0.6063462,
     "roe": 0.054759998,
     "debt_to_equity": 0.319,
     "revenue": 25260820480,
@@ -16,6 +16,6 @@
     "eps": 7.02,
     "52_week_high": 107.23,
     "52_week_low": 66.5,
-    "dividend_yield": 1.28
+    "dividend_yield": 1.3
   }
 }

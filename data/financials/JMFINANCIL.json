@@ -1,14 +1,14 @@
 {
   "ticker": "JMFINANCIL",
-  "collected_at": "2026-12-17 07:50:00",
+  "collected_at": "2026-12-18 07:13:39",
   "company_info": {
     "name": "JM Financial Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 104600641536,
-    "current_price": 109.3,
-    "pe_ratio": 10.360189,
-    "pb_ratio": 0.9481263,
+    "market_cap": 103835033600,
+    "current_price": 108.5,
+    "pe_ratio": 10.28436,
+    "pb_ratio": 0.94118667,
     "roe": 0.095819995,
     "debt_to_equity": 98.89,
     "revenue": 33847300096,
@@ -16,6 +16,6 @@
     "eps": 10.55,
     "52_week_high": 151.9,
     "52_week_low": 103.0,
-    "dividend_yield": 3.12
+    "dividend_yield": 3.14
   }
 }

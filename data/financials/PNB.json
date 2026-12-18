@@ -1,14 +1,14 @@
 {
   "ticker": "PNB",
-  "collected_at": "2026-12-17 07:57:41",
+  "collected_at": "2026-12-18 07:21:37",
   "company_info": {
     "name": "Punjab National Bank",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 1660040642560,
-    "current_price": 144.44,
-    "pe_ratio": 7.276574,
-    "pb_ratio": 1.0316333,
+    "market_cap": 1694059724800,
+    "current_price": 147.4,
+    "pe_ratio": 7.425692,
+    "pb_ratio": 1.0527743,
     "roe": 0.15059,
     "debt_to_equity": "N/A",
     "revenue": 589545406464,
@@ -16,6 +16,6 @@
     "eps": 19.85,
     "52_week_high": 156.49,
     "52_week_low": 98.5,
-    "dividend_yield": 2.1
+    "dividend_yield": 2.09
   }
 }

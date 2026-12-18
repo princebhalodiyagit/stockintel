@@ -1,14 +1,14 @@
 {
   "ticker": "AARON",
-  "collected_at": "2026-12-17 07:34:27",
+  "collected_at": "2026-12-18 06:57:30",
   "company_info": {
     "name": "Aaron Industries Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 2715292160,
-    "current_price": 129.63,
-    "pe_ratio": 39.40122,
-    "pb_ratio": 5.1542745,
+    "market_cap": 2649729536,
+    "current_price": 126.5,
+    "pe_ratio": 38.44985,
+    "pb_ratio": 5.029821,
     "roe": 0.20156,
     "debt_to_equity": 61.273,
     "revenue": 1020795008,
@@ -16,6 +16,6 @@
     "eps": 3.29,
     "52_week_high": 184.88,
     "52_week_low": 106.8,
-    "dividend_yield": 0.38
+    "dividend_yield": 0.39
   }
 }

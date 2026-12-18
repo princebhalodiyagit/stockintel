@@ -1,14 +1,14 @@
 {
   "ticker": "RSYSTEMS",
-  "collected_at": "2026-12-17 08:00:06",
+  "collected_at": "2026-12-18 07:24:09",
   "company_info": {
     "name": "R Systems International Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 30837387264,
-    "current_price": 260.24,
-    "pe_ratio": 14.711135,
-    "pb_ratio": 2.8075776,
+    "market_cap": 30334965760,
+    "current_price": 256.0,
+    "pe_ratio": 14.471453,
+    "pb_ratio": 2.7618349,
     "roe": "N/A",
     "debt_to_equity": 28.616,
     "revenue": 23467780096,
@@ -16,6 +16,6 @@
     "eps": 17.69,
     "52_week_high": 430.0,
     "52_week_low": 213.52,
-    "dividend_yield": 6.03
+    "dividend_yield": 6.23
   }
 }

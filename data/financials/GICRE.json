@@ -1,14 +1,14 @@
 {
   "ticker": "GICRE",
-  "collected_at": "2026-12-17 07:45:06",
+  "collected_at": "2026-12-18 07:08:33",
   "company_info": {
     "name": "General Insurance Corporation of India",
     "sector": "Financial Services",
     "industry": "Insurance - Reinsurance",
-    "market_cap": 577197572096,
-    "current_price": 329.0,
-    "pe_ratio": 6.4358373,
-    "pb_ratio": 0.57534075,
+    "market_cap": 581495881728,
+    "current_price": 331.45,
+    "pe_ratio": 6.483764,
+    "pb_ratio": 0.57962525,
     "roe": 0.093839996,
     "debt_to_equity": "N/A",
     "revenue": 550211092480,
@@ -16,6 +16,6 @@
     "eps": 51.12,
     "52_week_high": 417.95,
     "52_week_low": 308.0,
-    "dividend_yield": 4.02
+    "dividend_yield": 4.04
   }
 }

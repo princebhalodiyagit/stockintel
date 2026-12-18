@@ -1,14 +1,14 @@
 {
   "ticker": "HDFCLIFE",
-  "collected_at": "2026-12-17 07:46:51",
+  "collected_at": "2026-12-18 07:10:22",
   "company_info": {
     "name": "HDFC Life Insurance Company Limited",
     "sector": "Financial Services",
     "industry": "Insurance - Life",
-    "market_cap": 1311662276608,
-    "current_price": 603.8,
-    "pe_ratio": 63.759235,
-    "pb_ratio": 6.9136086,
+    "market_cap": 1304710742016,
+    "current_price": 600.6,
+    "pe_ratio": 63.421326,
+    "pb_ratio": 6.876968,
     "roe": 0.11256,
     "debt_to_equity": 15.919,
     "revenue": 1080771608576,
@@ -16,6 +16,6 @@
     "eps": 9.47,
     "52_week_high": 779.9,
     "52_week_low": 508.05,
-    "dividend_yield": 0.34
+    "dividend_yield": 0.35
   }
 }

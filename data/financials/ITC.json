@@ -1,14 +1,14 @@
 {
   "ticker": "ITC",
-  "collected_at": "2026-12-17 07:49:16",
+  "collected_at": "2026-12-18 07:12:54",
   "company_info": {
     "name": "ITC Limited",
     "sector": "Consumer Defensive",
     "industry": "Tobacco",
-    "market_cap": 3729731092480,
-    "current_price": 297.6,
-    "pe_ratio": 19.91968,
-    "pb_ratio": 5.23308,
+    "market_cap": 3784874917888,
+    "current_price": 302.0,
+    "pe_ratio": 20.214191,
+    "pb_ratio": 5.3104506,
     "roe": 0.26790002,
     "debt_to_equity": 0.683,
     "revenue": 772549771264,
@@ -16,6 +16,6 @@
     "eps": 14.94,
     "52_week_high": 409.5,
     "52_week_low": 252.8,
-    "dividend_yield": 5.36
+    "dividend_yield": 5.26
   }
 }
