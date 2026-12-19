@@ -1,7 +1,7 @@
 {
   "ticker": "HERANBA",
   "company": "Heranba Industries Limited",
-  "collected_at": "2026-12-18 07:10:29",
+  "collected_at": "2026-12-19 06:59:24",
   "directors": [
     {
       "name": "Mr. Sadashiv Kanyana Shetty",
@@ -53,13 +53,6 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Murad  Shemle",
-      "role": "General Manager of Credit & Legal",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
       "name": "Mr. Satish  Tiwari",
       "role": "Vice President Sales & Marketing",
       "age": "N/A",
@@ -71,6 +64,13 @@
       "role": "Vice President of HR",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Dr. Sunil Kumar-Ramashrya Singh M.Sc. Ph.D.",
+      "role": "Vice President and Head of Research & Development",
+      "age": 63,
+      "year_born": 1962,
       "total_pay": "N/A"
     }
   ]

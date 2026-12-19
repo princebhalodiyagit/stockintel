@@ -1,7 +1,7 @@
 {
   "ticker": "AUSOMENT",
   "company": "Ausom Enterprise Limited",
-  "collected_at": "2026-12-18 07:00:39",
+  "collected_at": "2026-12-19 06:47:29",
   "directors": [
     {
       "name": "Mr. Kishor Pranjivandas Mandalia",
@@ -16,6 +16,13 @@
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": 1034000
+    },
+    {
+      "name": "Ms. Shivani Rajeshbhai Pathak",
+      "role": "Company Secretary & Compliance Officer",
+      "age": 30,
+      "year_born": 1995,
+      "total_pay": "N/A"
     }
   ]
 }

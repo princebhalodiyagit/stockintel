@@ -1,15 +1,8 @@
 {
   "ticker": "MAHLOG",
   "company": "Mahindra Logistics Limited",
-  "collected_at": "2026-12-18 07:16:35",
+  "collected_at": "2026-12-19 07:06:38",
   "directors": [
-    {
-      "name": "Mr. Hemant  Sikka",
-      "role": "MD, CEO & Director",
-      "age": 56,
-      "year_born": 1969,
-      "total_pay": 119692000
-    },
     {
       "name": "Ms. Isha  Dalal",
       "role": "Chief Financial Officer",
@@ -26,7 +19,7 @@
     },
     {
       "name": "Mr. Mohammed  Turra",
-      "role": "Managing Director & CEO",
+      "role": "MD, CEO & Director",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -69,6 +62,13 @@
     {
       "name": "Mr. Sajit  Siddharthan",
       "role": "Head of Ecommerce Business",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Mukund  Krishnamurthy",
+      "role": "Head of Auto & Farm Business",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
