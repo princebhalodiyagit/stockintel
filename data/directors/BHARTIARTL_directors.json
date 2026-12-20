@@ -1,7 +1,7 @@
 {
   "ticker": "BHARTIARTL",
   "company": "Bharti Airtel Limited",
-  "collected_at": "2026-12-19 06:49:19",
+  "collected_at": "2026-12-20 06:56:46",
   "directors": [
     {
       "name": "Mr. Sunil Bharti Mittal",
@@ -39,6 +39,13 @@
       "total_pay": "N/A"
     },
     {
+      "name": "Mr. Soumen  Ray",
+      "role": "Group Chief Financial Officer",
+      "age": 52,
+      "year_born": 1973,
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Pankaj  Tewari",
       "role": "Senior VP & Company Secretary",
       "age": 52,
@@ -64,13 +71,6 @@
       "role": "Head of Investor Relations",
       "age": "N/A",
       "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Ms. Vidyut  Gulati",
-      "role": "General Counsel & Director of Legal",
-      "age": 46,
-      "year_born": 1979,
       "total_pay": "N/A"
     }
   ]

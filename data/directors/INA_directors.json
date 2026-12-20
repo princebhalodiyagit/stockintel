@@ -1,7 +1,7 @@
 {
   "ticker": "INA",
   "company": "Insolation Energy Limited",
-  "collected_at": "2026-12-19 07:00:54",
+  "collected_at": "2026-12-20 07:06:23",
   "directors": [
     {
       "name": "Mr. Manish  Gupta",
@@ -39,6 +39,13 @@
       "total_pay": "N/A"
     },
     {
+      "name": "Mr. Pranshu  Gupta",
+      "role": "Chief Financial Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Manish  Gupta",
       "role": "Senior Vice President - Operations & Technology",
       "age": "N/A",
@@ -48,8 +55,8 @@
     {
       "name": "Mr. Deepak Arvind Jain",
       "role": "Chief Technical Officer",
-      "age": "N/A",
-      "year_born": "N/A",
+      "age": 45,
+      "year_born": 1980,
       "total_pay": "N/A"
     },
     {
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Sarjak  Parekh",
       "role": "Vice President - Sales & Business Development",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Sunil Kumar Singh",
-      "role": "Chief Human Resources Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

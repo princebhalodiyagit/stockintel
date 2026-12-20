@@ -1,8 +1,15 @@
 {
   "ticker": "KRONOX",
   "company": "Kronox Lab Sciences Limited",
-  "collected_at": "2026-12-19 07:05:09",
+  "collected_at": "2026-12-20 07:09:59",
   "directors": [
+    {
+      "name": "Mr. Pritesh Vinodchandra Ramani",
+      "role": "Director of Sales & Marketing",
+      "age": 50,
+      "year_born": 1975,
+      "total_pay": "N/A"
+    },
     {
       "name": "Mr. Suresh  Kalra",
       "role": "MD & CEO and Additional Director",
@@ -20,13 +27,6 @@
     {
       "name": "Mr. Pravin Prabhakar Chavan",
       "role": "Company Secretary & Compliance Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Mehul  Patel",
-      "role": "Marketing Manager",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
