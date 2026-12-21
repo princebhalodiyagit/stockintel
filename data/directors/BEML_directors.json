@@ -1,7 +1,7 @@
 {
   "ticker": "BEML",
   "company": "BEML Limited",
-  "collected_at": "2026-12-20 06:56:28",
+  "collected_at": "2026-12-21 07:42:43",
   "directors": [
     {
       "name": "Mr. Debi Prasad Satpathy",
@@ -25,6 +25,13 @@
       "total_pay": 4055860
     },
     {
+      "name": "Mr. Akhilesh  Kumar",
+      "role": "Director of Finance & Director",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
       "name": "Ms. Savitri Ramnath Yadav",
       "role": "Company Secretary & Compliance Officer",
       "age": "N/A",
@@ -41,6 +48,13 @@
     {
       "name": "Dr. Sajid Farid Shapoo",
       "role": "Chief Vigilance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. S.  Sundaresan",
+      "role": "Director of Mining & Construction Business and Director",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
