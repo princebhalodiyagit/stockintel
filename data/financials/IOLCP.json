@@ -1,14 +1,14 @@
 {
   "ticker": "IOLCP",
-  "collected_at": "2026-12-22 08:16:01",
+  "collected_at": "2026-12-23 07:52:25",
   "company_info": {
     "name": "IOL Chemicals and Pharmaceuticals Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 45496766464,
-    "current_price": 155.0,
-    "pe_ratio": 21.708683,
-    "pb_ratio": 2.3592803,
+    "market_cap": 45429256192,
+    "current_price": 154.77,
+    "pe_ratio": 21.676472,
+    "pb_ratio": 2.3557796,
     "roe": 0.110530004,
     "debt_to_equity": 10.452,
     "revenue": 27511300096,
@@ -16,6 +16,6 @@
     "eps": 7.14,
     "52_week_high": 224.0,
     "52_week_low": 67.19,
-    "dividend_yield": 0.61
+    "dividend_yield": 0.64
   }
 }

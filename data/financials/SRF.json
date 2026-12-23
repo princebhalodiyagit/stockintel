@@ -1,14 +1,14 @@
 {
   "ticker": "SRF",
-  "collected_at": "2026-12-22 08:30:36",
+  "collected_at": "2026-12-23 08:06:50",
   "company_info": {
     "name": "SRF Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 753019453440,
-    "current_price": 2540.5,
-    "pe_ratio": 32.98922,
-    "pb_ratio": 4.919312,
+    "market_cap": 735383322624,
+    "current_price": 2481.0,
+    "pe_ratio": 32.216595,
+    "pb_ratio": 4.8040986,
     "roe": 0.15981,
     "debt_to_equity": 35.123,
     "revenue": 182651600896,
@@ -16,6 +16,6 @@
     "eps": 77.01,
     "52_week_high": 3143.0,
     "52_week_low": 2178.3,
-    "dividend_yield": 0.37
+    "dividend_yield": 0.4
   }
 }

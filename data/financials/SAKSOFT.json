@@ -1,14 +1,14 @@
 {
   "ticker": "SAKSOFT",
-  "collected_at": "2026-12-22 08:27:58",
+  "collected_at": "2026-12-23 08:04:13",
   "company_info": {
     "name": "Saksoft Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 19612391424,
-    "current_price": 152.29,
-    "pe_ratio": 15.76501,
-    "pb_ratio": 2.3157396,
+    "market_cap": 19040595968,
+    "current_price": 147.85,
+    "pe_ratio": 15.305384,
+    "pb_ratio": 2.2482247,
     "roe": 0.16295,
     "debt_to_equity": 4.215,
     "revenue": 9968541696,
@@ -16,6 +16,6 @@
     "eps": 9.66,
     "52_week_high": 217.33,
     "52_week_low": 107.59,
-    "dividend_yield": 0.67
+    "dividend_yield": 0.66
   }
 }

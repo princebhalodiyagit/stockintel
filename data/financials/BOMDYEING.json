@@ -1,14 +1,14 @@
 {
   "ticker": "BOMDYEING",
-  "collected_at": "2026-12-22 08:06:14",
+  "collected_at": "2026-12-23 07:42:44",
   "company_info": {
     "name": "The Bombay Dyeing and Manufacturing Company Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 19197417472,
-    "current_price": 92.95,
-    "pe_ratio": 61.55629,
-    "pb_ratio": 0.82812136,
+    "market_cap": 19001210880,
+    "current_price": 92.0,
+    "pe_ratio": 60.927155,
+    "pb_ratio": 0.81965756,
     "roe": 0.01351,
     "debt_to_equity": 0.143,
     "revenue": 17744400384,
@@ -16,6 +16,6 @@
     "eps": 1.51,
     "52_week_high": 141.0,
     "52_week_low": 85.12,
-    "dividend_yield": 0.41
+    "dividend_yield": 0.43
   }
 }

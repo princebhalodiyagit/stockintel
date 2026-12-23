@@ -1,14 +1,14 @@
 {
   "ticker": "CENTRALBK",
-  "collected_at": "2026-12-22 08:07:07",
+  "collected_at": "2026-12-23 07:43:37",
   "company_info": {
     "name": "Central Bank of India",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 283127840768,
-    "current_price": 31.28,
-    "pe_ratio": 5.879699,
-    "pb_ratio": 0.6806807,
+    "market_cap": 287291473920,
+    "current_price": 31.74,
+    "pe_ratio": 5.966165,
+    "pb_ratio": 0.6906907,
     "roe": 0.1201,
     "debt_to_equity": "N/A",
     "revenue": 169270427648,
@@ -16,6 +16,6 @@
     "eps": 5.32,
     "52_week_high": 40.92,
     "52_week_low": 28.26,
-    "dividend_yield": 2.47
+    "dividend_yield": 2.53
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "CESC",
-  "collected_at": "2026-12-22 08:07:12",
+  "collected_at": "2026-12-23 07:43:42",
   "company_info": {
     "name": "CESC Limited",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Electric",
-    "market_cap": 172284395520,
-    "current_price": 129.97,
-    "pe_ratio": 11.023749,
-    "pb_ratio": 1.377954,
+    "market_cap": 171038343168,
+    "current_price": 129.03,
+    "pe_ratio": 10.94402,
+    "pb_ratio": 1.367988,
     "roe": 0.122279994,
     "debt_to_equity": 170.679,
     "revenue": 191933399040,
@@ -16,6 +16,6 @@
     "eps": 11.79,
     "52_week_high": 204.5,
     "52_week_low": 122.05,
-    "dividend_yield": 4.55
+    "dividend_yield": 4.63
   }
 }

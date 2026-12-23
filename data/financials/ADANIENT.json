@@ -1,14 +1,14 @@
 {
   "ticker": "ADANIENT",
-  "collected_at": "2026-12-22 07:51:30",
+  "collected_at": "2026-12-23 07:38:09",
   "company_info": {
     "name": "Adani Enterprises Limited",
     "sector": "Energy",
     "industry": "Thermal Coal",
-    "market_cap": 3073897922560,
-    "current_price": 2270.7,
-    "pe_ratio": 48.405457,
-    "pb_ratio": 3.1301348,
+    "market_cap": 3049530851328,
+    "current_price": 2252.7,
+    "pe_ratio": 48.021744,
+    "pb_ratio": 3.105322,
     "roe": 0.06436,
     "debt_to_equity": 113.711,
     "revenue": 1273984974848,
@@ -16,6 +16,6 @@
     "eps": 46.91,
     "52_week_high": 3245.0,
     "52_week_low": 1753.0,
-    "dividend_yield": 0.05
+    "dividend_yield": 0.06
   }
 }
