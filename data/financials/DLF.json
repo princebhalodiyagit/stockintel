@@ -1,14 +1,14 @@
 {
   "ticker": "DLF",
-  "collected_at": "2026-12-23 07:45:51",
+  "collected_at": "2026-12-24 07:51:52",
   "company_info": {
     "name": "DLF Limited",
     "sector": "Real Estate",
     "industry": "Real Estate - Development",
-    "market_cap": 1941139357696,
-    "current_price": 784.2,
-    "pe_ratio": 42.527115,
-    "pb_ratio": 4.2639956,
+    "market_cap": 1937302749184,
+    "current_price": 782.65,
+    "pe_ratio": 42.443058,
+    "pb_ratio": 4.255568,
     "roe": 0.10311,
     "debt_to_equity": 0.69,
     "revenue": 63751979008,
@@ -16,6 +16,6 @@
     "eps": 18.44,
     "52_week_high": 816.0,
     "52_week_low": 489.4,
-    "dividend_yield": 1.02
+    "dividend_yield": 1.01
   }
 }

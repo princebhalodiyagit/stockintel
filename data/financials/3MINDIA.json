@@ -1,14 +1,14 @@
 {
   "ticker": "3MINDIA",
-  "collected_at": "2026-12-23 07:37:32",
+  "collected_at": "2026-12-24 07:42:04",
   "company_info": {
     "name": "3M India Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 306916818944,
-    "current_price": 27245.0,
-    "pe_ratio": 56.332058,
-    "pb_ratio": 19.299303,
+    "market_cap": 299650875392,
+    "current_price": 26600.0,
+    "pe_ratio": 54.99845,
+    "pb_ratio": 18.842411,
     "roe": 0.34045,
     "debt_to_equity": 11.594,
     "revenue": 55030001664,
@@ -16,6 +16,6 @@
     "eps": 483.65,
     "52_week_high": 38030.0,
     "52_week_low": 26410.0,
-    "dividend_yield": 0.58
+    "dividend_yield": 0.59
   }
 }

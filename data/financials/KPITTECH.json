@@ -1,14 +1,14 @@
 {
   "ticker": "KPITTECH",
-  "collected_at": "2026-12-23 07:54:53",
+  "collected_at": "2026-12-24 08:02:38",
   "company_info": {
     "name": "KPIT Technologies Limited",
     "sector": "Technology",
     "industry": "Software - Application",
-    "market_cap": 151685021696,
-    "current_price": 557.2,
-    "pe_ratio": 28.57436,
-    "pb_ratio": 4.1146064,
+    "market_cap": 150174154752,
+    "current_price": 551.6,
+    "pe_ratio": 28.289745,
+    "pb_ratio": 4.073623,
     "roe": 0.15335,
     "debt_to_equity": 20.694,
     "revenue": 66944188416,
@@ -16,6 +16,6 @@
     "eps": 19.5,
     "52_week_high": 1242.7,
     "52_week_low": 470.1,
-    "dividend_yield": 1.34
+    "dividend_yield": 1.36
   }
 }

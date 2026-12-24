@@ -1,14 +1,14 @@
 {
   "ticker": "ELECON",
-  "collected_at": "2026-12-23 07:46:34",
+  "collected_at": "2026-12-24 07:52:42",
   "company_info": {
     "name": "Elecon Engineering Company Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 93552328704,
-    "current_price": 416.9,
-    "pe_ratio": 38.21265,
-    "pb_ratio": 3.7314167,
+    "market_cap": 93170860032,
+    "current_price": 415.2,
+    "pe_ratio": 38.05683,
+    "pb_ratio": 3.7162013,
     "roe": 0.10295,
     "debt_to_equity": 14.401,
     "revenue": 24568500224,
@@ -16,6 +16,6 @@
     "eps": 10.91,
     "52_week_high": 579.0,
     "52_week_low": 352.0,
-    "dividend_yield": 0.46
+    "dividend_yield": 0.48
   }
 }

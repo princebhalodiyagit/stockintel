@@ -1,14 +1,14 @@
 {
   "ticker": "WABAG",
-  "collected_at": "2026-12-23 08:11:30",
+  "collected_at": "2026-12-24 08:22:20",
   "company_info": {
     "name": "VA Tech Wabag Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 118089154560,
-    "current_price": 1887.9,
-    "pe_ratio": 27.882145,
-    "pb_ratio": 4.281826,
+    "market_cap": 114842787840,
+    "current_price": 1836.0,
+    "pe_ratio": 27.11564,
+    "pb_ratio": 4.164115,
     "roe": 0.16278,
     "debt_to_equity": 6.722,
     "revenue": 42626998272,
@@ -16,6 +16,6 @@
     "eps": 67.71,
     "52_week_high": 2319.0,
     "52_week_low": 1033.0,
-    "dividend_yield": 0.26
+    "dividend_yield": 0.27
   }
 }

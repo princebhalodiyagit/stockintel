@@ -1,14 +1,14 @@
 {
   "ticker": "LINCOLN",
-  "collected_at": "2026-12-23 07:55:41",
+  "collected_at": "2026-12-24 08:03:33",
   "company_info": {
     "name": "Lincoln Pharmaceuticals Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 12497549312,
-    "current_price": 623.95,
-    "pe_ratio": 12.896858,
-    "pb_ratio": 1.5396898,
+    "market_cap": 13038351360,
+    "current_price": 650.95,
+    "pe_ratio": 13.45494,
+    "pb_ratio": 1.6063163,
     "roe": 0.12687999,
     "debt_to_equity": 0.422,
     "revenue": 7222264832,
@@ -16,6 +16,6 @@
     "eps": 48.38,
     "52_week_high": 770.0,
     "52_week_low": 440.0,
-    "dividend_yield": 0.32
+    "dividend_yield": 0.29
   }
 }

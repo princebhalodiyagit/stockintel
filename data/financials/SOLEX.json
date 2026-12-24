@@ -1,14 +1,14 @@
 {
   "ticker": "SOLEX",
-  "collected_at": "2026-12-23 08:06:26",
+  "collected_at": "2026-12-24 08:16:22",
   "company_info": {
     "name": "Solex Energy Limited",
     "sector": "Technology",
     "industry": "Solar",
-    "market_cap": 5921924608,
-    "current_price": 548.2,
-    "pe_ratio": 7.5499244,
-    "pb_ratio": 2.2404315,
+    "market_cap": 6007263744,
+    "current_price": 556.1,
+    "pe_ratio": 7.6587243,
+    "pb_ratio": 2.272718,
     "roe": 0.35057,
     "debt_to_equity": 154.417,
     "revenue": 17368399872,
@@ -16,6 +16,6 @@
     "eps": 72.61,
     "52_week_high": 1464.0,
     "52_week_low": 522.0,
-    "dividend_yield": 0.09
+    "dividend_yield": 0.1
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "GRINDWELL",
-  "collected_at": "2026-12-23 07:49:26",
+  "collected_at": "2026-12-24 07:56:06",
   "company_info": {
     "name": "Grindwell Norton Limited",
     "sector": "Industrials",
     "industry": "Building Products & Equipment",
-    "market_cap": 190095163392,
-    "current_price": 1716.9,
-    "pe_ratio": 41.133205,
-    "pb_ratio": 7.3025084,
+    "market_cap": 189995515904,
+    "current_price": 1716.0,
+    "pe_ratio": 41.11164,
+    "pb_ratio": 7.2986803,
     "roe": 0.18861,
     "debt_to_equity": 2.128,
     "revenue": 32819595264,
@@ -16,6 +16,6 @@
     "eps": 41.74,
     "52_week_high": 2455.0,
     "52_week_low": 1329.0,
-    "dividend_yield": 1.08
+    "dividend_yield": 1.11
   }
 }

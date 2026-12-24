@@ -1,7 +1,7 @@
 {
   "ticker": "ELGIEQUIP",
   "company": "Elgi Equipments Limited",
-  "collected_at": "2026-12-23 07:46:37",
+  "collected_at": "2026-12-24 07:52:46",
   "directors": [
     {
       "name": "Dr. Jairam  Varadaraj",
@@ -9,13 +9,6 @@
       "age": 64,
       "year_born": 1961,
       "total_pay": 29563046
-    },
-    {
-      "name": "Mr. Indranil  Sen",
-      "role": "Chief Financial Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
     },
     {
       "name": "Mr. Ramesh  Ponnuswami",
@@ -55,6 +48,13 @@
     {
       "name": "Dr. .  Premendra",
       "role": "Chief Strategy Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Indranil  Sen",
+      "role": "Executive President and Business Head of US, Europe & Australia",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

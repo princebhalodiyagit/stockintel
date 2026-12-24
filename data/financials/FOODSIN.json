@@ -1,14 +1,14 @@
 {
   "ticker": "FOODSIN",
-  "collected_at": "2026-12-23 07:47:48",
+  "collected_at": "2026-12-24 07:54:08",
   "company_info": {
     "name": "Foods and Inns Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 3213329152,
-    "current_price": 43.7,
-    "pe_ratio": 17.272728,
-    "pb_ratio": 0.57407844,
+    "market_cap": 3333921024,
+    "current_price": 45.34,
+    "pe_ratio": 17.920948,
+    "pb_ratio": 0.5956228,
     "roe": 0.03393,
     "debt_to_equity": 99.479,
     "revenue": 7670815232,
@@ -16,6 +16,6 @@
     "eps": 2.53,
     "52_week_high": 77.45,
     "52_week_low": 40.5,
-    "dividend_yield": 0.62
+    "dividend_yield": 0.68
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MAJESAUT",
-  "collected_at": "2026-12-23 07:56:21",
+  "collected_at": "2026-12-24 08:04:21",
   "company_info": {
     "name": "Majestic Auto Limited",
     "sector": "Real Estate",
     "industry": "Real Estate Services",
-    "market_cap": 3678627584,
-    "current_price": 353.8,
-    "pe_ratio": 9.12326,
-    "pb_ratio": 0.54017407,
+    "market_cap": 3712419328,
+    "current_price": 357.05,
+    "pe_ratio": 9.207066,
+    "pb_ratio": 0.54513615,
     "roe": 0.05809,
     "debt_to_equity": 2.125,
     "revenue": 78346000,
@@ -16,6 +16,6 @@
     "eps": 38.78,
     "52_week_high": 500.0,
     "52_week_low": 274.0,
-    "dividend_yield": 14.03
+    "dividend_yield": 13.97
   }
 }

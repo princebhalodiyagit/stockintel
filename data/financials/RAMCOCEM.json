@@ -1,14 +1,14 @@
 {
   "ticker": "RAMCOCEM",
-  "collected_at": "2026-12-23 08:02:38",
+  "collected_at": "2026-12-24 08:11:50",
   "company_info": {
     "name": "The Ramco Cements Limited",
     "sector": "Basic Materials",
     "industry": "Building Materials",
-    "market_cap": 168381939712,
-    "current_price": 712.6,
-    "pe_ratio": 27.706064,
-    "pb_ratio": 2.0786417,
+    "market_cap": 166727892992,
+    "current_price": 705.6,
+    "pe_ratio": 27.433903,
+    "pb_ratio": 2.0582228,
     "roe": 0.07762,
     "debt_to_equity": 49.127,
     "revenue": 94518001664,
@@ -16,6 +16,6 @@
     "eps": 25.72,
     "52_week_high": 1214.5,
     "52_week_low": 658.8,
-    "dividend_yield": 0.33
+    "dividend_yield": 0.35
   }
 }

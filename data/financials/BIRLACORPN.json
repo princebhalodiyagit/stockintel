@@ -1,14 +1,14 @@
 {
   "ticker": "BIRLACORPN",
-  "collected_at": "2026-12-23 07:42:23",
+  "collected_at": "2026-12-24 07:47:48",
   "company_info": {
     "name": "Birla Corporation Limited",
     "sector": "Basic Materials",
     "industry": "Building Materials",
-    "market_cap": 61007482880,
-    "current_price": 792.25,
-    "pe_ratio": 12.184713,
-    "pb_ratio": 0.8024857,
+    "market_cap": 60021817344,
+    "current_price": 779.45,
+    "pe_ratio": 11.987851,
+    "pb_ratio": 0.7895203,
     "roe": 0.06785,
     "debt_to_equity": 39.791,
     "revenue": 100567302144,
@@ -16,6 +16,6 @@
     "eps": 65.02,
     "52_week_high": 1119.0,
     "52_week_low": 756.05,
-    "dividend_yield": 1.53
+    "dividend_yield": 1.58
   }
 }

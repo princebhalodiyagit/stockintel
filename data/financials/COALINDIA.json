@@ -1,14 +1,14 @@
 {
   "ticker": "COALINDIA",
-  "collected_at": "2026-12-23 07:44:10",
+  "collected_at": "2026-12-24 07:49:54",
   "company_info": {
     "name": "Coal India Limited",
     "sector": "Energy",
     "industry": "Thermal Coal",
-    "market_cap": 2347999428608,
-    "current_price": 381.0,
-    "pe_ratio": 7.0373106,
-    "pb_ratio": 1.8425914,
+    "market_cap": 2355086753792,
+    "current_price": 382.15,
+    "pe_ratio": 7.058552,
+    "pb_ratio": 1.848153,
     "roe": 0.28326,
     "debt_to_equity": 12.018,
     "revenue": 1793615593472,
@@ -16,6 +16,6 @@
     "eps": 54.14,
     "52_week_high": 491.25,
     "52_week_low": 380.4,
-    "dividend_yield": 10.56
+    "dividend_yield": 10.72
   }
 }

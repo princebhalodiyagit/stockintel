@@ -1,14 +1,14 @@
 {
   "ticker": "PFIZER",
-  "collected_at": "2026-12-23 08:00:53",
+  "collected_at": "2026-12-24 08:09:47",
   "company_info": {
     "name": "Pfizer Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - General",
-    "market_cap": 166892306432,
-    "current_price": 3648.1,
-    "pe_ratio": 21.911827,
-    "pb_ratio": 3.805813,
+    "market_cap": 169266610176,
+    "current_price": 3700.0,
+    "pe_ratio": 22.223557,
+    "pb_ratio": 3.8599565,
     "roe": 0.20875,
     "debt_to_equity": 4.488,
     "revenue": 26542899200,
@@ -16,6 +16,6 @@
     "eps": 166.49,
     "52_week_high": 5257.0,
     "52_week_low": 3589.0,
-    "dividend_yield": 2.0
+    "dividend_yield": 2.06
   }
 }

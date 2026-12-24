@@ -1,14 +1,14 @@
 {
   "ticker": "APLAPOLLO",
-  "collected_at": "2026-12-23 07:39:39",
+  "collected_at": "2026-12-24 07:44:35",
   "company_info": {
     "name": "APL Apollo Tubes Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 447363186688,
-    "current_price": 1611.2,
-    "pe_ratio": 34.164547,
-    "pb_ratio": 7.880925,
+    "market_cap": 445919395840,
+    "current_price": 1606.0,
+    "pe_ratio": 34.054283,
+    "pb_ratio": 7.8554907,
     "roe": 0.25322,
     "debt_to_equity": 16.771,
     "revenue": 249973899264,
@@ -16,6 +16,6 @@
     "eps": 47.16,
     "52_week_high": 2312.3,
     "52_week_low": 1342.2,
-    "dividend_yield": 0.51
+    "dividend_yield": 0.53
   }
 }

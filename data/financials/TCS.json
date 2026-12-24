@@ -1,14 +1,14 @@
 {
   "ticker": "TCS",
-  "collected_at": "2026-12-23 08:08:35",
+  "collected_at": "2026-12-24 08:18:54",
   "company_info": {
     "name": "Tata Consultancy Services Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
     "market_cap": "N/A",
-    "current_price": 2497.6,
-    "pe_ratio": 17.50736,
-    "pb_ratio": 7.594629,
+    "current_price": 2467.6,
+    "pe_ratio": 17.29707,
+    "pb_ratio": 7.5034056,
     "roe": 0.45573002,
     "debt_to_equity": 9.83,
     "revenue": 2832480075776,
@@ -16,6 +16,6 @@
     "eps": 142.66,
     "52_week_high": 3350.0,
     "52_week_low": 1976.8,
-    "dividend_yield": 1.9
+    "dividend_yield": 1.92
   }
 }

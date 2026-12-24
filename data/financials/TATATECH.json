@@ -1,14 +1,14 @@
 {
   "ticker": "TATATECH",
-  "collected_at": "2026-12-23 08:08:26",
+  "collected_at": "2026-12-24 08:18:44",
   "company_info": {
     "name": "Tata Technologies Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 265700016128,
-    "current_price": 654.35,
-    "pe_ratio": 47.2114,
-    "pb_ratio": 6.936156,
+    "market_cap": 264400666624,
+    "current_price": 651.15,
+    "pe_ratio": 46.980522,
+    "pb_ratio": 6.902236,
     "roe": 0.15218,
     "debt_to_equity": 28.96,
     "revenue": 63013801984,
@@ -16,6 +16,6 @@
     "eps": 13.86,
     "52_week_high": 891.0,
     "52_week_low": 507.4,
-    "dividend_yield": 1.26
+    "dividend_yield": 1.27
   }
 }

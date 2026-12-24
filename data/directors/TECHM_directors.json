@@ -1,7 +1,7 @@
 {
   "ticker": "TECHM",
   "company": "Tech Mahindra Limited",
-  "collected_at": "2026-12-23 08:08:39",
+  "collected_at": "2026-12-24 08:18:59",
   "directors": [
     {
       "name": "Mr. Mohit  Joshi",
@@ -30,6 +30,13 @@
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": 5000000
+    },
+    {
+      "name": "Mr. Sham  Arora",
+      "role": "Chief Technology Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     },
     {
       "name": "Ms. Pallavi  Katiyar",
@@ -64,13 +71,6 @@
       "role": "Chief People Officer",
       "age": 53,
       "year_born": 1972,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Marcus  Sch\u00fcler",
-      "role": "Senior Vice President of MBT GmbH",
-      "age": "N/A",
-      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

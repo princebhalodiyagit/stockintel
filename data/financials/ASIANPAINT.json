@@ -1,14 +1,14 @@
 {
   "ticker": "ASIANPAINT",
-  "collected_at": "2026-12-23 07:40:21",
+  "collected_at": "2026-12-24 07:45:25",
   "company_info": {
     "name": "Asian Paints Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 2403349823488,
-    "current_price": 2507.5,
-    "pe_ratio": 49.692825,
-    "pb_ratio": 11.05663,
+    "market_cap": 2372391403520,
+    "current_price": 2475.2,
+    "pe_ratio": 49.052715,
+    "pb_ratio": 10.914206,
     "roe": 0.23019,
     "debt_to_equity": 20.508,
     "revenue": 386321711104,
@@ -16,6 +16,6 @@
     "eps": 50.46,
     "52_week_high": 2914.5,
     "52_week_low": 2115.0,
-    "dividend_yield": 1.16
+    "dividend_yield": 1.14
   }
 }

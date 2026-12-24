@@ -1,14 +1,14 @@
 {
   "ticker": "RAILTEL",
-  "collected_at": "2026-12-23 08:02:26",
+  "collected_at": "2026-12-24 08:11:37",
   "company_info": {
     "name": "RailTel Corporation of India Limited",
     "sector": "Communication Services",
     "industry": "Telecom Services",
-    "market_cap": 75372388352,
-    "current_price": 234.85,
-    "pe_ratio": 22.82313,
-    "pb_ratio": 3.1889472,
+    "market_cap": 75308195840,
+    "current_price": 234.65,
+    "pe_ratio": 22.803692,
+    "pb_ratio": 3.1862314,
     "roe": 0.15138,
     "debt_to_equity": 2.548,
     "revenue": 46217199616,
@@ -16,6 +16,6 @@
     "eps": 10.29,
     "52_week_high": 391.0,
     "52_week_low": 220.06,
-    "dividend_yield": 1.34
+    "dividend_yield": 1.37
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "SIEMENS",
-  "collected_at": "2026-12-23 08:05:49",
+  "collected_at": "2026-12-24 08:15:38",
   "company_info": {
     "name": "Siemens Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 1335487627264,
-    "current_price": 3750.1,
-    "pe_ratio": 90.73554,
-    "pb_ratio": 8.441057,
+    "market_cap": 1325266894848,
+    "current_price": 3721.4,
+    "pe_ratio": 90.04112,
+    "pb_ratio": 8.376456,
     "roe": "N/A",
     "debt_to_equity": 2.436,
     "revenue": 182268002304,
@@ -16,6 +16,6 @@
     "eps": 41.33,
     "52_week_high": 4149.4,
     "52_week_low": 2826.0,
-    "dividend_yield": 0.49
+    "dividend_yield": 0.48
   }
 }

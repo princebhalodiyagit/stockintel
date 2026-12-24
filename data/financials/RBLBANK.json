@@ -1,14 +1,14 @@
 {
   "ticker": "RBLBANK",
-  "collected_at": "2026-12-23 08:02:52",
+  "collected_at": "2026-12-24 08:12:07",
   "company_info": {
     "name": "RBL Bank Limited",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 635706605568,
-    "current_price": 409.2,
-    "pe_ratio": 29.545126,
-    "pb_ratio": 1.4574518,
+    "market_cap": 645416222720,
+    "current_price": 415.45,
+    "pe_ratio": 29.99639,
+    "pb_ratio": 1.4797125,
     "roe": 0.04045,
     "debt_to_equity": "N/A",
     "revenue": 85567094784,
@@ -16,6 +16,6 @@
     "eps": 13.85,
     "52_week_high": 429.6,
     "52_week_low": 287.2,
-    "dividend_yield": 0.25
+    "dividend_yield": 0.24
   }
 }

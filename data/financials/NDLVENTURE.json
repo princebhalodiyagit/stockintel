@@ -1,14 +1,14 @@
 {
   "ticker": "NDLVENTURE",
-  "collected_at": "2026-12-23 07:58:44",
+  "collected_at": "2026-12-24 08:07:14",
   "company_info": {
     "name": "NDL Ventures Limited",
     "sector": "Communication Services",
     "industry": "Entertainment",
-    "market_cap": 3867522304,
-    "current_price": 114.86,
-    "pe_ratio": 32.630684,
-    "pb_ratio": 6.522801,
+    "market_cap": 3737549824,
+    "current_price": 111.0,
+    "pe_ratio": 31.534092,
+    "pb_ratio": 6.303595,
     "roe": 0.08217,
     "debt_to_equity": 515.598,
     "revenue": 45885198336,
@@ -16,6 +16,6 @@
     "eps": 3.52,
     "52_week_high": 140.65,
     "52_week_low": 84.2,
-    "dividend_yield": 0.41
+    "dividend_yield": 0.44
   }
 }

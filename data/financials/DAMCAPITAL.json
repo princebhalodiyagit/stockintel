@@ -1,14 +1,14 @@
 {
   "ticker": "DAMCAPITAL",
-  "collected_at": "2026-12-23 07:44:57",
+  "collected_at": "2026-12-24 07:50:48",
   "company_info": {
     "name": "DAM Capital Advisors Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 9319949312,
-    "current_price": 131.85,
-    "pe_ratio": 27.816458,
-    "pb_ratio": 2.7427611,
+    "market_cap": 9259866112,
+    "current_price": 131.0,
+    "pe_ratio": 27.637133,
+    "pb_ratio": 2.725079,
     "roe": 0.10479999,
     "debt_to_equity": 24.436,
     "revenue": 1754599936,
@@ -16,6 +16,6 @@
     "eps": 4.74,
     "52_week_high": 221.7,
     "52_week_low": 119.22,
-    "dividend_yield": 0.71
+    "dividend_yield": 0.76
   }
 }

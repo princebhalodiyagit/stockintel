@@ -1,14 +1,14 @@
 {
   "ticker": "PANAMAPET",
-  "collected_at": "2026-12-23 08:00:28",
+  "collected_at": "2026-12-24 08:09:18",
   "company_info": {
     "name": "Panama Petrochem Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Refining & Marketing",
-    "market_cap": 26011879424,
-    "current_price": 432.7,
-    "pe_ratio": 3.9122968,
-    "pb_ratio": 1.2963202,
+    "market_cap": 25876619264,
+    "current_price": 430.45,
+    "pe_ratio": 3.8919532,
+    "pb_ratio": 1.2895795,
     "roe": 0.39832002,
     "debt_to_equity": 4.252,
     "revenue": 50553098240,
@@ -16,6 +16,6 @@
     "eps": 110.6,
     "52_week_high": 599.6,
     "52_week_low": 229.0,
-    "dividend_yield": 0.66
+    "dividend_yield": 0.69
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "CAMS",
-  "collected_at": "2026-12-23 07:43:09",
+  "collected_at": "2026-12-24 07:48:42",
   "company_info": {
     "name": "Computer Age Management Services Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 182436102144,
-    "current_price": 733.7,
-    "pe_ratio": 35.737946,
-    "pb_ratio": 12.628662,
+    "market_cap": 179775520768,
+    "current_price": 723.0,
+    "pe_ratio": 35.216755,
+    "pb_ratio": 12.44449,
     "roe": 0.382,
     "debt_to_equity": 4.104,
     "revenue": 15948544000,
@@ -16,6 +16,6 @@
     "eps": 20.53,
     "52_week_high": 844.9,
     "52_week_low": 611.4,
-    "dividend_yield": 1.77
+    "dividend_yield": 1.81
   }
 }

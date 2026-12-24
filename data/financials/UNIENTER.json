@@ -1,14 +1,14 @@
 {
   "ticker": "UNIENTER",
-  "collected_at": "2026-12-23 08:10:13",
+  "collected_at": "2026-12-24 08:20:49",
   "company_info": {
     "name": "Uniphos Enterprises Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 14270808064,
-    "current_price": 102.6,
-    "pe_ratio": 37.03971,
-    "pb_ratio": 0.30327305,
+    "market_cap": 14255507456,
+    "current_price": 102.49,
+    "pe_ratio": 37.0,
+    "pb_ratio": 0.3029479,
     "roe": 0.0074299998,
     "debt_to_equity": "N/A",
     "revenue": 261447008,
@@ -16,6 +16,6 @@
     "eps": 2.77,
     "52_week_high": 151.99,
     "52_week_low": 79.0,
-    "dividend_yield": 3.38
+    "dividend_yield": 3.46
   }
 }

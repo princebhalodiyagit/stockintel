@@ -1,14 +1,14 @@
 {
   "ticker": "AAATECH",
-  "collected_at": "2026-12-23 07:37:36",
+  "collected_at": "2026-12-24 07:42:09",
   "company_info": {
     "name": "AAA Technologies Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 1096050048,
-    "current_price": 85.45,
-    "pe_ratio": 64.73484,
-    "pb_ratio": 3.541675,
+    "market_cap": 1067318016,
+    "current_price": 83.21,
+    "pe_ratio": 63.037876,
+    "pb_ratio": 3.448833,
     "roe": 0.05706,
     "debt_to_equity": "N/A",
     "revenue": 176340992,
@@ -16,6 +16,6 @@
     "eps": 1.32,
     "52_week_high": 128.5,
     "52_week_low": 81.78,
-    "dividend_yield": 1.15
+    "dividend_yield": 1.19
   }
 }

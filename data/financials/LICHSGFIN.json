@@ -1,14 +1,14 @@
 {
   "ticker": "LICHSGFIN",
-  "collected_at": "2026-12-23 07:55:38",
+  "collected_at": "2026-12-24 08:03:30",
   "company_info": {
     "name": "LIC Housing Finance Limited",
     "sector": "Financial Services",
     "industry": "Mortgage Finance",
-    "market_cap": 299316772864,
-    "current_price": 544.15,
-    "pe_ratio": 5.0765,
-    "pb_ratio": 0.68205804,
+    "market_cap": 309300396032,
+    "current_price": 562.3,
+    "pe_ratio": 5.245825,
+    "pb_ratio": 0.7048079,
     "roe": 0.14310999,
     "debt_to_equity": 626.752,
     "revenue": 89568002048,
@@ -16,6 +16,6 @@
     "eps": 107.19,
     "52_week_high": 625.8,
     "52_week_low": 458.9,
-    "dividend_yield": 1.79
+    "dividend_yield": 1.85
   }
 }

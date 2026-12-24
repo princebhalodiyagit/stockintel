@@ -1,14 +1,14 @@
 {
   "ticker": "MRPL",
-  "collected_at": "2026-12-23 07:58:01",
+  "collected_at": "2026-12-24 08:06:21",
   "company_info": {
     "name": "Mangalore Refinery and Petrochemicals Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Refining & Marketing",
-    "market_cap": 262661963776,
-    "current_price": 149.93,
-    "pe_ratio": 5.8980713,
-    "pb_ratio": 1.540937,
+    "market_cap": 262539296768,
+    "current_price": 149.8,
+    "pe_ratio": 5.895317,
+    "pb_ratio": 1.5402174,
     "roe": 0.29083002,
     "debt_to_equity": 59.887,
     "revenue": 1196408176640,
@@ -16,6 +16,6 @@
     "eps": 25.41,
     "52_week_high": 212.31,
     "52_week_low": 136.02,
-    "dividend_yield": 4.02
+    "dividend_yield": 3.99
   }
 }

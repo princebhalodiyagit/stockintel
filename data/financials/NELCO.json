@@ -1,14 +1,14 @@
 {
   "ticker": "NELCO",
-  "collected_at": "2026-12-23 07:58:51",
+  "collected_at": "2026-12-24 08:07:22",
   "company_info": {
     "name": "Nelco Limited",
     "sector": "Technology",
     "industry": "Communication Equipment",
-    "market_cap": 15484565504,
-    "current_price": 678.6,
-    "pe_ratio": 389.99997,
-    "pb_ratio": 11.780023,
+    "market_cap": 15219872768,
+    "current_price": 667.0,
+    "pe_ratio": 383.33334,
+    "pb_ratio": 11.578655,
     "roe": 0.030580001,
     "debt_to_equity": 187.737,
     "revenue": 3156499968,
@@ -16,6 +16,6 @@
     "eps": 1.74,
     "52_week_high": 1120.0,
     "52_week_low": 500.1,
-    "dividend_yield": 0.14
+    "dividend_yield": 0.15
   }
 }

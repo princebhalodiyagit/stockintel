@@ -1,14 +1,14 @@
 {
   "ticker": "TVSHLTD",
-  "collected_at": "2026-12-23 08:09:52",
+  "collected_at": "2026-12-24 08:20:23",
   "company_info": {
     "name": "TVS Holdings Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 235865866240,
-    "current_price": 11658.0,
-    "pe_ratio": 10.908071,
-    "pb_ratio": 3.523322,
+    "market_cap": 234368696320,
+    "current_price": 11584.0,
+    "pe_ratio": 10.83883,
+    "pb_ratio": 3.5009575,
     "roe": 0.34219003,
     "debt_to_equity": 321.294,
     "revenue": 592795992064,
@@ -16,6 +16,6 @@
     "eps": 1068.75,
     "52_week_high": 15800.0,
     "52_week_low": 10790.0,
-    "dividend_yield": 0.71
+    "dividend_yield": 0.74
   }
 }

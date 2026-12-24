@@ -1,14 +1,14 @@
 {
   "ticker": "SIKA",
-  "collected_at": "2026-12-23 08:05:54",
+  "collected_at": "2026-12-24 08:15:44",
   "company_info": {
     "name": "Sika Interplant Systems Limited",
     "sector": "Industrials",
     "industry": "Aerospace & Defense",
-    "market_cap": 18825318400,
-    "current_price": 887.95,
-    "pe_ratio": 54.947403,
-    "pb_ratio": 12.102689,
+    "market_cap": 18773374976,
+    "current_price": 885.5,
+    "pe_ratio": 54.79579,
+    "pb_ratio": 12.069295,
     "roe": 0.22649999,
     "debt_to_equity": 1.145,
     "revenue": 1808793984,
@@ -16,6 +16,6 @@
     "eps": 16.16,
     "52_week_high": 1111.0,
     "52_week_low": 814.1,
-    "dividend_yield": 0.4
+    "dividend_yield": 0.39
   }
 }
