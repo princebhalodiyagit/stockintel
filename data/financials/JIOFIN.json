@@ -1,14 +1,14 @@
 {
   "ticker": "JIOFIN",
-  "collected_at": "2026-12-24 08:00:38",
+  "collected_at": "2026-12-25 08:10:43",
   "company_info": {
     "name": "Jio Financial Services Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 1392900964352,
-    "current_price": 203.25,
-    "pe_ratio": 77.281364,
-    "pb_ratio": 1.0469141,
+    "market_cap": 1391873097728,
+    "current_price": 203.1,
+    "pe_ratio": 77.224335,
+    "pb_ratio": 1.0461415,
     "roe": 0.012949999,
     "debt_to_equity": 31.949,
     "revenue": 39992799232,
@@ -16,6 +16,6 @@
     "eps": 2.63,
     "52_week_high": 306.0,
     "52_week_low": 200.32,
-    "dividend_yield": 0.29
+    "dividend_yield": 0.3
   }
 }

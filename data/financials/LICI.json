@@ -1,14 +1,14 @@
 {
   "ticker": "LICI",
-  "collected_at": "2026-12-24 08:03:31",
+  "collected_at": "2026-12-25 08:13:09",
   "company_info": {
     "name": "Life Insurance Corporation of India",
     "sector": "Financial Services",
     "industry": "Insurance - Life",
-    "market_cap": 5074545278976,
-    "current_price": 401.15,
-    "pe_ratio": 8.171725,
-    "pb_ratio": 3.007437,
+    "market_cap": 5078972891136,
+    "current_price": 401.5,
+    "pe_ratio": 8.178855,
+    "pb_ratio": 3.010061,
     "roe": 0.40567002,
     "debt_to_equity": "N/A",
     "revenue": 10202011140096,
@@ -16,6 +16,6 @@
     "eps": 49.09,
     "52_week_high": 454.0,
     "52_week_low": 360.75,
-    "dividend_yield": 2.47
+    "dividend_yield": 2.49
   }
 }

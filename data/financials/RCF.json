@@ -1,14 +1,14 @@
 {
   "ticker": "RCF",
-  "collected_at": "2026-12-24 08:12:10",
+  "collected_at": "2026-12-25 08:20:28",
   "company_info": {
     "name": "Rashtriya Chemicals and Fertilizers Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 54589538304,
-    "current_price": 98.95,
-    "pe_ratio": 11.117978,
-    "pb_ratio": 1.0417544,
+    "market_cap": 54451617792,
+    "current_price": 98.7,
+    "pe_ratio": 11.089888,
+    "pb_ratio": 1.0391223,
     "roe": 0.09285,
     "debt_to_equity": 69.959,
     "revenue": 184659099648,
@@ -16,6 +16,6 @@
     "eps": 8.9,
     "52_week_high": 150.95,
     "52_week_low": 93.11,
-    "dividend_yield": 2.35
+    "dividend_yield": 2.37
   }
 }

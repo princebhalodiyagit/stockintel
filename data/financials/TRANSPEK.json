@@ -1,14 +1,14 @@
 {
   "ticker": "TRANSPEK",
-  "collected_at": "2026-12-24 08:20:02",
+  "collected_at": "2026-12-25 08:27:13",
   "company_info": {
     "name": "Transpek Industry Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 7233870336,
-    "current_price": 1295.1,
-    "pe_ratio": 15.547418,
-    "pb_ratio": 0.9079774,
+    "market_cap": 7188627456,
+    "current_price": 1287.0,
+    "pe_ratio": 15.450179,
+    "pb_ratio": 0.9022986,
     "roe": 0.05998,
     "debt_to_equity": 12.12,
     "revenue": 6588822016,
@@ -16,6 +16,6 @@
     "eps": 83.3,
     "52_week_high": 1475.0,
     "52_week_low": 952.3,
-    "dividend_yield": 1.57
+    "dividend_yield": 1.55
   }
 }

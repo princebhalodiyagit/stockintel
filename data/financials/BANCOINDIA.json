@@ -1,14 +1,14 @@
 {
   "ticker": "BANCOINDIA",
-  "collected_at": "2026-12-24 07:46:48",
+  "collected_at": "2026-12-25 07:58:46",
   "company_info": {
     "name": "Banco Products (India) Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 98988957696,
-    "current_price": 692.05,
-    "pe_ratio": 19.28253,
-    "pb_ratio": 5.316877,
+    "market_cap": 98409660416,
+    "current_price": 688.0,
+    "pe_ratio": 19.169685,
+    "pb_ratio": 5.285762,
     "roe": 0.29803,
     "debt_to_equity": 27.691,
     "revenue": 43365584896,
@@ -16,6 +16,6 @@
     "eps": 35.89,
     "52_week_high": 834.0,
     "52_week_low": 502.0,
-    "dividend_yield": 2.31
+    "dividend_yield": 2.33
   }
 }

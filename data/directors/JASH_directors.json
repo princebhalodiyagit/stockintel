@@ -1,7 +1,7 @@
 {
   "ticker": "JASH",
   "company": "Jash Engineering Limited",
-  "collected_at": "2026-12-24 08:00:19",
+  "collected_at": "2026-12-25 08:10:27",
   "directors": [
     {
       "name": "Mr. Pratik  Patel",
@@ -50,6 +50,13 @@
       "role": "Assistant Vice President of Marketing",
       "age": 75,
       "year_born": 1950,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Sanjay  Sharma",
+      "role": "Vice President of Marketing & Sales",
+      "age": 56,
+      "year_born": 1969,
       "total_pay": "N/A"
     },
     {

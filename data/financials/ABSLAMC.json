@@ -1,14 +1,14 @@
 {
   "ticker": "ABSLAMC",
-  "collected_at": "2026-12-24 07:42:34",
+  "collected_at": "2026-12-25 07:55:10",
   "company_info": {
     "name": "Aditya Birla Sun Life AMC Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 255415451648,
-    "current_price": 882.15,
-    "pe_ratio": 26.114567,
-    "pb_ratio": 6.573398,
+    "market_cap": 254517886976,
+    "current_price": 879.05,
+    "pe_ratio": 26.022795,
+    "pb_ratio": 6.550298,
     "roe": 0.26514998,
     "debt_to_equity": 1.559,
     "revenue": 21365000192,
@@ -16,6 +16,6 @@
     "eps": 33.78,
     "52_week_high": 1224.9,
     "52_week_low": 739.6,
-    "dividend_yield": 2.92
+    "dividend_yield": 2.9
   }
 }

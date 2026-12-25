@@ -1,14 +1,14 @@
 {
   "ticker": "SAHYADRI",
-  "collected_at": "2026-12-24 08:13:39",
+  "collected_at": "2026-12-25 08:21:43",
   "company_info": {
     "name": "Sahyadri Industries Limited",
     "sector": "Industrials",
     "industry": "Building Products & Equipment",
-    "market_cap": 2923209216,
-    "current_price": 267.05,
-    "pe_ratio": 5.381902,
-    "pb_ratio": 0.6642869,
+    "market_cap": 2927040512,
+    "current_price": 267.4,
+    "pe_ratio": 5.388956,
+    "pb_ratio": 0.66515756,
     "roe": 0.13081999,
     "debt_to_equity": 3.5,
     "revenue": 7445600256,
@@ -16,6 +16,6 @@
     "eps": 49.62,
     "52_week_high": 408.95,
     "52_week_low": 200.1,
-    "dividend_yield": 1.47
+    "dividend_yield": 1.5
   }
 }

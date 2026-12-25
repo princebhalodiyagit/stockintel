@@ -1,14 +1,14 @@
 {
   "ticker": "BLS",
-  "collected_at": "2026-12-24 07:47:59",
+  "collected_at": "2026-12-25 07:59:49",
   "company_info": {
     "name": "BLS International Services Limited",
     "sector": "Industrials",
     "industry": "Specialty Business Services",
-    "market_cap": 114493063168,
-    "current_price": 278.19,
-    "pe_ratio": 15.619877,
-    "pb_ratio": 4.0580873,
+    "market_cap": 113785167872,
+    "current_price": 276.47,
+    "pe_ratio": 15.523302,
+    "pb_ratio": 4.0329967,
     "roe": 0.27166998,
     "debt_to_equity": 13.675,
     "revenue": 34142263296,
@@ -16,6 +16,6 @@
     "eps": 17.81,
     "52_week_high": 326.05,
     "52_week_low": 203.15,
-    "dividend_yield": 0.88
+    "dividend_yield": 0.9
   }
 }

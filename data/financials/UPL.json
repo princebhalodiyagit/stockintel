@@ -1,14 +1,14 @@
 {
   "ticker": "UPL",
-  "collected_at": "2026-12-24 08:21:01",
+  "collected_at": "2026-12-25 08:28:05",
   "company_info": {
     "name": "UPL Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 408356782080,
-    "current_price": 483.1,
-    "pe_ratio": 21.25385,
-    "pb_ratio": 1.1704137,
+    "market_cap": 409202065408,
+    "current_price": 484.1,
+    "pe_ratio": 21.297846,
+    "pb_ratio": 1.1728365,
     "roe": 0.05467,
     "debt_to_equity": 82.669,
     "revenue": 526449999872,
@@ -16,6 +16,6 @@
     "eps": 22.73,
     "52_week_high": 812.2,
     "52_week_low": 476.45,
-    "dividend_yield": 1.23
+    "dividend_yield": 1.24
   }
 }

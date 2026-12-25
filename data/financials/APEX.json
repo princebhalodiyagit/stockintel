@@ -1,14 +1,14 @@
 {
   "ticker": "APEX",
-  "collected_at": "2026-12-24 07:44:34",
+  "collected_at": "2026-12-25 07:56:53",
   "company_info": {
     "name": "Apex Frozen Foods Limited",
     "sector": "Consumer Defensive",
     "industry": "Farm Products",
-    "market_cap": 11092188160,
-    "current_price": 354.95,
-    "pe_ratio": 27.730469,
-    "pb_ratio": 2.0304208,
+    "market_cap": 11007812608,
+    "current_price": 352.25,
+    "pe_ratio": 27.519531,
+    "pb_ratio": 2.0149758,
     "roe": 0.07911,
     "debt_to_equity": 3.789,
     "revenue": 9648800768,
@@ -16,6 +16,6 @@
     "eps": 12.8,
     "52_week_high": 514.5,
     "52_week_low": 251.7,
-    "dividend_yield": 0.69
+    "dividend_yield": 0.71
   }
 }

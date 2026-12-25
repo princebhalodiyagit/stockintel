@@ -1,14 +1,14 @@
 {
   "ticker": "TNPETRO",
-  "collected_at": "2026-12-24 08:19:49",
+  "collected_at": "2026-12-25 08:27:02",
   "company_info": {
     "name": "Tamilnadu Petroproducts Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 8934167552,
-    "current_price": 99.3,
-    "pe_ratio": 5.161123,
-    "pb_ratio": 0.7763332,
+    "market_cap": 8951261184,
+    "current_price": 99.49,
+    "pe_ratio": 5.170998,
+    "pb_ratio": 0.7778186,
     "roe": 0.16271,
     "debt_to_equity": 20.805,
     "revenue": 22630117376,
@@ -16,6 +16,6 @@
     "eps": 19.24,
     "52_week_high": 146.99,
     "52_week_low": 78.67,
-    "dividend_yield": 1.49
+    "dividend_yield": 1.51
   }
 }

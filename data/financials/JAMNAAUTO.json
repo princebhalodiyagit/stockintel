@@ -1,14 +1,14 @@
 {
   "ticker": "JAMNAAUTO",
-  "collected_at": "2026-12-24 08:00:17",
+  "collected_at": "2026-12-25 08:10:25",
   "company_info": {
     "name": "Jamna Auto Industries Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 46312493056,
-    "current_price": 115.76,
-    "pe_ratio": 18.492012,
-    "pb_ratio": 3.8857374,
+    "market_cap": 46200475648,
+    "current_price": 115.48,
+    "pe_ratio": 18.447285,
+    "pb_ratio": 3.8763385,
     "roe": 0.22482,
     "debt_to_equity": 22.933,
     "revenue": 29044051968,
@@ -16,6 +16,6 @@
     "eps": 6.26,
     "52_week_high": 156.0,
     "52_week_low": 109.22,
-    "dividend_yield": 2.17
+    "dividend_yield": 2.16
   }
 }

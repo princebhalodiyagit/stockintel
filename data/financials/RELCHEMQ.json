@@ -1,14 +1,14 @@
 {
   "ticker": "RELCHEMQ",
-  "collected_at": "2026-12-24 08:12:19",
+  "collected_at": "2026-12-25 08:20:36",
   "company_info": {
     "name": "Reliance Chemotex Industries Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 926349568,
-    "current_price": 122.8,
-    "pe_ratio": 10.915556,
-    "pb_ratio": 0.62300557,
+    "market_cap": 928084544,
+    "current_price": 123.03,
+    "pe_ratio": 10.936,
+    "pb_ratio": 0.62417245,
     "roe": 0.05886,
     "debt_to_equity": 179.626,
     "revenue": 3877486080,
@@ -16,6 +16,6 @@
     "eps": 11.25,
     "52_week_high": 151.57,
     "52_week_low": 102.0,
-    "dividend_yield": 0.39
+    "dividend_yield": 0.41
   }
 }

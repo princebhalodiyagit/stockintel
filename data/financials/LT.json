@@ -1,14 +1,14 @@
 {
   "ticker": "LT",
-  "collected_at": "2026-12-24 08:03:46",
+  "collected_at": "2026-12-25 08:13:22",
   "company_info": {
     "name": "Larsen & Toubro Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 5812573437952,
-    "current_price": 4224.6,
-    "pe_ratio": 32.54198,
-    "pb_ratio": 5.1424317,
+    "market_cap": 5806244233216,
+    "current_price": 4220.0,
+    "pe_ratio": 32.506546,
+    "pb_ratio": 5.136832,
     "roe": 0.17875,
     "debt_to_equity": 105.287,
     "revenue": 3085891796992,
@@ -16,6 +16,6 @@
     "eps": 129.82,
     "52_week_high": 4440.0,
     "52_week_low": 3288.1,
-    "dividend_yield": 0.89
+    "dividend_yield": 0.9
   }
 }

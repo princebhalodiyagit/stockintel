@@ -1,14 +1,14 @@
 {
   "ticker": "VLSFINANCE",
-  "collected_at": "2026-12-24 08:22:02",
+  "collected_at": "2026-12-25 08:28:57",
   "company_info": {
     "name": "VLS Finance Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 6620584448,
-    "current_price": 210.99,
-    "pe_ratio": 36.190395,
-    "pb_ratio": 0.28440332,
+    "market_cap": 6529586176,
+    "current_price": 208.09,
+    "pe_ratio": 35.692966,
+    "pb_ratio": 0.28049424,
     "roe": 0.00606,
     "debt_to_equity": 0.024,
     "revenue": 258798000,
@@ -16,6 +16,6 @@
     "eps": 5.83,
     "52_week_high": 308.0,
     "52_week_low": 191.0,
-    "dividend_yield": 0.71
+    "dividend_yield": 0.72
   }
 }

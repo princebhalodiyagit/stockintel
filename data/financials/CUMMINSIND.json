@@ -1,14 +1,14 @@
 {
   "ticker": "CUMMINSIND",
-  "collected_at": "2026-12-24 07:50:37",
+  "collected_at": "2026-12-25 08:02:07",
   "company_info": {
     "name": "Cummins India Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 1178100039680,
-    "current_price": 4250.0,
-    "pe_ratio": 52.314133,
-    "pb_ratio": 14.192118,
+    "market_cap": 1169700945920,
+    "current_price": 4219.7,
+    "pe_ratio": 51.941166,
+    "pb_ratio": 14.090937,
     "roe": 0.27812,
     "debt_to_equity": 0.449,
     "revenue": 127933202432,
@@ -16,6 +16,6 @@
     "eps": 81.24,
     "52_week_high": 6100.0,
     "52_week_low": 3883.1,
-    "dividend_yield": 1.54
+    "dividend_yield": 1.56
   }
 }

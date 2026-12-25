@@ -1,14 +1,14 @@
 {
   "ticker": "ACC",
-  "collected_at": "2026-12-24 07:42:35",
+  "collected_at": "2026-12-25 07:55:11",
   "company_info": {
     "name": "ACC Limited",
     "sector": "Basic Materials",
     "industry": "Building Materials",
-    "market_cap": 197082726400,
-    "current_price": 1049.5,
-    "pe_ratio": 22.386946,
-    "pb_ratio": 0.9536601,
+    "market_cap": 196951293952,
+    "current_price": 1048.8,
+    "pe_ratio": 22.372015,
+    "pb_ratio": 0.953024,
     "roe": 0.04344,
     "debt_to_equity": 2.481,
     "revenue": 249716998144,
@@ -16,6 +16,6 @@
     "eps": 46.88,
     "52_week_high": 1778.9,
     "52_week_low": 1017.1,
-    "dividend_yield": 0.71
+    "dividend_yield": 0.72
   }
 }

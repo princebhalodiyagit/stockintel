@@ -1,14 +1,14 @@
 {
   "ticker": "BCPL",
-  "collected_at": "2026-12-24 07:47:08",
+  "collected_at": "2026-12-25 07:59:04",
   "company_info": {
     "name": "BCPL Railway Infrastructure Limited",
     "sector": "Industrials",
     "industry": "Infrastructure Operations",
-    "market_cap": 1038537920,
-    "current_price": 62.1,
-    "pe_ratio": 14.611764,
-    "pb_ratio": 1.0282819,
+    "market_cap": 1048572096,
+    "current_price": 62.7,
+    "pe_ratio": 14.752941,
+    "pb_ratio": 1.0382171,
     "roe": 0.08136,
     "debt_to_equity": 58.452,
     "revenue": 2450920960,
@@ -16,6 +16,6 @@
     "eps": 4.25,
     "52_week_high": 92.0,
     "52_week_low": 59.1,
-    "dividend_yield": 1.61
+    "dividend_yield": 1.59
   }
 }

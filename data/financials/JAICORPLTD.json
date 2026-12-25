@@ -1,14 +1,14 @@
 {
   "ticker": "JAICORPLTD",
-  "collected_at": "2026-12-24 08:00:13",
+  "collected_at": "2026-12-25 08:10:22",
   "company_info": {
     "name": "Jai Corp Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 13950891008,
-    "current_price": 79.49,
-    "pe_ratio": 14.4790535,
-    "pb_ratio": 0.9040043,
+    "market_cap": 13861385216,
+    "current_price": 78.98,
+    "pe_ratio": 14.386158,
+    "pb_ratio": 0.8982043,
     "roe": 0.06397,
     "debt_to_equity": 0.027,
     "revenue": 6261246976,
@@ -16,6 +16,6 @@
     "eps": 5.49,
     "52_week_high": 139.29,
     "52_week_low": 77.99,
-    "dividend_yield": 0.62
+    "dividend_yield": 0.63
   }
 }

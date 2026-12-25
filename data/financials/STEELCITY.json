@@ -1,14 +1,14 @@
 {
   "ticker": "STEELCITY",
-  "collected_at": "2026-12-24 08:17:09",
+  "collected_at": "2026-12-25 08:24:43",
   "company_info": {
     "name": "Steel City Securities Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 1215365760,
-    "current_price": 80.45,
-    "pe_ratio": 7.0818663,
-    "pb_ratio": 0.8318082,
+    "market_cap": 1214610432,
+    "current_price": 80.4,
+    "pe_ratio": 7.077465,
+    "pb_ratio": 0.83129126,
     "roe": 0.12954001,
     "debt_to_equity": 14.282,
     "revenue": 719950976,
@@ -16,6 +16,6 @@
     "eps": 11.36,
     "52_week_high": 94.85,
     "52_week_low": 71.26,
-    "dividend_yield": 4.99
+    "dividend_yield": 4.98
   }
 }

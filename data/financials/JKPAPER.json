@@ -1,14 +1,14 @@
 {
   "ticker": "JKPAPER",
-  "collected_at": "2026-12-24 08:00:45",
+  "collected_at": "2026-12-25 08:10:49",
   "company_info": {
     "name": "JK Paper Limited",
     "sector": "Basic Materials",
     "industry": "Paper & Paper Products",
-    "market_cap": 65501405184,
-    "current_price": 361.25,
-    "pe_ratio": 18.412334,
-    "pb_ratio": 1.1565441,
+    "market_cap": 65646456832,
+    "current_price": 362.05,
+    "pe_ratio": 18.453108,
+    "pb_ratio": 1.1591052,
     "roe": 0.06101,
     "debt_to_equity": 42.61,
     "revenue": 74214596608,
@@ -16,6 +16,6 @@
     "eps": 19.62,
     "52_week_high": 442.0,
     "52_week_low": 304.85,
-    "dividend_yield": 1.15
+    "dividend_yield": 1.1
   }
 }

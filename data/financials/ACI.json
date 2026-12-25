@@ -1,14 +1,14 @@
 {
   "ticker": "ACI",
-  "collected_at": "2026-12-24 07:42:40",
+  "collected_at": "2026-12-25 07:55:15",
   "company_info": {
     "name": "Archean Chemical Industries Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 68954939392,
-    "current_price": 558.5,
-    "pe_ratio": 68.78079,
-    "pb_ratio": 3.5079675,
+    "market_cap": 69121613824,
+    "current_price": 559.85,
+    "pe_ratio": 68.947044,
+    "pb_ratio": 3.5164468,
     "roe": 0.050669998,
     "debt_to_equity": 28.121,
     "revenue": 11800651776,
@@ -16,6 +16,6 @@
     "eps": 8.12,
     "52_week_high": 639.8,
     "52_week_low": 413.8,
-    "dividend_yield": 0.44
+    "dividend_yield": 0.45
   }
 }

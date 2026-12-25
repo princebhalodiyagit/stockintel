@@ -1,14 +1,14 @@
 {
   "ticker": "BAJEL",
-  "collected_at": "2026-12-24 07:46:32",
+  "collected_at": "2026-12-25 07:58:33",
   "company_info": {
     "name": "Bajel Projects Limited",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Electric",
-    "market_cap": 15844695040,
-    "current_price": 136.95,
-    "pe_ratio": 66.159424,
-    "pb_ratio": 2.2214472,
+    "market_cap": 15791475712,
+    "current_price": 136.49,
+    "pe_ratio": 65.9372,
+    "pb_ratio": 2.2139857,
     "roe": 0.03467,
     "debt_to_equity": 54.775,
     "revenue": 26510983168,
@@ -16,6 +16,6 @@
     "eps": 2.07,
     "52_week_high": 215.5,
     "52_week_low": 135.1,
-    "dividend_yield": 0.43
+    "dividend_yield": 0.44
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "EMAMIPAP",
-  "collected_at": "2026-12-24 07:52:53",
+  "collected_at": "2026-12-25 08:04:06",
   "company_info": {
     "name": "Emami Paper Mills Limited",
     "sector": "Basic Materials",
     "industry": "Paper & Paper Products",
-    "market_cap": 6847887360,
-    "current_price": 113.19,
-    "pe_ratio": 5.916885,
-    "pb_ratio": 1.374132,
+    "market_cap": 6803722752,
+    "current_price": 112.46,
+    "pe_ratio": 5.8787246,
+    "pb_ratio": 1.3652697,
     "roe": 0.24094999,
     "debt_to_equity": 182.948,
     "revenue": 21468000256,
@@ -16,6 +16,6 @@
     "eps": 19.13,
     "52_week_high": 133.7,
     "52_week_low": 55.0,
-    "dividend_yield": 2.99
+    "dividend_yield": 2.85
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "CARRARO",
-  "collected_at": "2026-12-24 07:48:55",
+  "collected_at": "2026-12-25 08:00:38",
   "company_info": {
     "name": "Carraro India Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 36819898368,
-    "current_price": 647.65,
-    "pe_ratio": 27.03047,
-    "pb_ratio": 6.2193904,
+    "market_cap": 36373610496,
+    "current_price": 639.8,
+    "pe_ratio": 26.702839,
+    "pb_ratio": 6.1440063,
     "roe": 0.25120002,
     "debt_to_equity": 33.511,
     "revenue": 24174510080,
@@ -16,6 +16,6 @@
     "eps": 23.96,
     "52_week_high": 689.9,
     "52_week_low": 416.0,
-    "dividend_yield": 1.08
+    "dividend_yield": 1.06
   }
 }

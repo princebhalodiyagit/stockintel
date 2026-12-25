@@ -1,14 +1,14 @@
 {
   "ticker": "MASTEK",
-  "collected_at": "2026-12-24 08:04:56",
+  "collected_at": "2026-12-25 08:14:21",
   "company_info": {
     "name": "Mastek Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 47602774016,
-    "current_price": 1534.7,
-    "pe_ratio": 11.2424,
-    "pb_ratio": 1.4916538,
+    "market_cap": 46951403520,
+    "current_price": 1513.7,
+    "pe_ratio": 11.088565,
+    "pb_ratio": 1.4712428,
     "roe": 0.14526,
     "debt_to_equity": 11.881,
     "revenue": 38476099584,
@@ -16,6 +16,6 @@
     "eps": 136.51,
     "52_week_high": 2243.0,
     "52_week_low": 1334.2,
-    "dividend_yield": 1.57
+    "dividend_yield": 1.59
   }
 }

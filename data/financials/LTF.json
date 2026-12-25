@@ -1,14 +1,14 @@
 {
   "ticker": "LTF",
-  "collected_at": "2026-12-24 08:03:47",
+  "collected_at": "2026-12-25 08:13:23",
   "company_info": {
     "name": "L&T Finance Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 653983744000,
-    "current_price": 260.9,
-    "pe_ratio": 19.1416,
-    "pb_ratio": 2.2345748,
+    "market_cap": 656866344960,
+    "current_price": 262.05,
+    "pe_ratio": 19.225971,
+    "pb_ratio": 2.2444243,
     "roe": 0.12331,
     "debt_to_equity": 422.732,
     "revenue": 103110098944,
@@ -16,6 +16,6 @@
     "eps": 13.63,
     "52_week_high": 338.6,
     "52_week_low": 229.2,
-    "dividend_yield": 1.07
+    "dividend_yield": 1.05
   }
 }
