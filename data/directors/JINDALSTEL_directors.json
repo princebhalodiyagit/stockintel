@@ -1,7 +1,7 @@
 {
   "ticker": "JINDALSTEL",
   "company": "JINDAL STEEL LIMITED",
-  "collected_at": "2026-12-25 08:10:40",
+  "collected_at": "2026-12-26 07:52:22",
   "directors": [
     {
       "name": "Mr. Vivek Kumar Mittal",
@@ -15,13 +15,6 @@
       "role": "President",
       "age": 50,
       "year_born": 1975,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Anirban  Basu",
-      "role": "President and Head of Supply Chain & Logistics",
-      "age": 49,
-      "year_born": 1976,
       "total_pay": "N/A"
     },
     {
@@ -71,6 +64,13 @@
       "role": "Executive Vice President",
       "age": 51,
       "year_born": 1974,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Ashok  Mahunta",
+      "role": "Executive Vice President",
+      "age": 56,
+      "year_born": 1969,
       "total_pay": "N/A"
     }
   ]
