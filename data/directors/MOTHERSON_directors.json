@@ -1,7 +1,7 @@
 {
   "ticker": "MOTHERSON",
   "company": "Samvardhana Motherson International Limited",
-  "collected_at": "2026-12-26 07:56:59",
+  "collected_at": "2026-12-27 07:54:29",
   "directors": [
     {
       "name": "Mr. Pankaj K. Mital",
@@ -15,6 +15,13 @@
       "role": "Group Chief Financial Officer",
       "age": 43,
       "year_born": 1982,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Dr. Charavanakumara  Gurumurthy",
+      "role": "Group Chief Technology Officer",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     },
     {
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Vishal  Kabadi",
       "role": "President of Lighting, Electronics & Metal Division - Motherson Group",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. N. R. Sumanth",
-      "role": "Chief Operating Officer of Motherson Innovative Engineering Solutions",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
