@@ -1,14 +1,14 @@
 {
   "ticker": "CHEMCON",
-  "collected_at": "2026-12-28 08:42:28",
+  "collected_at": "2026-12-29 08:48:04",
   "company_info": {
     "name": "Chemcon Speciality Chemicals Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 6164214272,
-    "current_price": 168.28,
-    "pe_ratio": 20.80099,
-    "pb_ratio": 1.2917984,
+    "market_cap": 6064212480,
+    "current_price": 165.55,
+    "pe_ratio": 20.463535,
+    "pb_ratio": 1.2708416,
     "roe": 0.06047,
     "debt_to_equity": 5.705,
     "revenue": 2646822912,
@@ -16,6 +16,6 @@
     "eps": 8.09,
     "52_week_high": 235.0,
     "52_week_low": 125.0,
-    "dividend_yield": 7.68
+    "dividend_yield": 7.79
   }
 }

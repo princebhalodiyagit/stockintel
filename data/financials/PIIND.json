@@ -1,14 +1,14 @@
 {
   "ticker": "PIIND",
-  "collected_at": "2026-12-28 09:00:30",
+  "collected_at": "2026-12-29 09:09:17",
   "company_info": {
     "name": "PI Industries Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 195185115136,
-    "current_price": 1286.6,
-    "pe_ratio": 22.23259,
-    "pb_ratio": 1.704641,
+    "market_cap": 193349484544,
+    "current_price": 1274.6,
+    "pe_ratio": 22.0235,
+    "pb_ratio": 1.6886095,
     "roe": 0.07879,
     "debt_to_equity": 2.615,
     "revenue": 63450001408,
@@ -16,6 +16,6 @@
     "eps": 57.87,
     "52_week_high": 3400.0,
     "52_week_low": 1270.0,
-    "dividend_yield": 1.17
+    "dividend_yield": 1.16
   }
 }

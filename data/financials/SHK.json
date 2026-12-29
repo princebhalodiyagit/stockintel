@@ -1,14 +1,14 @@
 {
   "ticker": "SHK",
-  "collected_at": "2026-12-28 09:05:21",
+  "collected_at": "2026-12-29 09:14:50",
   "company_info": {
     "name": "S H Kelkar and Company Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 16905331712,
-    "current_price": 122.13,
-    "pe_ratio": 17.881405,
-    "pb_ratio": 1.1884512,
+    "market_cap": 16843042816,
+    "current_price": 121.68,
+    "pe_ratio": 17.81552,
+    "pb_ratio": 1.1840723,
     "roe": 0.06871,
     "debt_to_equity": 81.836,
     "revenue": 25314899968,
@@ -16,6 +16,6 @@
     "eps": 6.83,
     "52_week_high": 186.82,
     "52_week_low": 111.98,
-    "dividend_yield": 0.8
+    "dividend_yield": 0.82
   }
 }

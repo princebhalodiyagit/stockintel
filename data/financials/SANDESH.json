@@ -1,14 +1,14 @@
 {
   "ticker": "SANDESH",
-  "collected_at": "2026-12-28 09:04:02",
+  "collected_at": "2026-12-29 09:13:24",
   "company_info": {
     "name": "The Sandesh Limited",
     "sector": "Communication Services",
     "industry": "Publishing",
-    "market_cap": 7175811072,
-    "current_price": 948.0,
-    "pe_ratio": 7.074627,
-    "pb_ratio": 0.47110504,
+    "market_cap": 7142127104,
+    "current_price": 943.55,
+    "pe_ratio": 7.0414176,
+    "pb_ratio": 0.46889365,
     "roe": 0.06913,
     "debt_to_equity": "N/A",
     "revenue": 9285578752,
@@ -16,6 +16,6 @@
     "eps": 134.0,
     "52_week_high": 1270.0,
     "52_week_low": 811.0,
-    "dividend_yield": 0.52
+    "dividend_yield": 0.53
   }
 }

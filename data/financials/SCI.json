@@ -1,14 +1,14 @@
 {
   "ticker": "SCI",
-  "collected_at": "2026-12-28 09:04:38",
+  "collected_at": "2026-12-29 09:14:00",
   "company_info": {
     "name": "The Shipping Corporation of India Limited",
     "sector": "Industrials",
     "industry": "Marine Shipping",
-    "market_cap": 101087698944,
-    "current_price": 217.02,
-    "pe_ratio": 5.0376043,
-    "pb_ratio": 0.9812539,
+    "market_cap": 100333101056,
+    "current_price": 215.4,
+    "pe_ratio": 4.9999995,
+    "pb_ratio": 0.97392905,
     "roe": 0.21306999,
     "debt_to_equity": 24.422,
     "revenue": 72621703168,
@@ -16,6 +16,6 @@
     "eps": 43.08,
     "52_week_high": 368.75,
     "52_week_low": 195.55,
-    "dividend_yield": 3.9
+    "dividend_yield": 3.92
   }
 }

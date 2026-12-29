@@ -1,14 +1,14 @@
 {
   "ticker": "BAJAJST",
-  "collected_at": "2026-12-28 08:39:50",
+  "collected_at": "2026-12-29 08:44:56",
   "company_info": {
     "name": "Bajaj Steel Industries Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 5906160128,
-    "current_price": 283.95,
-    "pe_ratio": 36.357235,
-    "pb_ratio": 1.3748741,
+    "market_cap": 5896800256,
+    "current_price": 283.5,
+    "pe_ratio": 36.299618,
+    "pb_ratio": 1.3726952,
     "roe": 0.03712,
     "debt_to_equity": 15.078,
     "revenue": 5175943168,
@@ -16,6 +16,6 @@
     "eps": 7.81,
     "52_week_high": 378.0,
     "52_week_low": 243.0,
-    "dividend_yield": 0.36
+    "dividend_yield": 0.35
   }
 }

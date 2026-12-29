@@ -1,14 +1,14 @@
 {
   "ticker": "PFC",
-  "collected_at": "2026-12-28 09:00:16",
+  "collected_at": "2026-12-29 09:09:02",
   "company_info": {
     "name": "Power Finance Corporation Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 1016596267008,
-    "current_price": 308.05,
-    "pe_ratio": 3.859792,
-    "pb_ratio": 0.6921554,
+    "market_cap": 1011151142912,
+    "current_price": 306.4,
+    "pe_ratio": 3.839118,
+    "pb_ratio": 0.6884481,
     "roe": 0.18652001,
     "debt_to_equity": 531.392,
     "revenue": 535084302336,
@@ -16,6 +16,6 @@
     "eps": 79.81,
     "52_week_high": 486.5,
     "52_week_low": 299.0,
-    "dividend_yield": 5.38
+    "dividend_yield": 5.31
   }
 }

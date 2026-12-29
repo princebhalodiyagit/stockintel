@@ -1,7 +1,7 @@
 {
   "ticker": "BIRLACORPN",
   "company": "Birla Corporation Limited",
-  "collected_at": "2026-12-28 08:40:59",
+  "collected_at": "2026-12-29 08:46:18",
   "directors": [
     {
       "name": "Mr. Sandip Ranjan Ghose",
@@ -23,13 +23,6 @@
       "age": 60,
       "year_born": 1965,
       "total_pay": 14499000
-    },
-    {
-      "name": "Mr. Himanshu Kumar Gupta",
-      "role": "Chief Information Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
     },
     {
       "name": "Mr. Rajesh  Kakkar",
@@ -71,6 +64,13 @@
       "role": "Unit Head of Mukutban & Vice President of Mukutban Unit",
       "age": 56,
       "year_born": 1969,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Rajeev  Bhalla",
+      "role": "Unit Head of Birla Jute Mills",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

@@ -1,18 +1,11 @@
 {
   "ticker": "KOLTEPATIL",
   "company": "Kolte - Patil Developers Limited",
-  "collected_at": "2026-12-28 08:53:49",
+  "collected_at": "2026-12-29 09:01:26",
   "directors": [
     {
-      "name": "Mr. Ravi Prakash Porwal",
-      "role": "Group Chief Financial Officer",
-      "age": 45,
-      "year_born": 1980,
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Sunil Kumar Tibra",
-      "role": "Senior Vice President of Finance & Accounts",
+      "name": "Mr. Sunil Kumar Tibra",
+      "role": "Interim CFO and SVP of Finance & Accounts",
       "age": 35,
       "year_born": 1990,
       "total_pay": "N/A"
@@ -71,6 +64,13 @@
       "role": "Vice President of Investor Relations",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Mahendra Kumar Chauhan",
+      "role": "Business Head of Mumbai",
+      "age": 40,
+      "year_born": 1985,
       "total_pay": "N/A"
     }
   ]

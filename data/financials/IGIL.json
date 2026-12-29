@@ -1,14 +1,14 @@
 {
   "ticker": "IGIL",
-  "collected_at": "2026-12-28 08:50:22",
+  "collected_at": "2026-12-29 08:57:22",
   "company_info": {
     "name": "International Gemological Institute Limited",
     "sector": "Basic Materials",
     "industry": "Other Precious Metals & Mining",
-    "market_cap": 198707019776,
-    "current_price": 459.8,
-    "pe_ratio": 30.879784,
-    "pb_ratio": 11.349163,
+    "market_cap": 198426116096,
+    "current_price": 459.15,
+    "pe_ratio": 30.83613,
+    "pb_ratio": 11.333119,
     "roe": "N/A",
     "debt_to_equity": 8.552,
     "revenue": 14570279936,
@@ -16,6 +16,6 @@
     "eps": 14.89,
     "52_week_high": 507.35,
     "52_week_low": 287.0,
-    "dividend_yield": 1.1
+    "dividend_yield": 1.11
   }
 }

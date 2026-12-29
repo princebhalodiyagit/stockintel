@@ -1,15 +1,8 @@
 {
   "ticker": "JUSTDIAL",
   "company": "Just Dial Limited",
-  "collected_at": "2026-12-28 08:52:51",
+  "collected_at": "2026-12-29 09:00:16",
   "directors": [
-    {
-      "name": "Mr. Venkatachalam Sthanu-Subramani Mani",
-      "role": "Founder & Executive Director",
-      "age": 59,
-      "year_born": 1966,
-      "total_pay": 30000000
-    },
     {
       "name": "Mr. Dinesh  Taluja",
       "role": "Chief Financial Officer",
@@ -71,6 +64,13 @@
       "role": "Chief Business Officer of North & East",
       "age": 52,
       "year_born": 1973,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Vishal  Parikh",
+      "role": "Chief Product Officer",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

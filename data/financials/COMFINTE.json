@@ -1,14 +1,14 @@
 {
   "ticker": "COMFINTE",
-  "collected_at": "2026-12-28 08:42:57",
+  "collected_at": "2026-12-29 08:48:38",
   "company_info": {
     "name": "Comfort Intech Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 1721266944,
-    "current_price": 5.38,
-    "pe_ratio": 67.25,
-    "pb_ratio": 0.961401,
+    "market_cap": 1666877440,
+    "current_price": 5.21,
+    "pe_ratio": 65.125,
+    "pb_ratio": 0.9310221,
     "roe": -0.01802,
     "debt_to_equity": 9.963,
     "revenue": 1484235008,
@@ -16,6 +16,6 @@
     "eps": 0.08,
     "52_week_high": 11.19,
     "52_week_low": 4.75,
-    "dividend_yield": 0.97
+    "dividend_yield": 0.93
   }
 }

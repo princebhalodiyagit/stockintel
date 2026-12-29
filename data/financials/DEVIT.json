@@ -1,14 +1,14 @@
 {
   "ticker": "DEVIT",
-  "collected_at": "2026-12-28 08:44:10",
+  "collected_at": "2026-12-29 08:50:05",
   "company_info": {
     "name": "Dev Information Technology Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 919210816,
-    "current_price": 16.13,
-    "pe_ratio": 15.970296,
-    "pb_ratio": 0.75303453,
+    "market_cap": 889577280,
+    "current_price": 15.61,
+    "pe_ratio": 15.455445,
+    "pb_ratio": 0.72875816,
     "roe": 0.05061,
     "debt_to_equity": 17.057,
     "revenue": 2047655040,
@@ -16,6 +16,6 @@
     "eps": 1.01,
     "52_week_high": 40.99,
     "52_week_low": 15.45,
-    "dividend_yield": 0.61
+    "dividend_yield": 0.62
   }
 }

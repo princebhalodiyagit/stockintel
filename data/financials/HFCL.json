@@ -1,14 +1,14 @@
 {
   "ticker": "HFCL",
-  "collected_at": "2026-12-28 08:49:23",
+  "collected_at": "2026-12-29 08:56:14",
   "company_info": {
     "name": "HFCL Limited",
     "sector": "Technology",
     "industry": "Communication Equipment",
-    "market_cap": 265378332672,
-    "current_price": 173.42,
-    "pe_ratio": 30.26527,
-    "pb_ratio": 4.7007484,
+    "market_cap": 267949178880,
+    "current_price": 175.1,
+    "pe_ratio": 30.558466,
+    "pb_ratio": 4.746287,
     "roe": 0.18656,
     "debt_to_equity": 33.675,
     "revenue": 74916798464,
@@ -16,6 +16,6 @@
     "eps": 5.73,
     "52_week_high": 282.25,
     "52_week_low": 59.82,
-    "dividend_yield": 0.12
+    "dividend_yield": 0.11
   }
 }

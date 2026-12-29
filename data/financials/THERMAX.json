@@ -1,14 +1,14 @@
 {
   "ticker": "THERMAX",
-  "collected_at": "2026-12-28 09:09:14",
+  "collected_at": "2026-12-29 09:19:09",
   "company_info": {
     "name": "Thermax Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 300129878016,
-    "current_price": 2664.3,
-    "pe_ratio": 51.04023,
-    "pb_ratio": 5.4713025,
+    "market_cap": 299217387520,
+    "current_price": 2656.2,
+    "pe_ratio": 50.885056,
+    "pb_ratio": 5.4546685,
     "roe": 0.11047,
     "debt_to_equity": 52.661,
     "revenue": 111213199360,
@@ -16,6 +16,6 @@
     "eps": 52.2,
     "52_week_high": 5277.8,
     "52_week_low": 2640.1,
-    "dividend_yield": 0.52
+    "dividend_yield": 0.53
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "ESABINDIA",
-  "collected_at": "2026-12-28 08:45:47",
+  "collected_at": "2026-12-29 08:52:02",
   "company_info": {
     "name": "ESAB India Limited",
     "sector": "Industrials",
     "industry": "Tools & Accessories",
-    "market_cap": 76826566656,
-    "current_price": 4991.0,
-    "pe_ratio": 40.081917,
-    "pb_ratio": 15.459622,
+    "market_cap": 76657238016,
+    "current_price": 4980.0,
+    "pe_ratio": 39.993576,
+    "pb_ratio": 15.4255495,
     "roe": 0.41955003,
     "debt_to_equity": 0.616,
     "revenue": 16197300224,
@@ -16,6 +16,6 @@
     "eps": 124.52,
     "52_week_high": 7319.5,
     "52_week_low": 4900.0,
-    "dividend_yield": 1.91
+    "dividend_yield": 1.9
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "SIS",
-  "collected_at": "2026-12-28 09:05:58",
+  "collected_at": "2026-12-29 09:15:31",
   "company_info": {
     "name": "SIS Limited",
     "sector": "Industrials",
     "industry": "Security & Protection Services",
-    "market_cap": 48245346304,
-    "current_price": 352.95,
-    "pe_ratio": 28.532742,
-    "pb_ratio": 1.836378,
+    "market_cap": 48805781504,
+    "current_price": 357.05,
+    "pe_ratio": 28.864187,
+    "pb_ratio": 1.8577099,
     "roe": 0.06761,
     "debt_to_equity": 75.599,
     "revenue": 180941094912,
@@ -16,6 +16,6 @@
     "eps": 12.37,
     "52_week_high": 480.95,
     "52_week_low": 257.05,
-    "dividend_yield": 3.89
+    "dividend_yield": 3.95
   }
 }

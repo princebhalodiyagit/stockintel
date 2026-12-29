@@ -1,14 +1,14 @@
 {
   "ticker": "TMCV",
-  "collected_at": "2026-12-28 09:09:35",
+  "collected_at": "2026-12-29 09:19:34",
   "company_info": {
     "name": "Tata Motors Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 1446809829376,
-    "current_price": 392.85,
-    "pe_ratio": 22.906706,
-    "pb_ratio": 9.472428,
+    "market_cap": 1443679436800,
+    "current_price": 392.0,
+    "pe_ratio": 22.857143,
+    "pb_ratio": 9.451933,
     "roe": "N/A",
     "debt_to_equity": 24.605,
     "revenue": 939510005760,
@@ -16,6 +16,6 @@
     "eps": 17.15,
     "52_week_high": 509.0,
     "52_week_low": 357.05,
-    "dividend_yield": 1.0
+    "dividend_yield": 1.01
   }
 }

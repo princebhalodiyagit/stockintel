@@ -1,14 +1,14 @@
 {
   "ticker": "ORBTEXP",
-  "collected_at": "2026-12-28 08:59:23",
+  "collected_at": "2026-12-29 09:08:03",
   "company_info": {
     "name": "Orbit Exports Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 6671426048,
-    "current_price": 260.0,
-    "pe_ratio": 13.81509,
-    "pb_ratio": 2.0697505,
+    "market_cap": 6491810304,
+    "current_price": 253.0,
+    "pe_ratio": 13.443146,
+    "pb_ratio": 2.0140264,
     "roe": 0.15851,
     "debt_to_equity": 9.672,
     "revenue": 2657184000,
@@ -16,6 +16,6 @@
     "eps": 18.82,
     "52_week_high": 289.0,
     "52_week_low": 135.0,
-    "dividend_yield": 0.38
+    "dividend_yield": 0.39
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "INDPRUD",
-  "collected_at": "2026-12-28 08:51:00",
+  "collected_at": "2026-12-29 08:58:07",
   "company_info": {
     "name": "Industrial And Prudential Investment Company Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 10138831872,
-    "current_price": 6050.0,
-    "pe_ratio": 16.933498,
-    "pb_ratio": 1.1399918,
+    "market_cap": 10196648960,
+    "current_price": 6084.5,
+    "pe_ratio": 17.03006,
+    "pb_ratio": 1.1464925,
     "roe": 0.06887,
     "debt_to_equity": "N/A",
     "revenue": 79087000,
@@ -16,6 +16,6 @@
     "eps": 357.28,
     "52_week_high": 6515.0,
     "52_week_low": 5152.5,
-    "dividend_yield": 2.03
+    "dividend_yield": 1.98
   }
 }

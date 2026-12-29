@@ -1,14 +1,14 @@
 {
   "ticker": "BANKINDIA",
-  "collected_at": "2026-12-28 08:40:08",
+  "collected_at": "2026-12-29 08:45:18",
   "company_info": {
     "name": "Bank of India",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 723327844352,
-    "current_price": 158.88,
-    "pe_ratio": 5.7816596,
-    "pb_ratio": 0.76892924,
+    "market_cap": 722280710144,
+    "current_price": 158.65,
+    "pe_ratio": 5.7732897,
+    "pb_ratio": 0.76781607,
     "roe": 0.1407,
     "debt_to_equity": "N/A",
     "revenue": 350079385600,
@@ -16,6 +16,6 @@
     "eps": 27.48,
     "52_week_high": 184.0,
     "52_week_low": 123.64,
-    "dividend_yield": 2.87
+    "dividend_yield": 2.92
   }
 }

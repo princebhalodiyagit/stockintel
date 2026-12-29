@@ -1,14 +1,14 @@
 {
   "ticker": "BEL",
-  "collected_at": "2026-12-28 08:40:28",
+  "collected_at": "2026-12-29 08:45:41",
   "company_info": {
     "name": "Bharat Electronics Limited",
     "sector": "Industrials",
     "industry": "Aerospace & Defense",
-    "market_cap": 3018207789056,
-    "current_price": 412.9,
-    "pe_ratio": 47.188572,
-    "pb_ratio": 11.477734,
+    "market_cap": 2919160348672,
+    "current_price": 399.35,
+    "pe_ratio": 45.64,
+    "pb_ratio": 11.101073,
     "roe": 0.26748,
     "debt_to_equity": 0.324,
     "revenue": 302529806336,
@@ -16,6 +16,6 @@
     "eps": 8.75,
     "52_week_high": 473.45,
     "52_week_low": 354.55,
-    "dividend_yield": 0.61
+    "dividend_yield": 0.6
   }
 }

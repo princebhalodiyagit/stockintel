@@ -1,14 +1,14 @@
 {
   "ticker": "CRAMC",
-  "collected_at": "2026-12-28 08:43:15",
+  "collected_at": "2026-12-29 08:48:59",
   "company_info": {
     "name": "Canara Robeco Asset Management Company Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 42330337280,
-    "current_price": 212.27,
-    "pe_ratio": 18.49042,
-    "pb_ratio": 5.062606,
+    "market_cap": 41919537152,
+    "current_price": 210.21,
+    "pe_ratio": 18.310976,
+    "pb_ratio": 5.0134754,
     "roe": 0.30228,
     "debt_to_equity": 3.043,
     "revenue": 4992939008,
@@ -16,6 +16,6 @@
     "eps": 11.48,
     "52_week_high": 324.7,
     "52_week_low": 199.26,
-    "dividend_yield": 2.15
+    "dividend_yield": 2.12
   }
 }

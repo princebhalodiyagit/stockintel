@@ -1,14 +1,14 @@
 {
   "ticker": "IPL",
-  "collected_at": "2026-12-28 08:51:30",
+  "collected_at": "2026-12-29 08:58:41",
   "company_info": {
     "name": "India Pesticides Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 13608870912,
-    "current_price": 118.17,
-    "pe_ratio": 14.393422,
-    "pb_ratio": 1.3058614,
+    "market_cap": 13531711488,
+    "current_price": 117.5,
+    "pe_ratio": 14.311815,
+    "pb_ratio": 1.2984574,
     "roe": 0.09449001,
     "debt_to_equity": 8.4,
     "revenue": 9723599872,
@@ -16,6 +16,6 @@
     "eps": 8.21,
     "52_week_high": 194.05,
     "52_week_low": 105.5,
-    "dividend_yield": 0.64
+    "dividend_yield": 0.63
   }
 }

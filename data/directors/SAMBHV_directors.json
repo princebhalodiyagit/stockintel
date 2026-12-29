@@ -1,7 +1,7 @@
 {
   "ticker": "SAMBHV",
   "company": "Sambhv Steel Tubes Limited",
-  "collected_at": "2026-12-28 09:03:57",
+  "collected_at": "2026-12-29 09:13:18",
   "directors": [
     {
       "name": "Mr. Suresh Kumar Goyal",
@@ -30,13 +30,6 @@
       "age": 36,
       "year_born": 1989,
       "total_pay": 11000000
-    },
-    {
-      "name": "Mr. Niraj  Shrivastava",
-      "role": "Company Secretary & Compliance Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
     },
     {
       "name": "Mr. Saurabh  Patil",
@@ -69,6 +62,13 @@
     {
       "name": "Mr. Shekhar  Bhatt",
       "role": "Sales Head - Pipe Division",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Pushpendra Singh Baghel",
+      "role": "Vice President of Direct Reduced Iron & Power",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

@@ -1,14 +1,14 @@
 {
   "ticker": "KSB",
-  "collected_at": "2026-12-28 08:54:15",
+  "collected_at": "2026-12-29 09:01:59",
   "company_info": {
     "name": "KSB Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 106720845824,
-    "current_price": 613.2,
-    "pe_ratio": 44.72648,
-    "pb_ratio": 6.2804704,
+    "market_cap": 106703437824,
+    "current_price": 613.1,
+    "pe_ratio": 44.71918,
+    "pb_ratio": 6.2794456,
     "roe": "N/A",
     "debt_to_equity": 0.371,
     "revenue": 28487280640,
@@ -16,6 +16,6 @@
     "eps": 13.71,
     "52_week_high": 1028.3,
     "52_week_low": 601.1,
-    "dividend_yield": 0.73
+    "dividend_yield": 0.72
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "GOLDIAM",
-  "collected_at": "2026-12-28 08:47:56",
+  "collected_at": "2026-12-29 08:54:31",
   "company_info": {
     "name": "Goldiam International Limited",
     "sector": "Consumer Cyclical",
     "industry": "Luxury Goods",
-    "market_cap": 41915101184,
-    "current_price": 278.4,
-    "pe_ratio": 15.509748,
-    "pb_ratio": 3.3768375,
+    "market_cap": 41470959616,
+    "current_price": 275.45,
+    "pe_ratio": 15.345404,
+    "pb_ratio": 3.3410559,
     "roe": 0.20162001,
     "debt_to_equity": 4.416,
     "revenue": 11621310464,
@@ -16,6 +16,6 @@
     "eps": 17.95,
     "52_week_high": 398.2,
     "52_week_low": 198.75,
-    "dividend_yield": 1.44
+    "dividend_yield": 1.47
   }
 }

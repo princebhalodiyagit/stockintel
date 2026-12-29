@@ -1,14 +1,14 @@
 {
   "ticker": "SIL",
-  "collected_at": "2026-12-28 09:05:46",
+  "collected_at": "2026-12-29 09:15:18",
   "company_info": {
     "name": "Standard Industries Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 883236288,
-    "current_price": 13.73,
-    "pe_ratio": 1.4096509,
-    "pb_ratio": 0.4707859,
+    "market_cap": 907038080,
+    "current_price": 14.1,
+    "pe_ratio": 1.4476386,
+    "pb_ratio": 0.4834728,
     "roe": 0.39266,
     "debt_to_equity": 1.586,
     "revenue": 2177573888,
@@ -16,6 +16,6 @@
     "eps": 9.74,
     "52_week_high": 22.3,
     "52_week_low": 11.7,
-    "dividend_yield": 3.63
+    "dividend_yield": 3.67
   }
 }

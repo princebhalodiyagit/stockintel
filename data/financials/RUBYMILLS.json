@@ -1,14 +1,14 @@
 {
   "ticker": "RUBYMILLS",
-  "collected_at": "2026-12-28 09:03:28",
+  "collected_at": "2026-12-29 09:12:45",
   "company_info": {
     "name": "The Ruby Mills Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 12881088512,
-    "current_price": 385.2,
-    "pe_ratio": 15.761047,
-    "pb_ratio": 1.7690905,
+    "market_cap": 12779096064,
+    "current_price": 382.15,
+    "pe_ratio": 15.636251,
+    "pb_ratio": 1.7550828,
     "roe": 0.11959,
     "debt_to_equity": 62.165,
     "revenue": 4001723904,
@@ -16,6 +16,6 @@
     "eps": 24.44,
     "52_week_high": 583.75,
     "52_week_low": 169.02,
-    "dividend_yield": 0.63
+    "dividend_yield": 0.65
   }
 }
