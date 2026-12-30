@@ -1,14 +1,14 @@
 {
   "ticker": "DCBBANK",
-  "collected_at": "2026-12-29 08:49:40",
+  "collected_at": "2026-12-30 08:25:48",
   "company_info": {
     "name": "DCB Bank Limited",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 64427896832,
-    "current_price": 199.91,
-    "pe_ratio": 7.709603,
-    "pb_ratio": 0.9276136,
+    "market_cap": 63029182464,
+    "current_price": 195.57,
+    "pe_ratio": 7.542229,
+    "pb_ratio": 0.90747535,
     "roe": 0.13009,
     "debt_to_equity": "N/A",
     "revenue": 32763711488,
@@ -16,6 +16,6 @@
     "eps": 25.93,
     "52_week_high": 242.99,
     "52_week_low": 157.95,
-    "dividend_yield": 0.7
+    "dividend_yield": 0.73
   }
 }

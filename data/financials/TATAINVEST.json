@@ -1,14 +1,14 @@
 {
   "ticker": "TATAINVEST",
-  "collected_at": "2026-12-29 09:18:23",
+  "collected_at": "2026-12-30 08:53:16",
   "company_info": {
     "name": "Tata Investment Corporation Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 287887228928,
-    "current_price": 569.0,
-    "pe_ratio": 72.20812,
-    "pb_ratio": 0.9245042,
+    "market_cap": 281891700736,
+    "current_price": 557.15,
+    "pe_ratio": 70.704315,
+    "pb_ratio": 0.9052505,
     "roe": 0.012669999,
     "debt_to_equity": 0.002,
     "revenue": 3780148992,
@@ -16,6 +16,6 @@
     "eps": 7.88,
     "52_week_high": 762.25,
     "52_week_low": 538.85,
-    "dividend_yield": 0.59
+    "dividend_yield": 0.6
   }
 }

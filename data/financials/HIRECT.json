@@ -1,14 +1,14 @@
 {
   "ticker": "HIRECT",
-  "collected_at": "2026-12-29 08:56:32",
+  "collected_at": "2026-12-30 08:32:20",
   "company_info": {
     "name": "Hirect Limited",
     "sector": "Industrials",
     "industry": "Electrical Equipment & Parts",
-    "market_cap": 20995039232,
-    "current_price": 592.1,
-    "pe_ratio": 59.747726,
-    "pb_ratio": 3.0481179,
+    "market_cap": 20415291392,
+    "current_price": 575.75,
+    "pe_ratio": 58.09788,
+    "pb_ratio": 2.9639485,
     "roe": 0.08158,
     "debt_to_equity": 66.331,
     "revenue": 11313380352,
@@ -16,6 +16,6 @@
     "eps": 9.91,
     "52_week_high": 1399.0,
     "52_week_low": 565.2,
-    "dividend_yield": 0.22
+    "dividend_yield": 0.24
   }
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "FABTECH",
   "company": "Fabtech Technologies Limited",
-  "collected_at": "2026-12-29 08:52:26",
+  "collected_at": "2026-12-30 08:28:24",
   "directors": [
     {
       "name": "Mr. Ashwani Kumar Singh",
@@ -16,6 +16,13 @@
       "age": 63,
       "year_born": 1962,
       "total_pay": 5562000
+    },
+    {
+      "name": "Ms. Maitri  Bhayani",
+      "role": "Company Secretary & Compliance Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     },
     {
       "name": "Ms. Saroja Venkatesh Chandan",

@@ -1,14 +1,14 @@
 {
   "ticker": "HYUNDAI",
-  "collected_at": "2026-12-29 08:56:58",
+  "collected_at": "2026-12-30 08:32:45",
   "company_info": {
     "name": "Hyundai Motor India Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 1473462140928,
-    "current_price": 1813.4,
-    "pe_ratio": 32.20959,
-    "pb_ratio": 7.232424,
+    "market_cap": 1468749316096,
+    "current_price": 1807.6,
+    "pe_ratio": 32.10657,
+    "pb_ratio": 7.2092915,
     "roe": 0.24121,
     "debt_to_equity": 3.12,
     "revenue": 740407312384,
@@ -16,6 +16,6 @@
     "eps": 56.3,
     "52_week_high": 2366.8,
     "52_week_low": 1658.0,
-    "dividend_yield": 1.15
+    "dividend_yield": 1.16
   }
 }

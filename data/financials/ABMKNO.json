@@ -1,14 +1,14 @@
 {
   "ticker": "ABMKNO",
-  "collected_at": "2026-12-29 08:40:45",
+  "collected_at": "2026-12-30 08:17:23",
   "company_info": {
     "name": "ABM Knowledgeware Limited",
     "sector": "Technology",
     "industry": "Software - Application",
-    "market_cap": 2941323520,
-    "current_price": 147.05,
-    "pe_ratio": 34.118332,
-    "pb_ratio": 1.2147872,
+    "market_cap": 3000329984,
+    "current_price": 150.0,
+    "pe_ratio": 34.802784,
+    "pb_ratio": 1.2391573,
     "roe": 0.03858,
     "debt_to_equity": "N/A",
     "revenue": 1091420032,
@@ -16,6 +16,6 @@
     "eps": 4.31,
     "52_week_high": 200.0,
     "52_week_low": 122.32,
-    "dividend_yield": 0.83
+    "dividend_yield": 0.84
   }
 }

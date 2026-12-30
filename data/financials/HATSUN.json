@@ -1,14 +1,14 @@
 {
   "ticker": "HATSUN",
-  "collected_at": "2026-12-29 08:55:43",
+  "collected_at": "2026-12-30 08:31:33",
   "company_info": {
     "name": "Hatsun Agro Product Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 225309884416,
-    "current_price": 1011.5,
-    "pe_ratio": 62.476837,
-    "pb_ratio": 11.427054,
+    "market_cap": 224240680960,
+    "current_price": 1006.7,
+    "pe_ratio": 62.180355,
+    "pb_ratio": 11.3728285,
     "roe": 0.18981001,
     "debt_to_equity": 90.918,
     "revenue": 109294796800,
@@ -16,6 +16,6 @@
     "eps": 16.19,
     "52_week_high": 1349.7,
     "52_week_low": 855.3,
-    "dividend_yield": 1.96
+    "dividend_yield": 1.98
   }
 }

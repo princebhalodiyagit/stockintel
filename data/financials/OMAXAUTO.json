@@ -1,14 +1,14 @@
 {
   "ticker": "OMAXAUTO",
-  "collected_at": "2026-12-29 09:07:48",
+  "collected_at": "2026-12-30 08:43:04",
   "company_info": {
     "name": "Omax Autos Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 4145656576,
-    "current_price": 193.35,
-    "pe_ratio": 7.973196,
-    "pb_ratio": 1.1539633,
+    "market_cap": 4095269632,
+    "current_price": 191.0,
+    "pe_ratio": 7.876289,
+    "pb_ratio": 1.1399379,
     "roe": 0.15352,
     "debt_to_equity": 11.82,
     "revenue": 5835074048,
@@ -16,6 +16,6 @@
     "eps": 24.25,
     "52_week_high": 263.4,
     "52_week_low": 90.15,
-    "dividend_yield": 2.57
+    "dividend_yield": 2.59
   }
 }

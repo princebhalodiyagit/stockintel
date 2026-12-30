@@ -1,14 +1,14 @@
 {
   "ticker": "NUCLEUS",
-  "collected_at": "2026-12-29 09:07:33",
+  "collected_at": "2026-12-30 08:42:49",
   "company_info": {
     "name": "Nucleus Software Exports Limited",
     "sector": "Technology",
     "industry": "Software - Application",
-    "market_cap": 16425674752,
-    "current_price": 623.95,
-    "pe_ratio": 16.363756,
-    "pb_ratio": 1.7787603,
+    "market_cap": 16146625536,
+    "current_price": 613.35,
+    "pe_ratio": 16.085758,
+    "pb_ratio": 1.7485417,
     "roe": 0.11333,
     "debt_to_equity": 0.778,
     "revenue": 8829299712,
@@ -16,6 +16,6 @@
     "eps": 38.13,
     "52_week_high": 999.85,
     "52_week_low": 591.05,
-    "dividend_yield": 2.0
+    "dividend_yield": 2.02
   }
 }
