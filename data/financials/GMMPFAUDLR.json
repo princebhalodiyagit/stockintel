@@ -1,14 +1,14 @@
 {
   "ticker": "GMMPFAUDLR",
-  "collected_at": "2026-12-30 08:30:02",
+  "collected_at": "2026-12-31 08:33:19",
   "company_info": {
     "name": "GMM Pfaudler Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 65322848256,
-    "current_price": 1453.0,
-    "pe_ratio": 98.441734,
-    "pb_ratio": 5.043808,
+    "market_cap": 64895754240,
+    "current_price": 1443.5,
+    "pe_ratio": 97.7981,
+    "pb_ratio": 5.010831,
     "roe": 0.04843,
     "debt_to_equity": 82.444,
     "revenue": 38164299776,
@@ -16,6 +16,6 @@
     "eps": 14.76,
     "52_week_high": 1651.0,
     "52_week_low": 735.0,
-    "dividend_yield": 0.13
+    "dividend_yield": 0.14
   }
 }

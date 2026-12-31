@@ -1,14 +1,14 @@
 {
   "ticker": "HDFCBANK",
-  "collected_at": "2026-12-30 08:31:46",
+  "collected_at": "2026-12-31 08:35:07",
   "company_info": {
     "name": "HDFC Bank Limited",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 12907950637056,
-    "current_price": 836.2,
-    "pe_ratio": 18.277596,
-    "pb_ratio": 2.1178253,
+    "market_cap": 13003657314304,
+    "current_price": 842.4,
+    "pe_ratio": 18.413115,
+    "pb_ratio": 2.133528,
     "roe": 0.11005,
     "debt_to_equity": "N/A",
     "revenue": 3019087282176,
@@ -16,6 +16,6 @@
     "eps": 45.75,
     "52_week_high": 1006.4,
     "52_week_low": 669.2,
-    "dividend_yield": 1.53
+    "dividend_yield": 1.56
   }
 }

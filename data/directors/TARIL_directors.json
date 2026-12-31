@@ -1,7 +1,7 @@
 {
   "ticker": "TARIL",
   "company": "Transformers And Rectifiers (India) Limited",
-  "collected_at": "2026-12-30 08:53:07",
+  "collected_at": "2026-12-31 08:57:14",
   "directors": [
     {
       "name": "Mr. Jitendra Ujamshi Mamtora",
@@ -30,13 +30,6 @@
       "age": 75,
       "year_born": 1950,
       "total_pay": 10000000
-    },
-    {
-      "name": "Dr. Chanchal Singh Satyendra Rajora C.A.",
-      "role": "Director of Finance & Advisor to the Board",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
     },
     {
       "name": "Mr. Anirudha  Jhala",
@@ -71,6 +64,13 @@
       "role": "Head Mechanical Design & Quality",
       "age": 61,
       "year_born": 1964,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Niki  Ghumra",
+      "role": "Head of Fabrication & Production",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

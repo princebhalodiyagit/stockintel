@@ -1,14 +1,14 @@
 {
   "ticker": "IREDA",
-  "collected_at": "2026-12-30 08:34:29",
+  "collected_at": "2026-12-31 08:37:58",
   "company_info": {
     "name": "Indian Renewable Energy Development Agency Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 319184863232,
-    "current_price": 113.62,
-    "pe_ratio": 16.185186,
-    "pb_ratio": 2.2257483,
+    "market_cap": 318847746048,
+    "current_price": 113.5,
+    "pe_ratio": 16.16809,
+    "pb_ratio": 2.2233975,
     "roe": 0.14441,
     "debt_to_equity": 565.655,
     "revenue": 28325699584,
@@ -16,6 +16,6 @@
     "eps": 7.02,
     "52_week_high": 149.48,
     "52_week_low": 98.78,
-    "dividend_yield": 1.27
+    "dividend_yield": 1.32
   }
 }

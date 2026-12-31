@@ -1,14 +1,14 @@
 {
   "ticker": "ATULAUTO",
-  "collected_at": "2026-12-30 08:20:36",
+  "collected_at": "2026-12-31 08:23:20",
   "company_info": {
     "name": "Atul Auto Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 10190270464,
-    "current_price": 367.2,
-    "pe_ratio": 22.779156,
-    "pb_ratio": 2.0825417,
+    "market_cap": 10176394240,
+    "current_price": 366.7,
+    "pe_ratio": 22.748138,
+    "pb_ratio": 2.0797062,
     "roe": 0.10026,
     "debt_to_equity": 21.999,
     "revenue": 9539099648,
@@ -16,6 +16,6 @@
     "eps": 16.12,
     "52_week_high": 596.55,
     "52_week_low": 347.0,
-    "dividend_yield": 1.55
+    "dividend_yield": 1.64
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "VTL",
-  "collected_at": "2026-12-30 08:56:58",
+  "collected_at": "2026-12-31 09:01:15",
   "company_info": {
     "name": "Vardhman Textiles Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 142051901440,
-    "current_price": 490.55,
-    "pe_ratio": 13.740895,
-    "pb_ratio": 1.2635812,
+    "market_cap": 142095335424,
+    "current_price": 490.7,
+    "pe_ratio": 13.745098,
+    "pb_ratio": 1.2639676,
     "roe": 0.09658,
     "debt_to_equity": 16.15,
     "revenue": 105720201216,
@@ -16,6 +16,6 @@
     "eps": 35.7,
     "52_week_high": 688.0,
     "52_week_low": 391.0,
-    "dividend_yield": 1.01
+    "dividend_yield": 1.03
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "OFSS",
-  "collected_at": "2026-12-30 08:42:59",
+  "collected_at": "2026-12-31 08:46:50",
   "company_info": {
     "name": "Oracle Financial Services Software Limited",
     "sector": "Technology",
     "industry": "Software - Infrastructure",
-    "market_cap": 788836384768,
-    "current_price": 9049.5,
-    "pe_ratio": 22.161678,
-    "pb_ratio": 10.251661,
+    "market_cap": 792889720832,
+    "current_price": 9096.0,
+    "pe_ratio": 22.275555,
+    "pb_ratio": 10.304338,
     "roe": 0.47409,
     "debt_to_equity": 0.468,
     "revenue": 90628997120,
@@ -16,6 +16,6 @@
     "eps": 408.34,
     "52_week_high": 12540.0,
     "52_week_low": 6234.5,
-    "dividend_yield": 3.0
+    "dividend_yield": 2.98
   }
 }

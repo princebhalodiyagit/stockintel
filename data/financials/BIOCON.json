@@ -1,14 +1,14 @@
 {
   "ticker": "BIOCON",
-  "collected_at": "2026-12-30 08:22:35",
+  "collected_at": "2026-12-31 08:25:26",
   "company_info": {
     "name": "Biocon Limited",
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "market_cap": 695963549696,
-    "current_price": 424.95,
-    "pe_ratio": 142.60068,
-    "pb_ratio": 2.014812,
+    "market_cap": 700385460224,
+    "current_price": 427.65,
+    "pe_ratio": 143.50671,
+    "pb_ratio": 2.0276134,
     "roe": 0.00969,
     "debt_to_equity": 42.248,
     "revenue": 174144995328,
@@ -16,6 +16,6 @@
     "eps": 2.98,
     "52_week_high": 447.15,
     "52_week_low": 318.4,
-    "dividend_yield": 0.12
+    "dividend_yield": 0.11
   }
 }

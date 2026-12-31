@@ -1,14 +1,14 @@
 {
   "ticker": "TRIDENT",
-  "collected_at": "2026-12-30 08:54:50",
+  "collected_at": "2026-12-31 08:59:01",
   "company_info": {
     "name": "Trident Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 121835421696,
-    "current_price": 23.91,
-    "pe_ratio": 25.43617,
-    "pb_ratio": 2.5339127,
+    "market_cap": 119389544448,
+    "current_price": 23.43,
+    "pe_ratio": 24.925531,
+    "pb_ratio": 2.4830437,
     "roe": 0.10112,
     "debt_to_equity": 29.4,
     "revenue": 67133001728,
@@ -16,6 +16,6 @@
     "eps": 0.94,
     "52_week_high": 30.94,
     "52_week_low": 20.15,
-    "dividend_yield": 2.06
+    "dividend_yield": 2.1
   }
 }

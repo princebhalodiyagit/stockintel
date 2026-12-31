@@ -1,14 +1,14 @@
 {
   "ticker": "M&MFIN",
-  "collected_at": "2026-12-30 08:38:37",
+  "collected_at": "2026-12-31 08:42:16",
   "company_info": {
     "name": "Mahindra & Mahindra Financial Services Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 368736796672,
-    "current_price": 265.35,
-    "pe_ratio": 10.253092,
-    "pb_ratio": 1.3423889,
+    "market_cap": 367486140416,
+    "current_price": 264.45,
+    "pe_ratio": 10.218316,
+    "pb_ratio": 1.3378359,
     "roe": 0.13774,
     "debt_to_equity": 490.012,
     "revenue": 112577503232,
@@ -16,6 +16,6 @@
     "eps": 25.88,
     "52_week_high": 415.0,
     "52_week_low": 245.8,
-    "dividend_yield": 2.87
+    "dividend_yield": 2.82
   }
 }

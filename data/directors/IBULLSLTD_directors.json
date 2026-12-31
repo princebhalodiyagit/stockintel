@@ -1,7 +1,7 @@
 {
   "ticker": "IBULLSLTD",
   "company": "Indiabulls Limited",
-  "collected_at": "2026-12-30 08:32:47",
+  "collected_at": "2026-12-31 08:36:11",
   "directors": [
     {
       "name": "Mr. Divyesh Bharatkumar Shah",
@@ -39,6 +39,13 @@
       "total_pay": "N/A"
     },
     {
+      "name": "Mr. Dushyant  Yadav",
+      "role": "Group Chief Information Security Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
       "name": "Mr. Prasant Kumar Dey",
       "role": "Executive",
       "age": "N/A",
@@ -64,13 +71,6 @@
       "role": "Executive",
       "age": "N/A",
       "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Ms. Sargam  Kataria",
-      "role": "Executive",
-      "age": 46,
-      "year_born": 1979,
       "total_pay": "N/A"
     }
   ]

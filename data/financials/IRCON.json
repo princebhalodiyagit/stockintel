@@ -1,14 +1,14 @@
 {
   "ticker": "IRCON",
-  "collected_at": "2026-12-30 08:34:26",
+  "collected_at": "2026-12-31 08:37:55",
   "company_info": {
     "name": "Ircon International Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 95283642368,
-    "current_price": 101.31,
-    "pe_ratio": 19.520231,
-    "pb_ratio": 1.411337,
+    "market_cap": 94446583808,
+    "current_price": 100.42,
+    "pe_ratio": 19.348747,
+    "pb_ratio": 1.3989385,
     "roe": 0.07277,
     "debt_to_equity": 86.725,
     "revenue": 95355101184,
@@ -16,6 +16,6 @@
     "eps": 5.19,
     "52_week_high": 182.37,
     "52_week_low": 95.76,
-    "dividend_yield": 1.79
+    "dividend_yield": 1.87
   }
 }

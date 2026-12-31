@@ -1,14 +1,14 @@
 {
   "ticker": "HAL",
-  "collected_at": "2026-12-30 08:31:20",
+  "collected_at": "2026-12-31 08:34:41",
   "company_info": {
     "name": "Hindustan Aeronautics Limited",
     "sector": "Industrials",
     "industry": "Aerospace & Defense",
-    "market_cap": 3633120018432,
-    "current_price": 5432.5,
-    "pe_ratio": 37.89411,
-    "pb_ratio": 8.2582,
+    "market_cap": 3593327869952,
+    "current_price": 5373.0,
+    "pe_ratio": 37.479073,
+    "pb_ratio": 8.167751,
     "roe": 0.23639,
     "debt_to_equity": 0.023,
     "revenue": 347696201728,
@@ -16,6 +16,6 @@
     "eps": 143.36,
     "52_week_high": 5965.0,
     "52_week_low": 3479.1,
-    "dividend_yield": 0.83
+    "dividend_yield": 0.86
   }
 }

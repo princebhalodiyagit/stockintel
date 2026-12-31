@@ -1,14 +1,14 @@
 {
   "ticker": "HPL",
-  "collected_at": "2026-12-30 08:32:37",
+  "collected_at": "2026-12-31 08:36:00",
   "company_info": {
     "name": "HPL Electric & Power Limited",
     "sector": "Industrials",
     "industry": "Electrical Equipment & Parts",
-    "market_cap": 17125147648,
-    "current_price": 266.33,
-    "pe_ratio": 18.546658,
-    "pb_ratio": 1.6516998,
+    "market_cap": 16957968384,
+    "current_price": 263.73,
+    "pe_ratio": 18.3656,
+    "pb_ratio": 1.6355755,
     "roe": 0.09269,
     "debt_to_equity": 76.916,
     "revenue": 21171732480,
@@ -16,6 +16,6 @@
     "eps": 14.36,
     "52_week_high": 415.0,
     "52_week_low": 223.6,
-    "dividend_yield": 0.36
+    "dividend_yield": 0.38
   }
 }

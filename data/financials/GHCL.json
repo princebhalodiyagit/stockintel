@@ -1,14 +1,14 @@
 {
   "ticker": "GHCL",
-  "collected_at": "2026-12-30 08:29:35",
+  "collected_at": "2026-12-31 08:32:51",
   "company_info": {
     "name": "GHCL Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 40666472448,
-    "current_price": 441.4,
-    "pe_ratio": 7.5349946,
-    "pb_ratio": 1.0801921,
+    "market_cap": 40390078464,
+    "current_price": 438.4,
+    "pe_ratio": 7.4837823,
+    "pb_ratio": 1.0728505,
     "roe": 0.14701,
     "debt_to_equity": 1.884,
     "revenue": 31293399040,
@@ -16,6 +16,6 @@
     "eps": 58.58,
     "52_week_high": 578.9,
     "52_week_low": 370.85,
-    "dividend_yield": 2.68
+    "dividend_yield": 2.69
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "DRREDDY",
-  "collected_at": "2026-12-30 08:26:58",
+  "collected_at": "2026-12-31 08:30:03",
   "company_info": {
     "name": "Dr. Reddy's Laboratories Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 1109644410880,
-    "current_price": 1331.0,
-    "pe_ratio": 39.62489,
-    "pb_ratio": 2.8712573,
+    "market_cap": 1095721811968,
+    "current_price": 1314.3,
+    "pe_ratio": 39.127716,
+    "pb_ratio": 2.8352318,
     "roe": 0.07342,
     "debt_to_equity": 18.565,
     "revenue": 329843015680,
@@ -16,6 +16,6 @@
     "eps": 33.59,
     "52_week_high": 1452.3,
     "52_week_low": 1101.0,
-    "dividend_yield": 0.59
+    "dividend_yield": 0.6
   }
 }

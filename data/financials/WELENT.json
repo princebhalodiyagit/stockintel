@@ -1,14 +1,14 @@
 {
   "ticker": "WELENT",
-  "collected_at": "2026-12-30 08:57:13",
+  "collected_at": "2026-12-31 09:01:30",
   "company_info": {
     "name": "Welspun Enterprises Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 85918130176,
-    "current_price": 633.55,
-    "pe_ratio": 16.145514,
-    "pb_ratio": 2.5655093,
+    "market_cap": 85287526400,
+    "current_price": 628.9,
+    "pe_ratio": 16.027014,
+    "pb_ratio": 2.5466797,
     "roe": 0.18175,
     "debt_to_equity": 58.679,
     "revenue": 37947101184,
@@ -16,6 +16,6 @@
     "eps": 39.24,
     "52_week_high": 841.9,
     "52_week_low": 412.0,
-    "dividend_yield": 0.46
+    "dividend_yield": 0.47
   }
 }

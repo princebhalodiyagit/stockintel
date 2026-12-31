@@ -1,14 +1,14 @@
 {
   "ticker": "MAMATA",
-  "collected_at": "2026-12-30 08:39:00",
+  "collected_at": "2026-12-31 08:42:40",
   "company_info": {
     "name": "Mamata Machinery Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 7757608960,
-    "current_price": 315.25,
-    "pe_ratio": 231.80147,
-    "pb_ratio": 4.3124676,
+    "market_cap": 7874496000,
+    "current_price": 320.0,
+    "pe_ratio": 235.29411,
+    "pb_ratio": 4.377445,
     "roe": 0.018860001,
     "debt_to_equity": 5.913,
     "revenue": 2182888960,
@@ -16,6 +16,6 @@
     "eps": 1.36,
     "52_week_high": 448.0,
     "52_week_low": 297.0,
-    "dividend_yield": 0.15
+    "dividend_yield": 0.16
   }
 }

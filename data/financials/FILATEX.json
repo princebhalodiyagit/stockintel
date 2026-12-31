@@ -1,14 +1,14 @@
 {
   "ticker": "FILATEX",
-  "collected_at": "2026-12-30 08:28:35",
+  "collected_at": "2026-12-31 08:31:47",
   "company_info": {
     "name": "Filatex India Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 46346809344,
-    "current_price": 104.24,
-    "pe_ratio": 23.637188,
-    "pb_ratio": 2.8962796,
+    "market_cap": 45617639424,
+    "current_price": 102.6,
+    "pe_ratio": 23.265306,
+    "pb_ratio": 2.8507125,
     "roe": 0.13048,
     "debt_to_equity": 25.775,
     "revenue": 44846723072,
@@ -16,6 +16,6 @@
     "eps": 4.41,
     "52_week_high": 123.03,
     "52_week_low": 36.26,
-    "dividend_yield": 0.28
+    "dividend_yield": 0.29
   }
 }

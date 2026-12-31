@@ -1,14 +1,14 @@
 {
   "ticker": "BAIDFIN",
-  "collected_at": "2026-12-30 08:21:08",
+  "collected_at": "2026-12-31 08:23:54",
   "company_info": {
     "name": "Baid Finserv Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 1486385536,
-    "current_price": 9.17,
-    "pe_ratio": 8.650944,
-    "pb_ratio": 0.597083,
+    "market_cap": 1471797248,
+    "current_price": 9.08,
+    "pe_ratio": 8.566038,
+    "pb_ratio": 0.5912228,
     "roe": 0.072519995,
     "debt_to_equity": 107.028,
     "revenue": 597918016,
@@ -16,6 +16,6 @@
     "eps": 1.06,
     "52_week_high": 12.95,
     "52_week_low": 8.8,
-    "dividend_yield": 1.1
+    "dividend_yield": 1.11
   }
 }

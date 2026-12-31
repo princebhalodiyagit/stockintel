@@ -1,14 +1,14 @@
 {
   "ticker": "WEALTH",
-  "collected_at": "2026-12-30 08:57:07",
+  "collected_at": "2026-12-31 09:01:24",
   "company_info": {
     "name": "Wealth First Portfolio Managers Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 8638540800,
-    "current_price": 810.75,
-    "pe_ratio": 30.897486,
-    "pb_ratio": 5.231894,
+    "market_cap": 8641205248,
+    "current_price": 811.0,
+    "pe_ratio": 30.907013,
+    "pb_ratio": 5.2335076,
     "roe": 0.16451,
     "debt_to_equity": "N/A",
     "revenue": 616340864,
@@ -16,6 +16,6 @@
     "eps": 26.24,
     "52_week_high": 1073.0,
     "52_week_low": 675.8,
-    "dividend_yield": 1.12
+    "dividend_yield": 1.11
   }
 }

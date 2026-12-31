@@ -1,14 +1,14 @@
 {
   "ticker": "CUB",
-  "collected_at": "2026-12-30 08:25:21",
+  "collected_at": "2026-12-31 08:28:20",
   "company_info": {
     "name": "City Union Bank Limited",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 187229077504,
-    "current_price": 188.97,
-    "pe_ratio": 11.869975,
-    "pb_ratio": 1.671931,
+    "market_cap": 186743586816,
+    "current_price": 188.48,
+    "pe_ratio": 11.839195,
+    "pb_ratio": 1.6675956,
     "roe": 0.14113,
     "debt_to_equity": "N/A",
     "revenue": 39465254912,
@@ -16,6 +16,6 @@
     "eps": 15.92,
     "52_week_high": 253.99,
     "52_week_low": 169.8375,
-    "dividend_yield": 1.03
+    "dividend_yield": 1.05
   }
 }

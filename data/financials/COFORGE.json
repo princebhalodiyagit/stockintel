@@ -1,14 +1,14 @@
 {
   "ticker": "COFORGE",
-  "collected_at": "2026-12-30 08:24:46",
+  "collected_at": "2026-12-31 08:27:44",
   "company_info": {
     "name": "Coforge Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 1003536580608,
-    "current_price": 2263.9,
-    "pe_ratio": 44.41632,
-    "pb_ratio": 4.4867816,
+    "market_cap": 1001231548416,
+    "current_price": 2258.7,
+    "pe_ratio": 44.3143,
+    "pb_ratio": 4.4764757,
     "roe": 0.13347,
     "debt_to_equity": 26.74,
     "revenue": 203804000256,
@@ -16,6 +16,6 @@
     "eps": 50.97,
     "52_week_high": 2353.0,
     "52_week_low": 1008.1,
-    "dividend_yield": 0.71
+    "dividend_yield": 0.7
   }
 }

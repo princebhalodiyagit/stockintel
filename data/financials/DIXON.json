@@ -1,14 +1,14 @@
 {
   "ticker": "DIXON",
-  "collected_at": "2026-12-30 08:26:36",
+  "collected_at": "2026-12-31 08:29:39",
   "company_info": {
     "name": "Dixon Technologies (India) Limited",
     "sector": "Technology",
     "industry": "Consumer Electronics",
-    "market_cap": 703278219264,
-    "current_price": 11497.0,
-    "pe_ratio": 40.129147,
-    "pb_ratio": 9.965856,
+    "market_cap": 706826076160,
+    "current_price": 11555.0,
+    "pe_ratio": 40.33159,
+    "pb_ratio": 10.016131,
     "roe": 0.30622,
     "debt_to_equity": 18.377,
     "revenue": 585233989632,
@@ -16,6 +16,6 @@
     "eps": 286.5,
     "52_week_high": 15000.0,
     "52_week_low": 9600.0,
-    "dividend_yield": 0.08
+    "dividend_yield": 0.09
   }
 }

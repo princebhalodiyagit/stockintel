@@ -1,14 +1,14 @@
 {
   "ticker": "JBMA",
-  "collected_at": "2026-12-30 08:35:07",
+  "collected_at": "2026-12-31 08:38:38",
   "company_info": {
     "name": "JBM Auto Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 101136777216,
-    "current_price": 427.65,
-    "pe_ratio": 43.90657,
-    "pb_ratio": 6.215301,
+    "market_cap": 101609758720,
+    "current_price": 429.65,
+    "pe_ratio": 44.11191,
+    "pb_ratio": 6.244368,
     "roe": 0.1591,
     "debt_to_equity": 172.237,
     "revenue": 65690857472,
@@ -16,6 +16,6 @@
     "eps": 9.74,
     "52_week_high": 738.5,
     "52_week_low": 406.15,
-    "dividend_yield": 0.19
+    "dividend_yield": 0.2
   }
 }

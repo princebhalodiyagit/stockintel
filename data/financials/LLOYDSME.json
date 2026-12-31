@@ -1,14 +1,14 @@
 {
   "ticker": "LLOYDSME",
-  "collected_at": "2026-12-30 08:38:15",
+  "collected_at": "2026-12-31 08:41:53",
   "company_info": {
     "name": "Lloyds Metals and Energy Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 848711647232,
-    "current_price": 1508.1,
-    "pe_ratio": 16.160522,
-    "pb_ratio": 5.239242,
+    "market_cap": 826200883200,
+    "current_price": 1468.1,
+    "pe_ratio": 15.73189,
+    "pb_ratio": 5.1002793,
     "roe": 0.40415,
     "debt_to_equity": 123.377,
     "revenue": 239229304832,
@@ -16,6 +16,6 @@
     "eps": 93.32,
     "52_week_high": 2125.0,
     "52_week_low": 1042.9,
-    "dividend_yield": 0.06
+    "dividend_yield": 0.07
   }
 }

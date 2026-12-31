@@ -1,14 +1,14 @@
 {
   "ticker": "VOLTAS",
-  "collected_at": "2026-12-30 08:56:49",
+  "collected_at": "2026-12-31 09:01:05",
   "company_info": {
     "name": "Voltas Limited",
     "sector": "Consumer Cyclical",
     "industry": "Furnishings, Fixtures & Appliances",
-    "market_cap": 369399726080,
-    "current_price": 1116.4,
-    "pe_ratio": 79.0092,
-    "pb_ratio": 5.476576,
+    "market_cap": 354212118528,
+    "current_price": 1070.5,
+    "pe_ratio": 75.760796,
+    "pb_ratio": 5.25141,
     "roe": 0.06966,
     "debt_to_equity": 23.099,
     "revenue": 153386696704,
@@ -16,6 +16,6 @@
     "eps": 14.13,
     "52_week_high": 1582.5,
     "52_week_low": 930.5,
-    "dividend_yield": 0.35
+    "dividend_yield": 0.36
   }
 }

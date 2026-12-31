@@ -1,14 +1,14 @@
 {
   "ticker": "GCSL",
-  "collected_at": "2026-12-30 08:29:24",
+  "collected_at": "2026-12-31 08:32:39",
   "company_info": {
     "name": "Gretex Corporate Services Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 12658973696,
-    "current_price": 506.25,
-    "pe_ratio": 43.79325,
-    "pb_ratio": 5.6355824,
+    "market_cap": 11393700864,
+    "current_price": 455.65,
+    "pe_ratio": 39.41609,
+    "pb_ratio": 5.0723023,
     "roe": 0.14004,
     "debt_to_equity": 3.503,
     "revenue": 1822023936,
@@ -16,6 +16,6 @@
     "eps": 11.56,
     "52_week_high": 921.95,
     "52_week_low": 280.0,
-    "dividend_yield": 0.12
+    "dividend_yield": 0.14
   }
 }
