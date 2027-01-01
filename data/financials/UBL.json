@@ -1,14 +1,14 @@
 {
   "ticker": "UBL",
-  "collected_at": "2026-12-31 08:59:21",
+  "collected_at": "2027-01-01 09:16:32",
   "company_info": {
     "name": "United Breweries Limited",
     "sector": "Consumer Defensive",
     "industry": "Beverages - Brewers",
-    "market_cap": 325324111872,
-    "current_price": 1230.4,
-    "pe_ratio": 67.161575,
-    "pb_ratio": 7.12953,
+    "market_cap": 327095615488,
+    "current_price": 1237.1,
+    "pe_ratio": 67.52729,
+    "pb_ratio": 7.1683526,
     "roe": 0.108610004,
     "debt_to_equity": 24.508,
     "revenue": 99270500352,
@@ -16,6 +16,6 @@
     "eps": 18.32,
     "52_week_high": 1779.1,
     "52_week_low": 1128.6,
-    "dividend_yield": 0.83
+    "dividend_yield": 0.81
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "HBLENGINE",
-  "collected_at": "2026-12-31 08:34:59",
+  "collected_at": "2027-01-01 08:56:33",
   "company_info": {
     "name": "HBL Engineering Limited",
     "sector": "Industrials",
     "industry": "Electrical Equipment & Parts",
-    "market_cap": 204583731200,
-    "current_price": 738.05,
-    "pe_ratio": 34.87949,
-    "pb_ratio": 8.216349,
+    "market_cap": 202712662016,
+    "current_price": 731.3,
+    "pe_ratio": 34.56049,
+    "pb_ratio": 8.141204,
     "roe": 0.26193002,
     "debt_to_equity": 2.343,
     "revenue": 29877499904,
@@ -16,6 +16,6 @@
     "eps": 21.16,
     "52_week_high": 984.9,
     "52_week_low": 613.0,
-    "dividend_yield": 0.39
+    "dividend_yield": 0.41
   }
 }

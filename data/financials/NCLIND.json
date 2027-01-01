@@ -1,14 +1,14 @@
 {
   "ticker": "NCLIND",
-  "collected_at": "2026-12-31 08:45:28",
+  "collected_at": "2027-01-01 09:05:06",
   "company_info": {
     "name": "NCL Industries Limited",
     "sector": "Basic Materials",
     "industry": "Building Materials",
-    "market_cap": 6918808064,
-    "current_price": 152.96,
-    "pe_ratio": 5.8093433,
-    "pb_ratio": 0.7148633,
+    "market_cap": 6940972032,
+    "current_price": 153.45,
+    "pe_ratio": 5.827953,
+    "pb_ratio": 0.71715325,
     "roe": 0.12669,
     "debt_to_equity": 33.171,
     "revenue": 14717700096,
@@ -16,6 +16,6 @@
     "eps": 26.33,
     "52_week_high": 214.8,
     "52_week_low": 147.25,
-    "dividend_yield": 2.62
+    "dividend_yield": 2.61
   }
 }

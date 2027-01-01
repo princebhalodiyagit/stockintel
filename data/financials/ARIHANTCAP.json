@@ -1,14 +1,14 @@
 {
   "ticker": "ARIHANTCAP",
-  "collected_at": "2026-12-31 08:22:26",
+  "collected_at": "2027-01-01 08:46:21",
   "company_info": {
     "name": "Arihant Capital Markets Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 6139412992,
-    "current_price": 56.01,
-    "pe_ratio": 19.447916,
-    "pb_ratio": 1.2679977,
+    "market_cap": 6050626560,
+    "current_price": 55.2,
+    "pe_ratio": 19.166666,
+    "pb_ratio": 1.2496604,
     "roe": 0.10705,
     "debt_to_equity": 56.111,
     "revenue": 2255896064,
@@ -16,6 +16,6 @@
     "eps": 2.88,
     "52_week_high": 102.18,
     "52_week_low": 54.22,
-    "dividend_yield": 0.89
+    "dividend_yield": 0.9
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "M&M",
-  "collected_at": "2026-12-31 08:42:15",
+  "collected_at": "2027-01-01 09:02:29",
   "company_info": {
     "name": "Mahindra & Mahindra Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 4131102392320,
-    "current_price": 3440.4,
-    "pe_ratio": 19.927021,
-    "pb_ratio": 3.92785,
+    "market_cap": 4172648808448,
+    "current_price": 3475.0,
+    "pe_ratio": 20.127426,
+    "pb_ratio": 3.9673524,
     "roe": 0.20074,
     "debt_to_equity": 133.325,
     "revenue": 2265858703360,
@@ -16,6 +16,6 @@
     "eps": 172.65,
     "52_week_high": 3839.9,
     "52_week_low": 2744.3,
-    "dividend_yield": 0.97
+    "dividend_yield": 0.95
   }
 }

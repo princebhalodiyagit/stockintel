@@ -1,14 +1,14 @@
 {
   "ticker": "GANDHAR",
-  "collected_at": "2026-12-31 08:32:23",
+  "collected_at": "2027-01-01 08:54:27",
   "company_info": {
     "name": "Gandhar Oil Refinery (India) Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Refining & Marketing",
-    "market_cap": 22416539648,
-    "current_price": 229.0,
-    "pe_ratio": 5.0900197,
-    "pb_ratio": 1.3190637,
+    "market_cap": 22930454528,
+    "current_price": 234.25,
+    "pe_ratio": 5.2067122,
+    "pb_ratio": 1.3493042,
     "roe": 0.29773,
     "debt_to_equity": 13.157,
     "revenue": 58486001664,
@@ -16,6 +16,6 @@
     "eps": 44.99,
     "52_week_high": 318.9,
     "52_week_low": 115.0,
-    "dividend_yield": 1.23
+    "dividend_yield": 1.2
   }
 }

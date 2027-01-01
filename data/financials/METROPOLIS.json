@@ -1,14 +1,14 @@
 {
   "ticker": "METROPOLIS",
-  "collected_at": "2026-12-31 08:43:44",
+  "collected_at": "2027-01-01 09:03:42",
   "company_info": {
     "name": "Metropolis Healthcare Limited",
     "sector": "Healthcare",
     "industry": "Diagnostics & Research",
-    "market_cap": 136935727104,
-    "current_price": 659.65,
-    "pe_ratio": 61.24884,
-    "pb_ratio": 8.317153,
+    "market_cap": 136842305536,
+    "current_price": 659.2,
+    "pe_ratio": 61.207054,
+    "pb_ratio": 8.31148,
     "roe": 0.1456,
     "debt_to_equity": 16.217,
     "revenue": 17776269312,
@@ -16,6 +16,6 @@
     "eps": 10.77,
     "52_week_high": 680.15,
     "52_week_low": 412.25,
-    "dividend_yield": 0.31
+    "dividend_yield": 0.3
   }
 }

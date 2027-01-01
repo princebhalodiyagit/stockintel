@@ -1,14 +1,14 @@
 {
   "ticker": "GPIL",
-  "collected_at": "2026-12-31 08:33:50",
+  "collected_at": "2027-01-01 08:55:37",
   "company_info": {
     "name": "Godawari Power & Ispat Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 129019871232,
-    "current_price": 198.13,
-    "pe_ratio": 17.30393,
-    "pb_ratio": 1.9977213,
+    "market_cap": 129260814336,
+    "current_price": 198.5,
+    "pe_ratio": 17.336245,
+    "pb_ratio": 2.001452,
     "roe": 0.12832,
     "debt_to_equity": 12.042,
     "revenue": 61317230592,
@@ -16,6 +16,6 @@
     "eps": 11.45,
     "52_week_high": 320.0,
     "52_week_low": 189.15,
-    "dividend_yield": 0.51
+    "dividend_yield": 0.5
   }
 }

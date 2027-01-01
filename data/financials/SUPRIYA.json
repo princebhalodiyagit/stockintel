@@ -1,14 +1,14 @@
 {
   "ticker": "SUPRIYA",
-  "collected_at": "2026-12-31 08:56:32",
+  "collected_at": "2027-01-01 09:14:12",
   "company_info": {
     "name": "Supriya Lifescience Limited",
     "sector": "Healthcare",
     "industry": "Biotechnology",
-    "market_cap": 51389755392,
-    "current_price": 643.25,
-    "pe_ratio": 29.225351,
-    "pb_ratio": 4.17126,
+    "market_cap": 51103223808,
+    "current_price": 639.95,
+    "pe_ratio": 29.07542,
+    "pb_ratio": 4.1498604,
     "roe": 0.15247,
     "debt_to_equity": 0.467,
     "revenue": 8790120448,
@@ -16,6 +16,6 @@
     "eps": 22.01,
     "52_week_high": 1085.0,
     "52_week_low": 545.5,
-    "dividend_yield": 0.15
+    "dividend_yield": 0.16
   }
 }

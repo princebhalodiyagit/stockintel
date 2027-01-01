@@ -1,14 +1,14 @@
 {
   "ticker": "MAHABANK",
-  "collected_at": "2026-12-31 08:42:26",
+  "collected_at": "2027-01-01 09:02:38",
   "company_info": {
     "name": "Bank of Maharashtra",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 659012386816,
-    "current_price": 85.68,
-    "pe_ratio": 8.2384615,
-    "pb_ratio": 1.762963,
+    "market_cap": 659397017600,
+    "current_price": 85.73,
+    "pe_ratio": 8.24327,
+    "pb_ratio": 1.763992,
     "roe": 0.23286,
     "debt_to_equity": "N/A",
     "revenue": 152014471168,
@@ -16,6 +16,6 @@
     "eps": 10.4,
     "52_week_high": 107.56,
     "52_week_low": 58.63,
-    "dividend_yield": 2.51
+    "dividend_yield": 2.54
   }
 }

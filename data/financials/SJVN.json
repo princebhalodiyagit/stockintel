@@ -1,14 +1,14 @@
 {
   "ticker": "SJVN",
-  "collected_at": "2026-12-31 08:54:37",
+  "collected_at": "2027-01-01 09:12:38",
   "company_info": {
     "name": "SJVN Limited",
     "sector": "Utilities",
     "industry": "Utilities - Renewable",
-    "market_cap": 224941473792,
-    "current_price": 57.24,
-    "pe_ratio": 22.714287,
-    "pb_ratio": 1.4949073,
+    "market_cap": 225295155200,
+    "current_price": 57.33,
+    "pe_ratio": 22.75,
+    "pb_ratio": 1.4972578,
     "roe": 0.06684,
     "debt_to_equity": 224.705,
     "revenue": 62171398144,
@@ -16,6 +16,6 @@
     "eps": 2.52,
     "52_week_high": 88.8,
     "52_week_low": 46.08,
-    "dividend_yield": 2.59
+    "dividend_yield": 2.61
   }
 }

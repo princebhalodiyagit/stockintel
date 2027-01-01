@@ -1,14 +1,14 @@
 {
   "ticker": "ENGINERSIN",
-  "collected_at": "2026-12-31 08:30:59",
+  "collected_at": "2027-01-01 08:53:20",
   "company_info": {
     "name": "Engineers India Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 189408280576,
-    "current_price": 337.0,
-    "pe_ratio": 21.115288,
-    "pb_ratio": 5.668057,
+    "market_cap": 193342570496,
+    "current_price": 344.0,
+    "pe_ratio": 21.553885,
+    "pb_ratio": 5.785791,
     "roe": 0.29681,
     "debt_to_equity": 0.468,
     "revenue": 37808611328,
@@ -16,6 +16,6 @@
     "eps": 15.96,
     "52_week_high": 347.4,
     "52_week_low": 163.55,
-    "dividend_yield": 1.63
+    "dividend_yield": 1.62
   }
 }

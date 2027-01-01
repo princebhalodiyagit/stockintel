@@ -1,28 +1,21 @@
 {
   "ticker": "BBOX",
   "company": "Black Box Limited",
-  "collected_at": "2026-12-31 08:24:40",
+  "collected_at": "2027-01-01 08:48:10",
   "directors": [
     {
       "name": "Mr. Deepak Kumar Bansal",
       "role": "Global CFO & Executive Director",
-      "age": 50,
+      "age": 51,
       "year_born": 1975,
       "total_pay": 42700000
     },
     {
       "name": "Mr. Sanjeev Shekhar Verma",
       "role": "President, CEO & Whole Time Director",
-      "age": 58,
+      "age": 59,
       "year_born": 1967,
       "total_pay": 289000000
-    },
-    {
-      "name": "Mr. Rick  Gannon",
-      "role": "Chief Operating Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
     },
     {
       "name": "Mr. Bikram  Sahoo",
@@ -48,14 +41,14 @@
     {
       "name": "Mr. Anshuman Shashikant Ruia",
       "role": "Executive Director",
-      "age": 54,
+      "age": 55,
       "year_born": 1971,
       "total_pay": "N/A"
     },
     {
       "name": "Mr. Subir  Bhatnagar",
       "role": "VP and Head of UC & Digital Applications",
-      "age": 61,
+      "age": 62,
       "year_born": 1964,
       "total_pay": "N/A"
     },
@@ -69,6 +62,13 @@
     {
       "name": "Mr. Suman  Roy",
       "role": "Head of Business - GSI Europe",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Sameer  Batra",
+      "role": "Head of Business - GSI India, APAC, ANZ & Middle East",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

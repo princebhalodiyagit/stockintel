@@ -1,14 +1,14 @@
 {
   "ticker": "SPECIALITY",
-  "collected_at": "2026-12-31 08:55:15",
+  "collected_at": "2027-01-01 09:13:10",
   "company_info": {
     "name": "Speciality Restaurants Limited",
     "sector": "Consumer Cyclical",
     "industry": "Restaurants",
-    "market_cap": 5981221376,
-    "current_price": 124.0,
-    "pe_ratio": 23.26454,
-    "pb_ratio": 1.6794431,
+    "market_cap": 5860632064,
+    "current_price": 121.5,
+    "pe_ratio": 22.795498,
+    "pb_ratio": 1.6455834,
     "roe": 0.069860004,
     "debt_to_equity": 40.302,
     "revenue": 5141258240,
@@ -16,6 +16,6 @@
     "eps": 5.33,
     "52_week_high": 167.46,
     "52_week_low": 82.7,
-    "dividend_yield": 0.81
+    "dividend_yield": 0.8
   }
 }

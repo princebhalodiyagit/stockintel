@@ -1,14 +1,14 @@
 {
   "ticker": "APCOTEXIND",
-  "collected_at": "2026-12-31 08:22:04",
+  "collected_at": "2027-01-01 08:46:02",
   "company_info": {
     "name": "Apcotex Industries Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 25139619840,
-    "current_price": 484.9,
-    "pe_ratio": 14.725174,
-    "pb_ratio": 3.5246742,
+    "market_cap": 25442914304,
+    "current_price": 490.75,
+    "pe_ratio": 14.902824,
+    "pb_ratio": 3.567197,
     "roe": 0.26407,
     "debt_to_equity": 19.747,
     "revenue": 17535997952,
@@ -16,6 +16,6 @@
     "eps": 32.93,
     "52_week_high": 712.0,
     "52_week_low": 310.45,
-    "dividend_yield": 1.66
+    "dividend_yield": 1.64
   }
 }

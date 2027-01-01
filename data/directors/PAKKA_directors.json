@@ -1,47 +1,40 @@
 {
   "ticker": "PAKKA",
   "company": "PAKKA LIMITED",
-  "collected_at": "2026-12-31 08:47:36",
+  "collected_at": "2027-01-01 09:06:52",
   "directors": [
     {
       "name": "Mr. Ved  Krishna",
       "role": "Group CEO, MD, Non- Independent & Non- Executive Vice Chairman and Strategy Lead",
-      "age": 50,
+      "age": 51,
       "year_born": 1975,
       "total_pay": 11743000
     },
     {
-      "name": "Mr. Sachin Kumar Srivastava",
-      "role": "Company Secretary, Head of Corporate Finance & Compliance Officer",
-      "age": 40,
-      "year_born": 1985,
-      "total_pay": 3051000
-    },
-    {
       "name": "Mr. Gautam  Ghosh",
       "role": "Corporate Affairs Head & Executive Non-Independent Director",
-      "age": 41,
+      "age": 42,
       "year_born": 1984,
       "total_pay": 3640000
     },
     {
       "name": "Mr. Shubham Ashok Tibrewal",
       "role": "Business Head - Food Services",
-      "age": 35,
+      "age": 36,
       "year_born": 1990,
       "total_pay": 80000
     },
     {
       "name": "Mr. Manoj Kumar Maurya",
       "role": "Head of Finance",
-      "age": 51,
+      "age": 52,
       "year_born": 1974,
       "total_pay": "N/A"
     },
     {
       "name": "Mr. Thomas  James",
       "role": "Operations Head",
-      "age": 43,
+      "age": 44,
       "year_born": 1982,
       "total_pay": "N/A"
     },
@@ -55,14 +48,14 @@
     {
       "name": "Mr. Shailesh  Singh",
       "role": "Head of Sales",
-      "age": 46,
+      "age": 47,
       "year_born": 1979,
       "total_pay": "N/A"
     },
     {
       "name": "Mr. Pranay  Pasricha",
       "role": "Brand & Marketing Head",
-      "age": 34,
+      "age": 35,
       "year_born": 1991,
       "total_pay": "N/A"
     },
@@ -72,6 +65,13 @@
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Narendra Kumar Agrawal",
+      "role": "Plant Head",
+      "age": 55,
+      "year_born": 1971,
+      "total_pay": 2041000
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "IVC",
-  "collected_at": "2026-12-31 08:38:14",
+  "collected_at": "2027-01-01 08:59:11",
   "company_info": {
     "name": "IL&FS Investment Managers Limited",
     "sector": "Financial Services",
     "industry": "Financial Conglomerates",
-    "market_cap": 2399209984,
-    "current_price": 7.64,
-    "pe_ratio": 42.444443,
-    "pb_ratio": 1.3361315,
+    "market_cap": 2380368128,
+    "current_price": 7.58,
+    "pe_ratio": 42.11111,
+    "pb_ratio": 1.3256383,
     "roe": 0.035940003,
     "debt_to_equity": "N/A",
     "revenue": 705350016,
@@ -16,6 +16,6 @@
     "eps": 0.18,
     "52_week_high": 10.99,
     "52_week_low": 6.02,
-    "dividend_yield": 15.98
+    "dividend_yield": 15.81
   }
 }

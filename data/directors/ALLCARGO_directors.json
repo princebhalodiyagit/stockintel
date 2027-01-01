@@ -1,19 +1,12 @@
 {
   "ticker": "ALLCARGO",
   "company": "Allcargo Logistics Limited",
-  "collected_at": "2026-12-31 08:21:22",
+  "collected_at": "2027-01-01 08:45:30",
   "directors": [
-    {
-      "name": "Mr. Ketan Nishikant Kulkarni",
-      "role": "MD & CEO",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": 31900000
-    },
     {
       "name": "Mr. Deepak Jagdish Pareek",
       "role": "Chief Financial Officer",
-      "age": 51,
+      "age": 52,
       "year_born": 1974,
       "total_pay": 20000000
     },
@@ -48,7 +41,7 @@
     {
       "name": "Mr. Marc  Stoffelen",
       "role": "Global Head of KAM",
-      "age": 62,
+      "age": 63,
       "year_born": 1963,
       "total_pay": "N/A"
     },
@@ -69,6 +62,13 @@
     {
       "name": "Mr. Simon  Sachu",
       "role": "CCO of Global - Air, Fcl & Procurement",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. T. S. Hareram",
+      "role": "Regional Chief Executive Officer of ISC & SEA",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

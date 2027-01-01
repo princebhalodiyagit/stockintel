@@ -1,14 +1,14 @@
 {
   "ticker": "DOMS",
-  "collected_at": "2026-12-31 08:29:51",
+  "collected_at": "2027-01-01 08:52:26",
   "company_info": {
     "name": "DOMS Industries Limited",
     "sector": "Industrials",
     "industry": "Business Equipment & Supplies",
-    "market_cap": 132397678592,
-    "current_price": 2181.6,
-    "pe_ratio": 67.68849,
-    "pb_ratio": 10.3225565,
+    "market_cap": 127384813568,
+    "current_price": 2099.0,
+    "pe_ratio": 65.12566,
+    "pb_ratio": 9.931723,
     "roe": 0.1593,
     "debt_to_equity": 18.987,
     "revenue": 25344395264,
@@ -16,6 +16,6 @@
     "eps": 32.23,
     "52_week_high": 2755.0,
     "52_week_low": 1775.0,
-    "dividend_yield": 0.18
+    "dividend_yield": 0.17
   }
 }

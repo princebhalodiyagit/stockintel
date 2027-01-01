@@ -1,40 +1,33 @@
 {
   "ticker": "KOTAKBANK",
   "company": "Kotak Mahindra Bank Limited",
-  "collected_at": "2026-12-31 08:40:39",
+  "collected_at": "2027-01-01 09:01:09",
   "directors": [
-    {
-      "name": "Mr. Ashok Valiram Vaswani",
-      "role": "MD, CEO & Director",
-      "age": 65,
-      "year_born": 1960,
-      "total_pay": 172347000
-    },
     {
       "name": "Mr. Jaideep  Hansraj",
       "role": "Whole-Time Director",
-      "age": 60,
+      "age": 61,
       "year_born": 1965,
       "total_pay": 75493000
     },
     {
       "name": "Mr. Paritosh  Kashyap",
       "role": "Executive Whole-Time Director",
-      "age": 56,
+      "age": 57,
       "year_born": 1969,
       "total_pay": 51338762
     },
     {
       "name": "Mr. Anup Kumar Saha",
       "role": "Whole-Time Director",
-      "age": 55,
+      "age": 56,
       "year_born": 1970,
       "total_pay": 24084738
     },
     {
       "name": "Mr. Devang C. Gheewalla",
       "role": "Group President & Group CFO",
-      "age": 57,
+      "age": 58,
       "year_born": 1968,
       "total_pay": "N/A"
     },
@@ -69,6 +62,13 @@
     {
       "name": "Mr. Rohit  Bhasin",
       "role": "President of Propositions & Chief Marketing Officer",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Anupam  Kaura",
+      "role": "President & Chief Human Resources Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

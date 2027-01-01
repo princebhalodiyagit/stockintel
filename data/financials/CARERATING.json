@@ -1,14 +1,14 @@
 {
   "ticker": "CARERATING",
-  "collected_at": "2026-12-31 08:26:37",
+  "collected_at": "2027-01-01 08:49:44",
   "company_info": {
     "name": "CARE Ratings Limited",
     "sector": "Financial Services",
     "industry": "Financial Data & Stock Exchanges",
-    "market_cap": 49641455616,
-    "current_price": 1646.0,
-    "pe_ratio": 25.742884,
-    "pb_ratio": 4.9421268,
+    "market_cap": 49994313728,
+    "current_price": 1657.7,
+    "pe_ratio": 25.925867,
+    "pb_ratio": 4.977256,
     "roe": 0.20709999,
     "debt_to_equity": 2.379,
     "revenue": 5186073088,
@@ -16,6 +16,6 @@
     "eps": 63.94,
     "52_week_high": 1838.0,
     "52_week_low": 1392.7,
-    "dividend_yield": 1.22
+    "dividend_yield": 1.23
   }
 }

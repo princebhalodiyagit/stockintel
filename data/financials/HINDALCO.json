@@ -1,14 +1,14 @@
 {
   "ticker": "HINDALCO",
-  "collected_at": "2026-12-31 08:35:32",
+  "collected_at": "2027-01-01 08:57:00",
   "company_info": {
     "name": "Hindalco Industries Limited",
     "sector": "Basic Materials",
     "industry": "Aluminum",
-    "market_cap": 2005400944640,
-    "current_price": 903.4,
-    "pe_ratio": 10.475418,
-    "pb_ratio": 1.2560132,
+    "market_cap": 2014058250240,
+    "current_price": 907.3,
+    "pe_ratio": 10.52064,
+    "pb_ratio": 1.2614354,
     "roe": 0.13031,
     "debt_to_equity": 74.145,
     "revenue": 3211870076928,
@@ -16,6 +16,6 @@
     "eps": 86.24,
     "52_week_high": 1176.0,
     "52_week_low": 835.95,
-    "dividend_yield": 0.57
+    "dividend_yield": 0.55
   }
 }

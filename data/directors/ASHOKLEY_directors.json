@@ -1,12 +1,12 @@
 {
   "ticker": "ASHOKLEY",
   "company": "Ashok Leyland Limited",
-  "collected_at": "2026-12-31 08:22:55",
+  "collected_at": "2027-01-01 08:46:44",
   "directors": [
     {
       "name": "Mr. Dheeraj Gopichand Hinduja",
       "role": "Non-Independent Executive Chairman",
-      "age": 54,
+      "age": 55,
       "year_born": 1971,
       "total_pay": 312400003
     },
@@ -20,21 +20,21 @@
     {
       "name": "Mr. Kidambi Mani Balaji",
       "role": "Whole Time Director & CFO",
-      "age": 56,
+      "age": 57,
       "year_born": 1969,
       "total_pay": 74500000
     },
     {
       "name": "Dr. N.  Saravanan",
       "role": "President & CTO",
-      "age": 59,
+      "age": 60,
       "year_born": 1966,
       "total_pay": "N/A"
     },
     {
       "name": "Mr. Jasmeet Singh Bhatia",
       "role": "President & Head \u00adof Human Resources",
-      "age": 46,
+      "age": 47,
       "year_born": 1979,
       "total_pay": "N/A"
     },
@@ -53,24 +53,24 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Natarajan  Ramanathan",
-      "role": "Company Secretary & Compliance Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": 18503228
-    },
-    {
       "name": "Mr. Ajay Pratap Singh",
       "role": "General Counsel",
-      "age": 50,
+      "age": 51,
       "year_born": 1975,
       "total_pay": "N/A"
     },
     {
       "name": "Mr. Rajesh  Mani",
       "role": "Head of Marketing & Corporate Communication",
-      "age": 52,
+      "age": 53,
       "year_born": 1973,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Sanjeev  Kumar",
+      "role": "Chief Marketing Officer",
+      "age": "N/A",
+      "year_born": "N/A",
       "total_pay": "N/A"
     }
   ]

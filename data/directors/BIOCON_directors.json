@@ -1,39 +1,32 @@
 {
   "ticker": "BIOCON",
   "company": "Biocon Limited",
-  "collected_at": "2026-12-31 08:25:26",
+  "collected_at": "2027-01-01 08:48:47",
   "directors": [
     {
       "name": "Dr. Kiran  Mazumdar-Shaw B.Sc (Hons), B.Sc.",
       "role": "Founder & Executive Chairperson",
-      "age": 72,
+      "age": 73,
       "year_born": 1953,
       "total_pay": 54960000
     },
     {
       "name": "Mr. Shreehas P. Tambe MTech",
       "role": "CEO, MD & Additional Director",
-      "age": 51,
+      "age": 52,
       "year_born": 1974,
       "total_pay": "N/A"
     },
     {
       "name": "Mr. Kedar Narayan Upadhye CS, MBA",
       "role": "Chief Financial Officer",
-      "age": 48,
+      "age": 49,
       "year_born": 1977,
       "total_pay": "N/A"
     },
     {
       "name": "Ms. Rhonda  Duffy",
       "role": "Chief Operations Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Mandar S. Ghatnekar",
-      "role": "Chief Technology Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -55,7 +48,7 @@
     {
       "name": "Dr. Anuj  Goel",
       "role": "Chief Development Officer",
-      "age": 60,
+      "age": 61,
       "year_born": 1965,
       "total_pay": "N/A"
     },
@@ -69,6 +62,13 @@
     {
       "name": "Mr. Matthew  Erick",
       "role": "Chief Commercial Officer of Advanced Markets - Biocon Biologics",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Ms. Chandana Madishetty Sureshwar",
+      "role": "Chief Risk Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

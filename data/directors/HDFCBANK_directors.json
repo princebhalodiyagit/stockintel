@@ -1,26 +1,26 @@
 {
   "ticker": "HDFCBANK",
   "company": "HDFC Bank Limited",
-  "collected_at": "2026-12-31 08:35:08",
+  "collected_at": "2027-01-01 08:56:40",
   "directors": [
     {
       "name": "Mr. Kaizad Maneck Bharucha",
       "role": "Deputy MD & Director",
-      "age": 60,
+      "age": 61,
       "year_born": 1965,
       "total_pay": 171416076
     },
     {
       "name": "Mr. Vedanthachari Srinivasa Rangan",
       "role": "Executive Whole-Time Director",
-      "age": 65,
+      "age": 66,
       "year_born": 1960,
       "total_pay": 112819543
     },
     {
       "name": "Mr. Anup  Bagchi B.Tech, PGDM",
       "role": "MD, CEO & Director",
-      "age": 54,
+      "age": 55,
       "year_born": 1971,
       "total_pay": "N/A"
     },
@@ -32,16 +32,9 @@
       "total_pay": "N/A"
     },
     {
-      "name": "Mr. Gourab  Roy",
-      "role": "Group Head of Operations, ATM & Administration",
-      "age": 58,
-      "year_born": 1967,
-      "total_pay": "N/A"
-    },
-    {
       "name": "Mr. Rakesh Kumar Singh",
       "role": "Group Head of Private Banking, International Banking, Financial Institutions & BaaS",
-      "age": 55,
+      "age": 56,
       "year_born": 1970,
       "total_pay": "N/A"
     },
@@ -69,8 +62,15 @@
     {
       "name": "Ms. Madhu  Chhibber",
       "role": "Head of Corporate Communications",
-      "age": 56,
+      "age": 57,
       "year_born": 1969,
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Ravi  Santhanam",
+      "role": "Chief Marketing Officer & Group Head",
+      "age": 55,
+      "year_born": 1971,
       "total_pay": "N/A"
     }
   ]

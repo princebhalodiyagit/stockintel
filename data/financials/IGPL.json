@@ -1,14 +1,14 @@
 {
   "ticker": "IGPL",
-  "collected_at": "2026-12-31 08:36:35",
+  "collected_at": "2027-01-01 08:57:51",
   "company_info": {
     "name": "I G Petrochemicals Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 13868461056,
-    "current_price": 450.35,
-    "pe_ratio": 8.224069,
-    "pb_ratio": 0.9426321,
+    "market_cap": 14094802944,
+    "current_price": 457.7,
+    "pe_ratio": 8.358292,
+    "pb_ratio": 0.95801646,
     "roe": 0.12145001,
     "debt_to_equity": 21.227,
     "revenue": 23663532032,
@@ -16,6 +16,6 @@
     "eps": 54.76,
     "52_week_high": 617.7,
     "52_week_low": 315.0,
-    "dividend_yield": 3.36
+    "dividend_yield": 3.31
   }
 }

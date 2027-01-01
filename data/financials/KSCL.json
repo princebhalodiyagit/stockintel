@@ -1,14 +1,14 @@
 {
   "ticker": "KSCL",
-  "collected_at": "2026-12-31 08:41:10",
+  "collected_at": "2027-01-01 09:01:35",
   "company_info": {
     "name": "Kaveri Seed Company Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 39441829888,
-    "current_price": 772.75,
-    "pe_ratio": 15.671263,
-    "pb_ratio": 1.9462922,
+    "market_cap": 39459692544,
+    "current_price": 773.1,
+    "pe_ratio": 15.67836,
+    "pb_ratio": 1.9471737,
     "roe": 0.13383001,
     "debt_to_equity": 0.196,
     "revenue": 13039682560,
@@ -16,6 +16,6 @@
     "eps": 49.31,
     "52_week_high": 1025.0,
     "52_week_low": 642.95,
-    "dividend_yield": 0.65
+    "dividend_yield": 0.64
   }
 }

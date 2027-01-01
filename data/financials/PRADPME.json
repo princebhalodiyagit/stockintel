@@ -1,14 +1,14 @@
 {
   "ticker": "PRADPME",
-  "collected_at": "2026-12-31 08:49:08",
+  "collected_at": "2027-01-01 09:08:08",
   "company_info": {
     "name": "Pradeep Metals Limited",
     "sector": "Industrials",
     "industry": "Metal Fabrication",
-    "market_cap": 8634999808,
-    "current_price": 500.0,
-    "pe_ratio": 24.402147,
-    "pb_ratio": 4.8552647,
+    "market_cap": 8984717312,
+    "current_price": 520.25,
+    "pe_ratio": 25.390434,
+    "pb_ratio": 5.051903,
     "roe": 0.21696,
     "debt_to_equity": 92.055,
     "revenue": 3708722944,
@@ -16,6 +16,6 @@
     "eps": 20.49,
     "52_week_high": 725.45,
     "52_week_low": 440.0,
-    "dividend_yield": 0.5
+    "dividend_yield": 0.49
   }
 }

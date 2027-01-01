@@ -1,14 +1,14 @@
 {
   "ticker": "HAPPSTMNDS",
-  "collected_at": "2026-12-31 08:34:46",
+  "collected_at": "2027-01-01 08:56:22",
   "company_info": {
     "name": "Happiest Minds Technologies Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 42539155456,
-    "current_price": 283.1,
-    "pe_ratio": 18.467058,
-    "pb_ratio": 2.382716,
+    "market_cap": 42456506368,
+    "current_price": 282.55,
+    "pe_ratio": 18.43118,
+    "pb_ratio": 2.3780866,
     "roe": 0.13535,
     "debt_to_equity": 93.106,
     "revenue": 24655800320,
@@ -16,6 +16,6 @@
     "eps": 15.33,
     "52_week_high": 468.9,
     "52_week_low": 271.55,
-    "dividend_yield": 2.4
+    "dividend_yield": 2.37
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "PETRONET",
-  "collected_at": "2026-12-31 08:48:07",
+  "collected_at": "2027-01-01 09:07:18",
   "company_info": {
     "name": "Petronet LNG Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Refining & Marketing",
-    "market_cap": 504375050240,
-    "current_price": 336.25,
-    "pe_ratio": 10.881877,
-    "pb_ratio": 2.0808065,
+    "market_cap": 492525060096,
+    "current_price": 328.35,
+    "pe_ratio": 10.626214,
+    "pb_ratio": 2.0319192,
     "roe": 0.20446,
     "debt_to_equity": 8.733,
     "revenue": 333659799552,
@@ -16,6 +16,6 @@
     "eps": 30.9,
     "52_week_high": 353.4,
     "52_week_low": 235.35,
-    "dividend_yield": 2.98
+    "dividend_yield": 2.97
   }
 }

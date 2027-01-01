@@ -1,14 +1,14 @@
 {
   "ticker": "NH",
-  "collected_at": "2026-12-31 08:45:55",
+  "collected_at": "2027-01-01 09:05:29",
   "company_info": {
     "name": "Narayana Hrudayalaya Limited",
     "sector": "Healthcare",
     "industry": "Medical Care Facilities",
-    "market_cap": 404331167744,
-    "current_price": 1990.8,
-    "pe_ratio": 46.6448,
-    "pb_ratio": 8.08276,
+    "market_cap": 399517679616,
+    "current_price": 1967.1,
+    "pe_ratio": 46.089504,
+    "pb_ratio": 7.9865365,
     "roe": 0.19069,
     "debt_to_equity": 121.375,
     "revenue": 102725992448,
@@ -16,6 +16,6 @@
     "eps": 42.68,
     "52_week_high": 2135.0,
     "52_week_low": 1589.0,
-    "dividend_yield": 0.24
+    "dividend_yield": 0.22
   }
 }

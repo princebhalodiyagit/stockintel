@@ -1,14 +1,14 @@
 {
   "ticker": "HAWKINCOOK",
-  "collected_at": "2026-12-31 08:34:56",
+  "collected_at": "2027-01-01 08:56:31",
   "company_info": {
     "name": "Hawkins Cookers Limited",
     "sector": "Consumer Cyclical",
     "industry": "Furnishings, Fixtures & Appliances",
-    "market_cap": 45239902208,
-    "current_price": 8555.5,
-    "pe_ratio": 31.161903,
-    "pb_ratio": 10.217999,
+    "market_cap": 45401178112,
+    "current_price": 8586.0,
+    "pe_ratio": 31.272993,
+    "pb_ratio": 10.254426,
     "roe": 0.35627997,
     "debt_to_equity": 10.195,
     "revenue": 14382272512,
@@ -16,6 +16,6 @@
     "eps": 274.55,
     "52_week_high": 9600.0,
     "52_week_low": 7109.0,
-    "dividend_yield": 1.67
+    "dividend_yield": 1.64
   }
 }

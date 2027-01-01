@@ -1,14 +1,14 @@
 {
   "ticker": "MUTHOOTFIN",
-  "collected_at": "2026-12-31 08:44:57",
+  "collected_at": "2027-01-01 09:04:41",
   "company_info": {
     "name": "Muthoot Finance Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 975287418880,
-    "current_price": 2429.3,
-    "pe_ratio": 7.9948006,
-    "pb_ratio": 2.2201731,
+    "market_cap": 999656521728,
+    "current_price": 2490.0,
+    "pe_ratio": 8.194564,
+    "pb_ratio": 2.2756476,
     "roe": 0.3159,
     "debt_to_equity": 401.441,
     "revenue": 225355808768,
@@ -16,6 +16,6 @@
     "eps": 303.86,
     "52_week_high": 4149.5,
     "52_week_low": 2305.0,
-    "dividend_yield": 1.24
+    "dividend_yield": 1.23
   }
 }

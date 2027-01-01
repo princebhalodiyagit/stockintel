@@ -1,14 +1,14 @@
 {
   "ticker": "EXPLEOSOL",
-  "collected_at": "2026-12-31 08:31:33",
+  "collected_at": "2027-01-01 08:53:47",
   "company_info": {
     "name": "Expleo Solutions Limited",
     "sector": "Technology",
     "industry": "Information Technology Services",
-    "market_cap": 11826040832,
-    "current_price": 762.0,
-    "pe_ratio": 8.603365,
-    "pb_ratio": 1.7385828,
+    "market_cap": 11812849664,
+    "current_price": 761.15,
+    "pe_ratio": 8.593768,
+    "pb_ratio": 1.7366436,
     "roe": 0.19419001,
     "debt_to_equity": 3.401,
     "revenue": 11498099712,
@@ -16,6 +16,6 @@
     "eps": 88.57,
     "52_week_high": 1016.3,
     "52_week_low": 640.0,
-    "dividend_yield": 14.6
+    "dividend_yield": 14.44
   }
 }

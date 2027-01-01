@@ -1,14 +1,14 @@
 {
   "ticker": "HINDZINC",
-  "collected_at": "2026-12-31 08:35:41",
+  "collected_at": "2027-01-01 08:57:07",
   "company_info": {
     "name": "Hindustan Zinc Limited",
     "sector": "Basic Materials",
     "industry": "Other Industrial Metals & Mining",
-    "market_cap": 2212165582848,
-    "current_price": 523.55,
-    "pe_ratio": 10.619676,
-    "pb_ratio": 7.3817406,
+    "market_cap": 2219559878656,
+    "current_price": 525.3,
+    "pe_ratio": 10.655172,
+    "pb_ratio": 7.4064145,
     "roe": 0.95413,
     "debt_to_equity": 22.209,
     "revenue": 511329992704,
@@ -16,6 +16,6 @@
     "eps": 49.3,
     "52_week_high": 733.0,
     "52_week_low": 484.0,
-    "dividend_yield": 2.11
+    "dividend_yield": 2.09
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "AFCONS",
-  "collected_at": "2026-12-31 08:20:32",
+  "collected_at": "2027-01-01 08:44:53",
   "company_info": {
     "name": "Afcons Infrastructure Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 63413428224,
-    "current_price": 172.42,
-    "pe_ratio": 80.19534,
-    "pb_ratio": 1.1620086,
+    "market_cap": 62839685120,
+    "current_price": 170.86,
+    "pe_ratio": 79.469765,
+    "pb_ratio": 1.1514952,
     "roe": 0.01467,
     "debt_to_equity": 88.69,
     "revenue": 108958597120,
@@ -16,6 +16,6 @@
     "eps": 2.15,
     "52_week_high": 396.5,
     "52_week_low": 168.61,
-    "dividend_yield": 1.18
+    "dividend_yield": 1.17
   }
 }

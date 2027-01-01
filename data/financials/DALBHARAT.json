@@ -1,14 +1,14 @@
 {
   "ticker": "DALBHARAT",
-  "collected_at": "2026-12-31 08:28:32",
+  "collected_at": "2027-01-01 08:51:22",
   "company_info": {
     "name": "Dalmia Bharat Limited",
     "sector": "Basic Materials",
     "industry": "Building Materials",
-    "market_cap": 245704212480,
-    "current_price": 1319.2,
-    "pe_ratio": 50.5247,
-    "pb_ratio": 1.3861161,
+    "market_cap": 246535749632,
+    "current_price": 1324.5,
+    "pe_ratio": 50.727688,
+    "pb_ratio": 1.391685,
     "roe": 0.02836,
     "debt_to_equity": 57.098,
     "revenue": 152039997440,
@@ -16,6 +16,6 @@
     "eps": 26.11,
     "52_week_high": 2260.0,
     "52_week_low": 1279.2,
-    "dividend_yield": 0.66
+    "dividend_yield": 0.68
   }
 }
