@@ -1,14 +1,14 @@
 {
   "ticker": "RAJPALAYAM",
-  "collected_at": "2027-01-01 09:08:57",
+  "collected_at": "2027-01-02 08:32:12",
   "company_info": {
     "name": "Rajapalayam Mills Limited",
     "sector": "Consumer Cyclical",
     "industry": "Textile Manufacturing",
-    "market_cap": 6214414848,
-    "current_price": 674.0,
-    "pe_ratio": 5.6430006,
-    "pb_ratio": 0.25144807,
+    "market_cap": 6180761088,
+    "current_price": 670.35,
+    "pe_ratio": 5.612441,
+    "pb_ratio": 0.25008634,
     "roe": 0.0538,
     "debt_to_equity": 47.632,
     "revenue": 10747114496,
@@ -16,6 +16,6 @@
     "eps": 119.44,
     "52_week_high": 875.0,
     "52_week_low": 314.45,
-    "dividend_yield": 0.08
+    "dividend_yield": 0.07
   }
 }

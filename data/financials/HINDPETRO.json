@@ -1,14 +1,14 @@
 {
   "ticker": "HINDPETRO",
-  "collected_at": "2027-01-01 08:57:04",
+  "collected_at": "2027-01-02 08:19:49",
   "company_info": {
     "name": "Hindustan Petroleum Corporation Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Refining & Marketing",
-    "market_cap": 828254912512,
-    "current_price": 389.25,
-    "pe_ratio": 57.666668,
-    "pb_ratio": 1.5717303,
+    "market_cap": 823467311104,
+    "current_price": 387.0,
+    "pe_ratio": 57.333332,
+    "pb_ratio": 1.5626451,
     "roe": 0.02623,
     "debt_to_equity": 140.204,
     "revenue": 5028607164416,
@@ -16,6 +16,6 @@
     "eps": 6.75,
     "52_week_high": 508.45,
     "52_week_low": 316.2,
-    "dividend_yield": 4.86
+    "dividend_yield": 4.97
   }
 }

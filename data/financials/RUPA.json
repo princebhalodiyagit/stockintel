@@ -1,14 +1,14 @@
 {
   "ticker": "RUPA",
-  "collected_at": "2027-01-01 09:10:22",
+  "collected_at": "2027-01-02 08:33:40",
   "company_info": {
     "name": "Rupa & Company Limited",
     "sector": "Consumer Cyclical",
     "industry": "Apparel Manufacturing",
-    "market_cap": 8495348224,
-    "current_price": 106.8,
-    "pe_ratio": 10.920246,
-    "pb_ratio": 0.7957441,
+    "market_cap": 8515234304,
+    "current_price": 107.05,
+    "pe_ratio": 10.945808,
+    "pb_ratio": 0.7976068,
     "roe": 0.07479,
     "debt_to_equity": 31.691,
     "revenue": 12778874880,
@@ -16,6 +16,6 @@
     "eps": 9.78,
     "52_week_high": 183.2,
     "52_week_low": 103.95,
-    "dividend_yield": 2.82
+    "dividend_yield": 2.8
   }
 }

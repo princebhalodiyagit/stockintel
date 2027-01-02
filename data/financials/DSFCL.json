@@ -1,14 +1,14 @@
 {
   "ticker": "DSFCL",
-  "collected_at": "2027-01-01 08:52:36",
+  "collected_at": "2027-01-02 08:15:09",
   "company_info": {
     "name": "DCM Shriram Fine Chemicals Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 1689388160,
-    "current_price": 19.42,
+    "market_cap": 1681558912,
+    "current_price": 19.33,
     "pe_ratio": "N/A",
-    "pb_ratio": 0.80320954,
+    "pb_ratio": 0.7994872,
     "roe": -0.013259999,
     "debt_to_equity": 7.058,
     "revenue": 3703693056,
@@ -16,6 +16,6 @@
     "eps": -0.33,
     "52_week_high": 52.5,
     "52_week_low": 17.28,
-    "dividend_yield": 2.05
+    "dividend_yield": 2.07
   }
 }

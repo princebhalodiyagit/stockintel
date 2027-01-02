@@ -1,14 +1,14 @@
 {
   "ticker": "WHEELS",
-  "collected_at": "2027-01-01 09:18:24",
+  "collected_at": "2027-01-02 08:42:04",
   "company_info": {
     "name": "Wheels India Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 51949117440,
-    "current_price": 1933.9,
-    "pe_ratio": 24.676535,
-    "pb_ratio": 3.1425753,
+    "market_cap": 51640201216,
+    "current_price": 1922.4,
+    "pe_ratio": 24.529795,
+    "pb_ratio": 3.1238878,
     "roe": 0.15587,
     "debt_to_equity": 50.371,
     "revenue": 61448900608,
@@ -16,6 +16,6 @@
     "eps": 78.37,
     "52_week_high": 2549.0,
     "52_week_low": 705.85,
-    "dividend_yield": 0.72
+    "dividend_yield": 0.75
   }
 }

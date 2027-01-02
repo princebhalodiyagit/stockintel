@@ -1,14 +1,14 @@
 {
   "ticker": "TANLA",
-  "collected_at": "2027-01-01 09:14:42",
+  "collected_at": "2027-01-02 08:38:12",
   "company_info": {
     "name": "Tanla Platforms Limited",
     "sector": "Technology",
     "industry": "Software - Application",
-    "market_cap": 71188537344,
-    "current_price": 539.1,
-    "pe_ratio": 12.875567,
-    "pb_ratio": 2.626489,
+    "market_cap": 71261175808,
+    "current_price": 539.65,
+    "pe_ratio": 12.888704,
+    "pb_ratio": 2.6291687,
     "roe": 0.22241,
     "debt_to_equity": 2.754,
     "revenue": 48767160320,
@@ -16,6 +16,6 @@
     "eps": 41.87,
     "52_week_high": 738.95,
     "52_week_low": 365.9,
-    "dividend_yield": 2.34
+    "dividend_yield": 2.22
   }
 }

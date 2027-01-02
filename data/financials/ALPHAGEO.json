@@ -1,14 +1,14 @@
 {
   "ticker": "ALPHAGEO",
-  "collected_at": "2027-01-01 08:45:35",
+  "collected_at": "2027-01-02 08:07:57",
   "company_info": {
     "name": "Alphageo (India) Limited",
     "sector": "Energy",
     "industry": "Oil & Gas Equipment & Services",
-    "market_cap": 1295866624,
-    "current_price": 203.6,
-    "pe_ratio": 16.980818,
-    "pb_ratio": 0.48399907,
+    "market_cap": 1279445504,
+    "current_price": 201.02,
+    "pe_ratio": 16.765638,
+    "pb_ratio": 0.47786587,
     "roe": 0.03171,
     "debt_to_equity": "N/A",
     "revenue": 1703760000,
@@ -16,6 +16,6 @@
     "eps": 11.99,
     "52_week_high": 368.0,
     "52_week_low": 164.8,
-    "dividend_yield": 2.47
+    "dividend_yield": 2.49
   }
 }

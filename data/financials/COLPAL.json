@@ -1,14 +1,14 @@
 {
   "ticker": "COLPAL",
-  "collected_at": "2027-01-01 08:50:44",
+  "collected_at": "2027-01-02 08:13:14",
   "company_info": {
     "name": "Colgate-Palmolive (India) Limited",
     "sector": "Consumer Defensive",
     "industry": "Household & Personal Products",
-    "market_cap": 432375562240,
-    "current_price": 1589.7,
-    "pe_ratio": 31.74955,
-    "pb_ratio": 26.72528,
+    "market_cap": 431967567872,
+    "current_price": 1588.2,
+    "pe_ratio": 31.719591,
+    "pb_ratio": 26.700064,
     "roe": 0.85115,
     "debt_to_equity": 3.012,
     "revenue": 63905701888,
@@ -16,6 +16,6 @@
     "eps": 50.07,
     "52_week_high": 2301.6,
     "52_week_low": 1563.9,
-    "dividend_yield": 3.01
+    "dividend_yield": 3.02
   }
 }

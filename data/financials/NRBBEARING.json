@@ -1,14 +1,14 @@
 {
   "ticker": "NRBBEARING",
-  "collected_at": "2027-01-01 09:05:59",
+  "collected_at": "2027-01-02 08:29:06",
   "company_info": {
     "name": "NRB Bearings Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 52294586368,
-    "current_price": 539.55,
-    "pe_ratio": 36.333332,
-    "pb_ratio": 5.1267066,
+    "market_cap": 51761512448,
+    "current_price": 534.05,
+    "pe_ratio": 35.962963,
+    "pb_ratio": 5.0744467,
     "roe": 0.14446999,
     "debt_to_equity": 19.856,
     "revenue": 14557899776,
@@ -16,6 +16,6 @@
     "eps": 14.85,
     "52_week_high": 559.9,
     "52_week_low": 212.55,
-    "dividend_yield": 1.51
+    "dividend_yield": 1.49
   }
 }

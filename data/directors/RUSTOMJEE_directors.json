@@ -1,8 +1,15 @@
 {
   "ticker": "RUSTOMJEE",
   "company": "Keystone Realtors Limited",
-  "collected_at": "2027-01-01 09:10:25",
+  "collected_at": "2027-01-02 08:33:42",
   "directors": [
+    {
+      "name": "Mr. Boman Rustom Irani",
+      "role": "Founder, Chairman & MD",
+      "age": 57,
+      "year_born": 1969,
+      "total_pay": 108200000
+    },
     {
       "name": "Mr. Chandresh Dinesh Mehta",
       "role": "Executive Director",
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Salil  Chinchore",
       "role": "Group Chief Human Resources Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Atul  Date",
-      "role": "Group Head of Planning & Architecture - Real Gem Buildtech Private Limited",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

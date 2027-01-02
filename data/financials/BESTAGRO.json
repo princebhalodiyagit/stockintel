@@ -1,14 +1,14 @@
 {
   "ticker": "BESTAGRO",
-  "collected_at": "2027-01-01 08:48:26",
+  "collected_at": "2027-01-02 08:10:53",
   "company_info": {
     "name": "Best Agrolife Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 4681658368,
-    "current_price": 13.2,
-    "pe_ratio": 7.7647057,
-    "pb_ratio": 0.5418942,
+    "market_cap": 4674565120,
+    "current_price": 13.18,
+    "pe_ratio": 7.752941,
+    "pb_ratio": 0.54107314,
     "roe": 0.05752,
     "debt_to_equity": 53.979,
     "revenue": 11619200000,
@@ -16,6 +16,6 @@
     "eps": 1.7,
     "52_week_high": 34.4,
     "52_week_low": 12.3,
-    "dividend_yield": 0.78
+    "dividend_yield": 0.76
   }
 }

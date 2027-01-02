@@ -1,14 +1,14 @@
 {
   "ticker": "IRMENERGY",
-  "collected_at": "2027-01-01 08:59:02",
+  "collected_at": "2027-01-02 08:21:52",
   "company_info": {
     "name": "IRM Energy Limited",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Gas",
-    "market_cap": 8867658752,
-    "current_price": 215.97,
-    "pe_ratio": 10.313753,
-    "pb_ratio": 0.8445103,
+    "market_cap": 8877923328,
+    "current_price": 216.22,
+    "pe_ratio": 10.325692,
+    "pb_ratio": 0.8454879,
     "roe": 0.08505,
     "debt_to_equity": 6.649,
     "revenue": 12044779520,
@@ -16,6 +16,6 @@
     "eps": 20.94,
     "52_week_high": 366.89,
     "52_week_low": 165.4,
-    "dividend_yield": 0.7
+    "dividend_yield": 0.69
   }
 }

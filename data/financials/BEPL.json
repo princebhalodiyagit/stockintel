@@ -1,14 +1,14 @@
 {
   "ticker": "BEPL",
-  "collected_at": "2027-01-01 08:48:24",
+  "collected_at": "2027-01-02 08:10:51",
   "company_info": {
     "name": "Bhansali Engineering Polymers Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 24985391104,
-    "current_price": 100.4,
-    "pe_ratio": 11.255606,
-    "pb_ratio": 2.1514592,
+    "market_cap": 24908242944,
+    "current_price": 100.09,
+    "pe_ratio": 11.220852,
+    "pb_ratio": 2.1448162,
     "roe": 0.20171,
     "debt_to_equity": "N/A",
     "revenue": 15185199104,
@@ -16,6 +16,6 @@
     "eps": 8.92,
     "52_week_high": 138.5,
     "52_week_low": 74.2,
-    "dividend_yield": 3.94
+    "dividend_yield": 4.0
   }
 }

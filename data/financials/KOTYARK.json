@@ -1,14 +1,14 @@
 {
   "ticker": "KOTYARK",
-  "collected_at": "2027-01-01 09:01:14",
+  "collected_at": "2027-01-02 08:24:09",
   "company_info": {
     "name": "Kotyark Industries Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 3441859072,
-    "current_price": 30.44,
-    "pe_ratio": 14.705315,
-    "pb_ratio": 1.7305287,
+    "market_cap": 3423767808,
+    "current_price": 30.28,
+    "pe_ratio": 14.62802,
+    "pb_ratio": 1.7214327,
     "roe": 0.13951,
     "debt_to_equity": 49.671,
     "revenue": 3207936000,
@@ -16,6 +16,6 @@
     "eps": 2.07,
     "52_week_high": 45.5,
     "52_week_low": 17.381819,
-    "dividend_yield": 1.53
+    "dividend_yield": 1.5
   }
 }

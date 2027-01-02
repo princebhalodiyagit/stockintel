@@ -1,14 +1,14 @@
 {
   "ticker": "WELCORP",
-  "collected_at": "2027-01-01 09:18:15",
+  "collected_at": "2027-01-02 08:41:54",
   "company_info": {
     "name": "Welspun Corp Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 609657094144,
-    "current_price": 2311.9,
-    "pe_ratio": 25.762201,
-    "pb_ratio": 5.740143,
+    "market_cap": 611898556416,
+    "current_price": 2320.4,
+    "pe_ratio": 25.85692,
+    "pb_ratio": 5.761247,
     "roe": 0.24476999,
     "debt_to_equity": 9.947,
     "revenue": 175698804736,
@@ -16,6 +16,6 @@
     "eps": 89.74,
     "52_week_high": 2900.0,
     "52_week_low": 710.0,
-    "dividend_yield": 0.21
+    "dividend_yield": 0.22
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "NESCO",
-  "collected_at": "2027-01-01 09:05:19",
+  "collected_at": "2027-01-02 08:28:24",
   "company_info": {
     "name": "Nesco Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 75371012096,
-    "current_price": 1069.7,
-    "pe_ratio": 18.707588,
-    "pb_ratio": 2.3912406,
+    "market_cap": 75462615040,
+    "current_price": 1071.0,
+    "pe_ratio": 18.730326,
+    "pb_ratio": 2.3941467,
     "roe": 0.13539,
     "debt_to_equity": 2.939,
     "revenue": 10534899712,
@@ -16,6 +16,6 @@
     "eps": 57.18,
     "52_week_high": 1323.9,
     "52_week_low": 933.4,
-    "dividend_yield": 0.67
+    "dividend_yield": 0.65
   }
 }

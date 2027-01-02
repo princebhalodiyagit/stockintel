@@ -1,14 +1,14 @@
 {
   "ticker": "BECTORFOOD",
-  "collected_at": "2027-01-01 08:48:17",
+  "collected_at": "2027-01-02 08:10:44",
   "company_info": {
     "name": "Mrs. Bectors Food Specialities Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 67200237568,
-    "current_price": 218.9,
-    "pe_ratio": 42.504852,
-    "pb_ratio": 5.0386705,
+    "market_cap": 67068235776,
+    "current_price": 218.47,
+    "pe_ratio": 42.42136,
+    "pb_ratio": 5.028773,
     "roe": 0.12398,
     "debt_to_equity": 14.647,
     "revenue": 21984641024,
@@ -16,6 +16,6 @@
     "eps": 5.15,
     "52_week_high": 265.8,
     "52_week_low": 165.0,
-    "dividend_yield": 0.59
+    "dividend_yield": 0.6
   }
 }

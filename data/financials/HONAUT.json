@@ -1,14 +1,14 @@
 {
   "ticker": "HONAUT",
-  "collected_at": "2027-01-01 08:57:19",
+  "collected_at": "2027-01-02 08:20:04",
   "company_info": {
     "name": "Honeywell Automation India Limited",
     "sector": "Industrials",
     "industry": "Electrical Equipment & Parts",
-    "market_cap": 245514207232,
-    "current_price": 27750.0,
-    "pe_ratio": 43.40278,
-    "pb_ratio": 5.2630253,
+    "market_cap": 245027602432,
+    "current_price": 27695.0,
+    "pe_ratio": 43.316753,
+    "pb_ratio": 5.252594,
     "roe": 0.12771,
     "debt_to_equity": 2.138,
     "revenue": 47777001472,
@@ -16,6 +16,6 @@
     "eps": 639.36,
     "52_week_high": 41495.0,
     "52_week_low": 26220.0,
-    "dividend_yield": 0.39
+    "dividend_yield": 0.4
   }
 }

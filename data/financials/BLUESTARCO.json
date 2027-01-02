@@ -1,14 +1,14 @@
 {
   "ticker": "BLUESTARCO",
-  "collected_at": "2027-01-01 08:49:02",
+  "collected_at": "2027-01-02 08:11:31",
   "company_info": {
     "name": "Blue Star Limited",
     "sector": "Industrials",
     "industry": "Building Products & Equipment",
-    "market_cap": 319513198592,
-    "current_price": 1554.1,
-    "pe_ratio": 58.645283,
-    "pb_ratio": 9.15825,
+    "market_cap": 318464688128,
+    "current_price": 1549.0,
+    "pe_ratio": 58.45283,
+    "pb_ratio": 9.128196,
     "roe": 0.16178,
     "debt_to_equity": 22.339,
     "revenue": 133062402048,
@@ -16,6 +16,6 @@
     "eps": 26.5,
     "52_week_high": 2029.6,
     "52_week_low": 1432.3,
-    "dividend_yield": 0.54
+    "dividend_yield": 0.55
   }
 }

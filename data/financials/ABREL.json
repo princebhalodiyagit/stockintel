@@ -1,14 +1,14 @@
 {
   "ticker": "ABREL",
-  "collected_at": "2027-01-01 08:44:19",
+  "collected_at": "2027-01-02 08:06:39",
   "company_info": {
     "name": "Aditya Birla Real Estate Limited",
     "sector": "Real Estate",
     "industry": "Real Estate Services",
-    "market_cap": 136841609216,
-    "current_price": 1233.5,
+    "market_cap": 136530976768,
+    "current_price": 1230.7,
     "pe_ratio": "N/A",
-    "pb_ratio": 2.988383,
+    "pb_ratio": 2.9815996,
     "roe": -0.033570003,
     "debt_to_equity": 78.8,
     "revenue": 11847799808,
@@ -16,6 +16,6 @@
     "eps": -17.87,
     "52_week_high": 1708.6,
     "52_week_low": 995.0,
-    "dividend_yield": 0.21
+    "dividend_yield": 0.2
   }
 }

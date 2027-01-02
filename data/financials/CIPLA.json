@@ -1,14 +1,14 @@
 {
   "ticker": "CIPLA",
-  "collected_at": "2027-01-01 08:50:29",
+  "collected_at": "2027-01-02 08:12:59",
   "company_info": {
     "name": "Cipla Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 1201335304192,
-    "current_price": 1487.0,
-    "pe_ratio": 41.478382,
-    "pb_ratio": 3.3939466,
+    "market_cap": 1197376667648,
+    "current_price": 1482.1,
+    "pe_ratio": 41.3417,
+    "pb_ratio": 3.3827627,
     "roe": 0.08327,
     "debt_to_equity": 1.969,
     "revenue": 279885512704,
@@ -16,6 +16,6 @@
     "eps": 35.85,
     "52_week_high": 1594.9,
     "52_week_low": 1165.7,
-    "dividend_yield": 0.86
+    "dividend_yield": 0.88
   }
 }

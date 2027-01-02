@@ -1,14 +1,14 @@
 {
   "ticker": "TIPSMUSIC",
-  "collected_at": "2027-01-01 09:15:48",
+  "collected_at": "2027-01-02 08:39:22",
   "company_info": {
     "name": "Tips Music Limited",
     "sector": "Communication Services",
     "industry": "Entertainment",
-    "market_cap": 97022812160,
-    "current_price": 763.0,
-    "pe_ratio": 43.75,
-    "pb_ratio": 30.03937,
+    "market_cap": 97200840704,
+    "current_price": 764.4,
+    "pe_ratio": 43.830276,
+    "pb_ratio": 30.09449,
     "roe": 0.78121,
     "debt_to_equity": 1.258,
     "revenue": 4247981056,
@@ -16,6 +16,6 @@
     "eps": 17.44,
     "52_week_high": 849.9,
     "52_week_low": 481.15,
-    "dividend_yield": 1.52
+    "dividend_yield": 1.5
   }
 }

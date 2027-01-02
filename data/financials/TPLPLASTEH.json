@@ -1,14 +1,14 @@
 {
   "ticker": "TPLPLASTEH",
-  "collected_at": "2027-01-01 09:16:04",
+  "collected_at": "2027-01-02 08:39:39",
   "company_info": {
     "name": "TPL Plastech Limited",
     "sector": "Consumer Cyclical",
     "industry": "Packaging & Containers",
-    "market_cap": 6652875776,
-    "current_price": 85.29,
-    "pe_ratio": 20.502405,
-    "pb_ratio": 3.8455296,
+    "market_cap": 6571752960,
+    "current_price": 84.25,
+    "pe_ratio": 20.252405,
+    "pb_ratio": 3.798638,
     "roe": 0.1943,
     "debt_to_equity": 21.523,
     "revenue": 4991687168,
@@ -16,6 +16,6 @@
     "eps": 4.16,
     "52_week_high": 95.32,
     "52_week_low": 50.01,
-    "dividend_yield": 1.57
+    "dividend_yield": 1.54
   }
 }

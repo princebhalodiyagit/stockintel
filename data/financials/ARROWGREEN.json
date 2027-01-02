@@ -1,14 +1,14 @@
 {
   "ticker": "ARROWGREEN",
-  "collected_at": "2027-01-01 08:46:27",
+  "collected_at": "2027-01-02 08:08:50",
   "company_info": {
     "name": "Arrow Greentech Limited",
     "sector": "Consumer Cyclical",
     "industry": "Packaging & Containers",
-    "market_cap": 10365413376,
-    "current_price": 687.0,
-    "pe_ratio": 14.3125,
-    "pb_ratio": 3.7016284,
+    "market_cap": 10354097152,
+    "current_price": 686.25,
+    "pe_ratio": 14.296875,
+    "pb_ratio": 3.6975873,
     "roe": 0.29587,
     "debt_to_equity": 0.671,
     "revenue": 2711300096,
@@ -16,6 +16,6 @@
     "eps": 48.0,
     "52_week_high": 952.75,
     "52_week_low": 341.95,
-    "dividend_yield": 0.72
+    "dividend_yield": 0.73
   }
 }

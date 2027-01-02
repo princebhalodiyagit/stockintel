@@ -1,14 +1,14 @@
 {
   "ticker": "NOCIL",
-  "collected_at": "2027-01-01 09:05:51",
+  "collected_at": "2027-01-02 08:28:58",
   "company_info": {
     "name": "NOCIL Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 20471128064,
-    "current_price": 122.55,
-    "pe_ratio": 26.298285,
-    "pb_ratio": 1.133138,
+    "market_cap": 20436047872,
+    "current_price": 122.34,
+    "pe_ratio": 26.25322,
+    "pb_ratio": 1.1311961,
     "roe": 0.04364,
     "debt_to_equity": 0.363,
     "revenue": 14760999936,
@@ -16,6 +16,6 @@
     "eps": 4.66,
     "52_week_high": 211.2,
     "52_week_low": 121.5,
-    "dividend_yield": 1.22
+    "dividend_yield": 1.23
   }
 }

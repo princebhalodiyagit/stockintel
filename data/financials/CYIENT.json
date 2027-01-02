@@ -1,14 +1,14 @@
 {
   "ticker": "CYIENT",
-  "collected_at": "2027-01-01 08:51:18",
+  "collected_at": "2027-01-02 08:13:48",
   "company_info": {
     "name": "Cyient Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 150022733824,
-    "current_price": 1439.0,
-    "pe_ratio": 42.348442,
-    "pb_ratio": 2.9692633,
+    "market_cap": 149292941312,
+    "current_price": 1432.0,
+    "pe_ratio": 42.142437,
+    "pb_ratio": 2.9548194,
     "roe": 0.0694,
     "debt_to_equity": 49.22,
     "revenue": 80861003776,
@@ -16,6 +16,6 @@
     "eps": 33.98,
     "52_week_high": 1543.0,
     "52_week_low": 750.3,
-    "dividend_yield": 1.67
+    "dividend_yield": 1.68
   }
 }

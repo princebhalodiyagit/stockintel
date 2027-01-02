@@ -1,7 +1,7 @@
 {
   "ticker": "ABFRL",
   "company": "Aditya Birla Fashion and Retail Limited",
-  "collected_at": "2027-01-01 08:44:15",
+  "collected_at": "2027-01-02 08:06:35",
   "directors": [
     {
       "name": "Mr. Ashish  Dikshit",
@@ -20,6 +20,13 @@
     {
       "name": "Mr. Anil Kumar Malik IAS",
       "role": "Chief Investor Relations Officer & President",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Nikhil  Modha",
+      "role": "Chief Financial Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Praveen Kailash Shrikhande",
       "role": "Chief Digital & Information Technology Officer",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Swaminathan  Ramachandran",
-      "role": "Chief Supply Chain Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

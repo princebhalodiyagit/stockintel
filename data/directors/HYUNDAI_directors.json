@@ -1,7 +1,7 @@
 {
   "ticker": "HYUNDAI",
   "company": "Hyundai Motor India Limited",
-  "collected_at": "2027-01-01 08:57:30",
+  "collected_at": "2027-01-02 08:20:16",
   "directors": [
     {
       "name": "Mr. Tarun  Garg",
@@ -23,6 +23,13 @@
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": 11200000
+    },
+    {
+      "name": "Mr. Ilsun  Yoon",
+      "role": "CFO & Whole-time Director",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
     },
     {
       "name": "Mr. K. S. Hariharan",
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Anish  Agarwal",
       "role": "Head of Lucknow Zone",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Pankaj  Tiwari",
-      "role": "Head of Central Zone",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

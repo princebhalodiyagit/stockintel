@@ -1,14 +1,14 @@
 {
   "ticker": "SPAL",
-  "collected_at": "2027-01-01 09:13:06",
+  "collected_at": "2027-01-02 08:36:31",
   "company_info": {
     "name": "S.P. Apparels Limited",
     "sector": "Consumer Cyclical",
     "industry": "Apparel Manufacturing",
-    "market_cap": 28822986752,
-    "current_price": 229.31,
-    "pe_ratio": 26.851288,
-    "pb_ratio": 2.8510506,
+    "market_cap": 28722429952,
+    "current_price": 228.51,
+    "pe_ratio": 26.75761,
+    "pb_ratio": 2.841104,
     "roe": 0.11337,
     "debt_to_equity": 44.773,
     "revenue": 16011490304,
@@ -16,6 +16,6 @@
     "eps": 8.54,
     "52_week_high": 258.9,
     "52_week_low": 120.0,
-    "dividend_yield": 0.27
+    "dividend_yield": 0.26
   }
 }

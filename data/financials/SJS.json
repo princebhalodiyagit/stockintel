@@ -1,14 +1,14 @@
 {
   "ticker": "SJS",
-  "collected_at": "2027-01-01 09:12:37",
+  "collected_at": "2027-01-02 08:36:01",
   "company_info": {
     "name": "S.J.S. Enterprises Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 75066810368,
-    "current_price": 2327.2,
-    "pe_ratio": 33.203026,
-    "pb_ratio": 7.503684,
+    "market_cap": 74924892160,
+    "current_price": 2322.8,
+    "pe_ratio": 33.14025,
+    "pb_ratio": 7.489497,
     "roe": 0.25744,
     "debt_to_equity": 2.366,
     "revenue": 10473790464,
@@ -16,6 +16,6 @@
     "eps": 70.09,
     "52_week_high": 2590.0,
     "52_week_low": 1503.0,
-    "dividend_yield": 0.16
+    "dividend_yield": 0.15
   }
 }

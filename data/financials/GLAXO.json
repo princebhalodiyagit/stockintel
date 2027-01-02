@@ -1,14 +1,14 @@
 {
   "ticker": "GLAXO",
-  "collected_at": "2027-01-01 08:55:03",
+  "collected_at": "2027-01-02 08:17:42",
   "company_info": {
     "name": "GlaxoSmithKline Pharmaceuticals Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - General",
-    "market_cap": 487042351104,
-    "current_price": 2875.0,
-    "pe_ratio": 42.479313,
-    "pb_ratio": 25.888073,
+    "market_cap": 487245611008,
+    "current_price": 2876.2,
+    "pe_ratio": 42.497044,
+    "pb_ratio": 25.898878,
     "roe": 0.63896,
     "debt_to_equity": 2.087,
     "revenue": 41585745920,
@@ -16,6 +16,6 @@
     "eps": 67.68,
     "52_week_high": 3120.7,
     "52_week_low": 2088.1,
-    "dividend_yield": 1.97
+    "dividend_yield": 1.98
   }
 }

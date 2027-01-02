@@ -1,14 +1,14 @@
 {
   "ticker": "ANURAS",
-  "collected_at": "2027-01-01 08:45:59",
+  "collected_at": "2027-01-02 08:08:22",
   "company_info": {
     "name": "Anupam Rasayan India Ltd",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 150361473024,
-    "current_price": 1320.7,
-    "pe_ratio": 72.2879,
-    "pb_ratio": 1.922254,
+    "market_cap": 148710653952,
+    "current_price": 1306.2,
+    "pe_ratio": 71.49425,
+    "pb_ratio": 1.9011495,
     "roe": 0.043730002,
     "debt_to_equity": 35.958,
     "revenue": 26091440128,
@@ -16,6 +16,6 @@
     "eps": 18.27,
     "52_week_high": 1451.5,
     "52_week_low": 1067.8,
-    "dividend_yield": 0.12
+    "dividend_yield": 0.11
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MENONBE",
-  "collected_at": "2027-01-01 09:03:38",
+  "collected_at": "2027-01-02 08:26:39",
   "company_info": {
     "name": "Menon Bearings Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 20995385344,
-    "current_price": 374.65,
-    "pe_ratio": 43.31214,
-    "pb_ratio": 10.461285,
+    "market_cap": 20832870400,
+    "current_price": 371.75,
+    "pe_ratio": 42.97688,
+    "pb_ratio": 10.380309,
     "roe": 0.2755,
     "debt_to_equity": 24.608,
     "revenue": 3542491904,
@@ -16,6 +16,6 @@
     "eps": 8.65,
     "52_week_high": 409.7,
     "52_week_low": 101.8,
-    "dividend_yield": 0.55
+    "dividend_yield": 0.54
   }
 }

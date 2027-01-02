@@ -1,7 +1,7 @@
 {
   "ticker": "ABB",
   "company": "ABB India Limited",
-  "collected_at": "2027-01-01 08:44:10",
+  "collected_at": "2027-01-02 08:06:30",
   "directors": [
     {
       "name": "Mr. Sanjeev  Sharma",
@@ -20,6 +20,13 @@
     {
       "name": "Mr. Trivikram  Guda",
       "role": "Compliance Officer, Company Secretary & Global Head of Labor and Employment of Motion",
+      "age": "N/A",
+      "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Suneel Kumar Munaga",
+      "role": "Chief Financial Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"
@@ -62,13 +69,6 @@
     {
       "name": "Mr. G.  Balaji",
       "role": "President of Energy Industries Division Process Automation",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Mr. Kiran  Dutt",
-      "role": "President of Electrification Products",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

@@ -1,14 +1,14 @@
 {
   "ticker": "CSLFINANCE",
-  "collected_at": "2027-01-01 08:51:11",
+  "collected_at": "2027-01-02 08:13:41",
   "company_info": {
     "name": "CSL Finance Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 4858420736,
-    "current_price": 216.05,
-    "pe_ratio": 5.600052,
-    "pb_ratio": 0.76222897,
+    "market_cap": 4835933696,
+    "current_price": 215.05,
+    "pe_ratio": 5.5741315,
+    "pb_ratio": 0.75870097,
     "roe": 0.14255,
     "debt_to_equity": 149.282,
     "revenue": 2814950912,
@@ -16,6 +16,6 @@
     "eps": 38.58,
     "52_week_high": 317.45,
     "52_week_low": 197.9,
-    "dividend_yield": 1.43
+    "dividend_yield": 1.4
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "SWELECTES",
-  "collected_at": "2027-01-01 09:14:29",
+  "collected_at": "2027-01-02 08:37:59",
   "company_info": {
     "name": "Swelect Energy Systems Limited",
     "sector": "Technology",
     "industry": "Solar",
-    "market_cap": 8856432640,
-    "current_price": 570.05,
-    "pe_ratio": 31.184353,
-    "pb_ratio": 0.935419,
+    "market_cap": 8790403072,
+    "current_price": 565.8,
+    "pe_ratio": 30.951859,
+    "pb_ratio": 0.92844504,
     "roe": 0.03201,
     "debt_to_equity": 115.56,
     "revenue": 5981632000,
@@ -16,6 +16,6 @@
     "eps": 18.28,
     "52_week_high": 712.5,
     "52_week_low": 483.1,
-    "dividend_yield": 0.6
+    "dividend_yield": 0.62
   }
 }

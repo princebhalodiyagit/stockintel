@@ -1,14 +1,14 @@
 {
   "ticker": "VELJAN",
-  "collected_at": "2027-01-01 09:17:22",
+  "collected_at": "2027-01-02 08:40:58",
   "company_info": {
     "name": "Veljan Denison Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 8550000128,
-    "current_price": 1900.0,
-    "pe_ratio": 32.083755,
-    "pb_ratio": 3.258491,
+    "market_cap": 8280899584,
+    "current_price": 1840.2,
+    "pe_ratio": 31.07396,
+    "pb_ratio": 3.1559343,
     "roe": 0.10647,
     "debt_to_equity": 0.459,
     "revenue": 1704748032,
@@ -16,6 +16,6 @@
     "eps": 59.22,
     "52_week_high": 2790.7,
     "52_week_low": 1701.1,
-    "dividend_yield": 0.47
+    "dividend_yield": 0.46
   }
 }

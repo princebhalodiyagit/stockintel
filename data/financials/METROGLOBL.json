@@ -1,14 +1,14 @@
 {
   "ticker": "METROGLOBL",
-  "collected_at": "2027-01-01 09:03:41",
+  "collected_at": "2027-01-02 08:26:42",
   "company_info": {
     "name": "MetroGlobal Limited",
     "sector": "Industrials",
     "industry": "Conglomerates",
-    "market_cap": 1391317504,
-    "current_price": 112.8,
-    "pe_ratio": 5.961945,
-    "pb_ratio": 0.32728666,
+    "market_cap": 1467173888,
+    "current_price": 118.95,
+    "pe_ratio": 6.286998,
+    "pb_ratio": 0.3451307,
     "roe": 0.05434,
     "debt_to_equity": 6.3,
     "revenue": 2492409088,
@@ -16,6 +16,6 @@
     "eps": 18.92,
     "52_week_high": 165.0,
     "52_week_low": 110.0,
-    "dividend_yield": 2.22
+    "dividend_yield": 2.1
   }
 }

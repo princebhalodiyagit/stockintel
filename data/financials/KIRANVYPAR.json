@@ -1,14 +1,14 @@
 {
   "ticker": "KIRANVYPAR",
-  "collected_at": "2027-01-01 09:00:51",
+  "collected_at": "2027-01-02 08:23:46",
   "company_info": {
     "name": "Kiran Vyapar Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 5789436928,
-    "current_price": 212.19,
-    "pe_ratio": 282.92,
-    "pb_ratio": 0.25365165,
+    "market_cap": 5934861824,
+    "current_price": 217.52,
+    "pe_ratio": 290.02667,
+    "pb_ratio": 0.26002312,
     "roe": -0.0002,
     "debt_to_equity": 22.248,
     "revenue": 1069700992,
@@ -16,6 +16,6 @@
     "eps": 0.75,
     "52_week_high": 228.0,
     "52_week_low": 149.6,
-    "dividend_yield": 0.5
+    "dividend_yield": 0.46
   }
 }

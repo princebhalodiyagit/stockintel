@@ -1,14 +1,14 @@
 {
   "ticker": "IRFC",
-  "collected_at": "2027-01-01 08:58:59",
+  "collected_at": "2027-01-02 08:21:49",
   "company_info": {
     "name": "Indian Railway Finance Corporation Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 980660715520,
-    "current_price": 75.04,
-    "pe_ratio": 13.304965,
-    "pb_ratio": 1.6174854,
+    "market_cap": 980137934848,
+    "current_price": 75.0,
+    "pe_ratio": 13.297873,
+    "pb_ratio": 1.6166232,
     "roe": 0.12627,
     "debt_to_equity": 715.064,
     "revenue": 75951996928,
@@ -16,6 +16,6 @@
     "eps": 5.64,
     "52_week_high": 129.75,
     "52_week_low": 73.05,
-    "dividend_yield": 2.95
+    "dividend_yield": 2.93
   }
 }

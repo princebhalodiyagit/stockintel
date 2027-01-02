@@ -1,14 +1,14 @@
 {
   "ticker": "LXCHEM",
-  "collected_at": "2027-01-01 09:02:27",
+  "collected_at": "2027-01-02 08:25:24",
   "company_info": {
     "name": "Laxmi Organic Industries Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 37157191680,
-    "current_price": 133.7,
-    "pe_ratio": 28.876888,
-    "pb_ratio": 1.7542247,
+    "market_cap": 37109948416,
+    "current_price": 133.53,
+    "pe_ratio": 28.840172,
+    "pb_ratio": 1.7519943,
     "roe": 0.08502,
     "debt_to_equity": 33.681,
     "revenue": 35050561536,
@@ -16,6 +16,6 @@
     "eps": 4.63,
     "52_week_high": 203.8,
     "52_week_low": 107.6,
-    "dividend_yield": 0.23
+    "dividend_yield": 0.22
   }
 }

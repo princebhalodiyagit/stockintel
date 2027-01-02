@@ -1,14 +1,14 @@
 {
   "ticker": "GULPOLY",
-  "collected_at": "2027-01-01 08:56:15",
+  "collected_at": "2027-01-02 08:18:58",
   "company_info": {
     "name": "Gulshan Polyols Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 8363670528,
-    "current_price": 134.5,
-    "pe_ratio": 4.8381295,
-    "pb_ratio": 1.0451065,
+    "market_cap": 8358695936,
+    "current_price": 134.42,
+    "pe_ratio": 4.835252,
+    "pb_ratio": 1.044485,
     "roe": 0.23661,
     "debt_to_equity": 29.054,
     "revenue": 24322996224,
@@ -16,6 +16,6 @@
     "eps": 27.8,
     "52_week_high": 227.63,
     "52_week_low": 121.5,
-    "dividend_yield": 1.13
+    "dividend_yield": 1.12
   }
 }

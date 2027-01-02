@@ -1,14 +1,14 @@
 {
   "ticker": "RUCHIRA",
-  "collected_at": "2027-01-01 09:10:21",
+  "collected_at": "2027-01-02 08:33:39",
   "company_info": {
     "name": "Ruchira Papers Limited",
     "sector": "Basic Materials",
     "industry": "Paper & Paper Products",
-    "market_cap": 2848405248,
-    "current_price": 95.44,
-    "pe_ratio": 13.576102,
-    "pb_ratio": 0.5646903,
+    "market_cap": 2839153152,
+    "current_price": 95.13,
+    "pe_ratio": 13.532005,
+    "pb_ratio": 0.5628561,
     "roe": 0.04188,
     "debt_to_equity": 34.558,
     "revenue": 6799773184,
@@ -16,6 +16,6 @@
     "eps": 7.03,
     "52_week_high": 128.95,
     "52_week_low": 92.65,
-    "dividend_yield": 2.62
+    "dividend_yield": 2.63
   }
 }

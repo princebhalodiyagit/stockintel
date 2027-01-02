@@ -1,14 +1,14 @@
 {
   "ticker": "RML",
-  "collected_at": "2027-01-01 09:09:53",
+  "collected_at": "2027-01-02 08:33:10",
   "company_info": {
     "name": "Rane (Madras) Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 32407304192,
-    "current_price": 1172.6,
-    "pe_ratio": 7.7558036,
-    "pb_ratio": 3.0460544,
+    "market_cap": 32089477120,
+    "current_price": 1161.1,
+    "pe_ratio": 7.6797404,
+    "pb_ratio": 3.016181,
     "roe": 0.48654997,
     "debt_to_equity": 116.405,
     "revenue": 43417698304,
@@ -16,6 +16,6 @@
     "eps": 151.19,
     "52_week_high": 1440.0,
     "52_week_low": 608.5,
-    "dividend_yield": 1.43
+    "dividend_yield": 1.38
   }
 }

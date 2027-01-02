@@ -1,14 +1,14 @@
 {
   "ticker": "MUFTI",
-  "collected_at": "2027-01-01 09:04:33",
+  "collected_at": "2027-01-02 08:27:37",
   "company_info": {
     "name": "Credo Brands Marketing Limited",
     "sector": "Consumer Cyclical",
     "industry": "Apparel Retail",
-    "market_cap": 4579921408,
-    "current_price": 70.01,
-    "pe_ratio": 8.850822,
-    "pb_ratio": 1.0046061,
+    "market_cap": 4566183936,
+    "current_price": 69.8,
+    "pe_ratio": 8.824274,
+    "pb_ratio": 1.0015928,
     "roe": 0.11884,
     "debt_to_equity": 47.871,
     "revenue": 6230080000,
@@ -16,6 +16,6 @@
     "eps": 7.91,
     "52_week_high": 110.0,
     "52_week_low": 62.1,
-    "dividend_yield": 2.93
+    "dividend_yield": 2.87
   }
 }

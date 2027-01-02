@@ -1,14 +1,14 @@
 {
   "ticker": "GMBREW",
-  "collected_at": "2027-01-01 08:55:11",
+  "collected_at": "2027-01-02 08:17:50",
   "company_info": {
     "name": "G.M. Breweries Limited",
     "sector": "Consumer Defensive",
     "industry": "Beverages - Wineries & Distilleries",
-    "market_cap": 19377618944,
-    "current_price": 848.15,
-    "pe_ratio": 11.54574,
-    "pb_ratio": 1.7041357,
+    "market_cap": 19370764288,
+    "current_price": 847.85,
+    "pe_ratio": 11.541656,
+    "pb_ratio": 1.7035328,
     "roe": 0.16327,
     "debt_to_equity": 1.482,
     "revenue": 20431380480,
@@ -16,6 +16,6 @@
     "eps": 73.46,
     "52_week_high": 1328.8,
     "52_week_low": 775.0,
-    "dividend_yield": 1.05
+    "dividend_yield": 1.06
   }
 }

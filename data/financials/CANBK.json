@@ -1,14 +1,14 @@
 {
   "ticker": "CANBK",
-  "collected_at": "2027-01-01 08:49:35",
+  "collected_at": "2027-01-02 08:12:05",
   "company_info": {
     "name": "Canara Bank",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 1089657307136,
-    "current_price": 120.13,
-    "pe_ratio": 5.3462396,
-    "pb_ratio": 0.85158724,
+    "market_cap": 1093285576704,
+    "current_price": 120.53,
+    "pe_ratio": 5.364041,
+    "pb_ratio": 0.8544228,
     "roe": 0.1512,
     "debt_to_equity": "N/A",
     "revenue": 495368798208,
@@ -16,6 +16,6 @@
     "eps": 22.47,
     "52_week_high": 162.89,
     "52_week_low": 114.63,
-    "dividend_yield": 3.49
+    "dividend_yield": 3.48
   }
 }

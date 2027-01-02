@@ -1,14 +1,14 @@
 {
   "ticker": "NETWEB",
-  "collected_at": "2027-01-01 09:05:21",
+  "collected_at": "2027-01-02 08:28:26",
   "company_info": {
     "name": "Netweb Technologies India Limited",
     "sector": "Technology",
     "industry": "Computer Hardware",
-    "market_cap": 240578297856,
-    "current_price": 4046.9,
-    "pe_ratio": 63.262463,
-    "pb_ratio": 11.165278,
+    "market_cap": 239436906496,
+    "current_price": 4027.7,
+    "pe_ratio": 62.962322,
+    "pb_ratio": 11.112307,
     "roe": 0.27276,
     "debt_to_equity": 15.817,
     "revenue": 37215920128,
@@ -16,6 +16,6 @@
     "eps": 63.97,
     "52_week_high": 5813.0,
     "52_week_low": 3006.1,
-    "dividend_yield": 0.08
+    "dividend_yield": 0.07
   }
 }

@@ -1,7 +1,7 @@
 {
   "ticker": "BIOCON",
   "company": "Biocon Limited",
-  "collected_at": "2027-01-01 08:48:47",
+  "collected_at": "2027-01-02 08:11:15",
   "directors": [
     {
       "name": "Dr. Kiran  Mazumdar-Shaw B.Sc (Hons), B.Sc.",
@@ -29,6 +29,13 @@
       "role": "Chief Operations Officer",
       "age": "N/A",
       "year_born": "N/A",
+      "total_pay": "N/A"
+    },
+    {
+      "name": "Mr. Mukesh  Rathi",
+      "role": "Chief Technology Officer",
+      "age": 50,
+      "year_born": 1976,
       "total_pay": "N/A"
     },
     {
@@ -62,13 +69,6 @@
     {
       "name": "Mr. Matthew  Erick",
       "role": "Chief Commercial Officer of Advanced Markets - Biocon Biologics",
-      "age": "N/A",
-      "year_born": "N/A",
-      "total_pay": "N/A"
-    },
-    {
-      "name": "Ms. Chandana Madishetty Sureshwar",
-      "role": "Chief Risk Officer",
       "age": "N/A",
       "year_born": "N/A",
       "total_pay": "N/A"

@@ -1,14 +1,14 @@
 {
   "ticker": "DCMSRIND",
-  "collected_at": "2027-01-01 08:51:40",
+  "collected_at": "2027-01-02 08:14:11",
   "company_info": {
     "name": "DCM Shriram Industries Limited",
     "sector": "Consumer Defensive",
     "industry": "Confectioners",
-    "market_cap": 5307393024,
-    "current_price": 61.01,
-    "pe_ratio": 12.63147,
-    "pb_ratio": 1.4140033,
+    "market_cap": 5227360256,
+    "current_price": 60.09,
+    "pe_ratio": 12.440994,
+    "pb_ratio": 1.3926809,
     "roe": 0.06594,
     "debt_to_equity": 19.446,
     "revenue": 7393653248,
@@ -16,6 +16,6 @@
     "eps": 4.83,
     "52_week_high": 74.21,
     "52_week_low": 31.9,
-    "dividend_yield": 0.66
+    "dividend_yield": 0.67
   }
 }

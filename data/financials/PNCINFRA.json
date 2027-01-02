@@ -1,14 +1,14 @@
 {
   "ticker": "PNCINFRA",
-  "collected_at": "2027-01-01 09:07:48",
+  "collected_at": "2027-01-02 08:30:59",
   "company_info": {
     "name": "PNC Infratech Limited",
     "sector": "Industrials",
     "industry": "Engineering & Construction",
-    "market_cap": 28827308032,
-    "current_price": 112.37,
-    "pe_ratio": 4.5678864,
-    "pb_ratio": 0.39770094,
+    "market_cap": 28945313792,
+    "current_price": 112.83,
+    "pe_ratio": 4.5865855,
+    "pb_ratio": 0.39932895,
     "roe": 0.091000006,
     "debt_to_equity": 81.801,
     "revenue": 58285903872,
@@ -16,6 +16,6 @@
     "eps": 24.6,
     "52_week_high": 261.0,
     "52_week_low": 107.35,
-    "dividend_yield": 0.54
+    "dividend_yield": 0.53
   }
 }

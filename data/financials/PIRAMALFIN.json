@@ -1,14 +1,14 @@
 {
   "ticker": "PIRAMALFIN",
-  "collected_at": "2027-01-01 09:07:37",
+  "collected_at": "2027-01-02 08:30:48",
   "company_info": {
     "name": "Piramal Finance Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 437714976768,
-    "current_price": 1845.9,
-    "pe_ratio": 22.090714,
-    "pb_ratio": 1.3568703,
+    "market_cap": 437359280128,
+    "current_price": 1844.4,
+    "pe_ratio": 22.072763,
+    "pb_ratio": 1.3557677,
     "roe": 0.06513,
     "debt_to_equity": 275.204,
     "revenue": 53808599040,
@@ -16,6 +16,6 @@
     "eps": 83.56,
     "52_week_high": 2326.4,
     "52_week_low": 1620.1,
-    "dividend_yield": 0.61
+    "dividend_yield": 0.6
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "LUMAXIND",
-  "collected_at": "2027-01-01 09:02:23",
+  "collected_at": "2027-01-02 08:25:20",
   "company_info": {
     "name": "Lumax Industries Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 56549105664,
-    "current_price": 6049.5,
-    "pe_ratio": 27.73092,
-    "pb_ratio": 5.8317204,
+    "market_cap": 56226607104,
+    "current_price": 6015.0,
+    "pe_ratio": 27.572771,
+    "pb_ratio": 5.7984624,
     "roe": 0.22822,
     "debt_to_equity": 110.129,
     "revenue": 48186114048,
@@ -16,6 +16,6 @@
     "eps": 218.15,
     "52_week_high": 6934.5,
     "52_week_low": 4507.2,
-    "dividend_yield": 0.9
+    "dividend_yield": 0.91
   }
 }

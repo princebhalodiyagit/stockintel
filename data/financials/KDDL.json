@@ -1,14 +1,14 @@
 {
   "ticker": "KDDL",
-  "collected_at": "2027-01-01 09:00:35",
+  "collected_at": "2027-01-02 08:23:29",
   "company_info": {
     "name": "KDDL Limited",
     "sector": "Consumer Cyclical",
     "industry": "Luxury Goods",
-    "market_cap": 56320864256,
-    "current_price": 4579.2,
-    "pe_ratio": 58.045383,
-    "pb_ratio": 5.0853105,
+    "market_cap": 56313483264,
+    "current_price": 4578.6,
+    "pe_ratio": 58.037777,
+    "pb_ratio": 5.0846443,
     "roe": 0.08636,
     "debt_to_equity": 33.331,
     "revenue": 24908310528,
@@ -16,6 +16,6 @@
     "eps": 78.89,
     "52_week_high": 5198.0,
     "52_week_low": 1990.0,
-    "dividend_yield": 0.18
+    "dividend_yield": 0.17
   }
 }

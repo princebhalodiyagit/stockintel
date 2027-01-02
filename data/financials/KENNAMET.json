@@ -1,14 +1,14 @@
 {
   "ticker": "KENNAMET",
-  "collected_at": "2027-01-01 09:00:39",
+  "collected_at": "2027-01-02 08:23:33",
   "company_info": {
     "name": "Kennametal India Limited",
     "sector": "Industrials",
     "industry": "Tools & Accessories",
-    "market_cap": 70330368000,
-    "current_price": 3200.0,
-    "pe_ratio": 26.57366,
-    "pb_ratio": 8.238293,
+    "market_cap": 72304017408,
+    "current_price": 3289.8,
+    "pe_ratio": 27.319384,
+    "pb_ratio": 8.46948,
     "roe": "N/A",
     "debt_to_equity": 0.223,
     "revenue": 17664000000,
@@ -16,6 +16,6 @@
     "eps": 120.42,
     "52_week_high": 5136.0,
     "52_week_low": 2405.2,
-    "dividend_yield": 1.25
+    "dividend_yield": 1.22
   }
 }

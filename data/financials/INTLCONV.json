@@ -1,14 +1,14 @@
 {
   "ticker": "INTLCONV",
-  "collected_at": "2027-01-01 08:58:46",
+  "collected_at": "2027-01-02 08:21:35",
   "company_info": {
     "name": "International Conveyors Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 4528451072,
-    "current_price": 71.0,
-    "pe_ratio": 2.9657476,
-    "pb_ratio": 0.8175861,
+    "market_cap": 4529726464,
+    "current_price": 71.02,
+    "pe_ratio": 2.966583,
+    "pb_ratio": 0.8178164,
     "roe": 0.32648,
     "debt_to_equity": 25.023,
     "revenue": 2501122048,
@@ -16,6 +16,6 @@
     "eps": 23.94,
     "52_week_high": 91.5,
     "52_week_low": 60.0,
-    "dividend_yield": 0.71
+    "dividend_yield": 0.7
   }
 }

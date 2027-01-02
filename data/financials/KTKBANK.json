@@ -1,14 +1,14 @@
 {
   "ticker": "KTKBANK",
-  "collected_at": "2027-01-01 09:01:39",
+  "collected_at": "2027-01-02 08:24:35",
   "company_info": {
     "name": "The Karnataka Bank Limited",
     "sector": "Financial Services",
     "industry": "Banks - Regional",
-    "market_cap": 99080642560,
-    "current_price": 261.85,
-    "pe_ratio": 6.455868,
-    "pb_ratio": 0.7109945,
+    "market_cap": 98607652864,
+    "current_price": 260.6,
+    "pe_ratio": 6.4250493,
+    "pb_ratio": 0.70760036,
     "roe": 0.117180005,
     "debt_to_equity": "N/A",
     "revenue": 46738604032,
@@ -16,6 +16,6 @@
     "eps": 40.56,
     "52_week_high": 370.8,
     "52_week_low": 175.32,
-    "dividend_yield": 1.89
+    "dividend_yield": 1.92
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "NRAIL",
-  "collected_at": "2027-01-01 09:05:59",
+  "collected_at": "2027-01-02 08:29:05",
   "company_info": {
     "name": "N R Agarwal Industries Limited",
     "sector": "Basic Materials",
     "industry": "Paper & Paper Products",
-    "market_cap": 12372034560,
-    "current_price": 726.95,
-    "pe_ratio": 13.086409,
-    "pb_ratio": 1.4096674,
+    "market_cap": 12358419456,
+    "current_price": 726.15,
+    "pe_ratio": 13.072008,
+    "pb_ratio": 1.4081161,
     "roe": 0.11363,
     "debt_to_equity": 94.262,
     "revenue": 24843845632,
@@ -16,6 +16,6 @@
     "eps": 55.55,
     "52_week_high": 834.0,
     "52_week_low": 385.0,
-    "dividend_yield": 0.27
+    "dividend_yield": 0.28
   }
 }

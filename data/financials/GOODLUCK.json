@@ -1,14 +1,14 @@
 {
   "ticker": "GOODLUCK",
-  "collected_at": "2027-01-01 08:55:33",
+  "collected_at": "2027-01-02 08:18:14",
   "company_info": {
     "name": "Goodluck India Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 45290795008,
-    "current_price": 454.2,
-    "pe_ratio": 21.008326,
-    "pb_ratio": 2.596378,
+    "market_cap": 44079247360,
+    "current_price": 442.05,
+    "pe_ratio": 20.446344,
+    "pb_ratio": 2.526924,
     "roe": 0.13107,
     "debt_to_equity": 71.769,
     "revenue": 47758483456,
@@ -16,6 +16,6 @@
     "eps": 21.62,
     "52_week_high": 615.0,
     "52_week_low": 305.0,
-    "dividend_yield": 0.43
+    "dividend_yield": 0.45
   }
 }

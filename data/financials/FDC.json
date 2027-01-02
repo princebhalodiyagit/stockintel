@@ -1,14 +1,14 @@
 {
   "ticker": "FDC",
-  "collected_at": "2027-01-01 08:53:53",
+  "collected_at": "2027-01-02 08:16:29",
   "company_info": {
     "name": "FDC Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 55758544896,
-    "current_price": 347.6,
-    "pe_ratio": 18.066528,
-    "pb_ratio": 2.122787,
+    "market_cap": 55662297088,
+    "current_price": 347.0,
+    "pe_ratio": 18.035343,
+    "pb_ratio": 2.119123,
     "roe": 0.12284,
     "debt_to_equity": 0.48,
     "revenue": 22893232128,
@@ -16,6 +16,6 @@
     "eps": 19.24,
     "52_week_high": 442.0,
     "52_week_low": 312.95,
-    "dividend_yield": 2.86
+    "dividend_yield": 2.88
   }
 }

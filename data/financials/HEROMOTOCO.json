@@ -1,14 +1,14 @@
 {
   "ticker": "HEROMOTOCO",
-  "collected_at": "2027-01-01 08:56:49",
+  "collected_at": "2027-01-02 08:19:34",
   "company_info": {
     "name": "Hero MotoCorp Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
-    "market_cap": 1067062657024,
-    "current_price": 5331.0,
-    "pe_ratio": 17.383507,
-    "pb_ratio": 4.5583816,
+    "market_cap": 1052851175424,
+    "current_price": 5260.0,
+    "pe_ratio": 17.151987,
+    "pb_ratio": 4.4976716,
     "roe": 0.26927,
     "debt_to_equity": 6.007,
     "revenue": 535619502080,
@@ -16,6 +16,6 @@
     "eps": 306.67,
     "52_week_high": 6049.0,
     "52_week_low": 4671.5,
-    "dividend_yield": 3.47
+    "dividend_yield": 3.52
   }
 }

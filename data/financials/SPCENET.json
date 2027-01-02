@@ -1,14 +1,14 @@
 {
   "ticker": "SPCENET",
-  "collected_at": "2027-01-01 09:13:09",
+  "collected_at": "2027-01-02 08:36:34",
   "company_info": {
     "name": "Spacenet Enterprises India Limited",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "market_cap": 1830054656,
-    "current_price": 3.22,
-    "pe_ratio": 6.44,
-    "pb_ratio": 0.9189498,
+    "market_cap": 1824371328,
+    "current_price": 3.21,
+    "pe_ratio": 6.42,
+    "pb_ratio": 0.9160959,
     "roe": 0.14753,
     "debt_to_equity": 24.032,
     "revenue": 1954851968,
@@ -16,6 +16,6 @@
     "eps": 0.5,
     "52_week_high": 6.99,
     "52_week_low": 3.0,
-    "dividend_yield": 0.63
+    "dividend_yield": 0.62
   }
 }

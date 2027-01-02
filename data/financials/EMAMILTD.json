@@ -1,14 +1,14 @@
 {
   "ticker": "EMAMILTD",
-  "collected_at": "2027-01-01 08:53:09",
+  "collected_at": "2027-01-02 08:15:44",
   "company_info": {
     "name": "Emami Limited",
     "sector": "Consumer Defensive",
     "industry": "Household & Personal Products",
-    "market_cap": 189963927552,
-    "current_price": 442.6,
-    "pe_ratio": 25.958946,
-    "pb_ratio": 6.609324,
+    "market_cap": 193075625984,
+    "current_price": 449.85,
+    "pe_ratio": 26.384165,
+    "pb_ratio": 6.717588,
     "roe": 0.25528,
     "debt_to_equity": 7.895,
     "revenue": 42037739520,
@@ -16,6 +16,6 @@
     "eps": 17.05,
     "52_week_high": 530.8,
     "52_week_low": 357.0,
-    "dividend_yield": 2.52
+    "dividend_yield": 2.45
   }
 }

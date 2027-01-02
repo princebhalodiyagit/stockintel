@@ -1,14 +1,14 @@
 {
   "ticker": "SUPREMEIND",
-  "collected_at": "2027-01-01 09:14:11",
+  "collected_at": "2027-01-02 08:37:39",
   "company_info": {
     "name": "The Supreme Industries Limited",
     "sector": "Industrials",
     "industry": "Building Products & Equipment",
-    "market_cap": 366872428544,
-    "current_price": 2886.9,
-    "pe_ratio": 32.451664,
-    "pb_ratio": 5.7356234,
+    "market_cap": 365360152576,
+    "current_price": 2875.0,
+    "pe_ratio": 32.317898,
+    "pb_ratio": 5.711981,
     "roe": 0.18656,
     "debt_to_equity": 1.245,
     "revenue": 122935296000,
@@ -16,6 +16,6 @@
     "eps": 88.96,
     "52_week_high": 4074.8,
     "52_week_low": 2851.0,
-    "dividend_yield": 1.28
+    "dividend_yield": 1.29
   }
 }

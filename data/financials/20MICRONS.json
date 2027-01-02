@@ -1,14 +1,14 @@
 {
   "ticker": "20MICRONS",
-  "collected_at": "2027-01-01 08:43:50",
+  "collected_at": "2027-01-02 08:06:08",
   "company_info": {
     "name": "20 Microns Limited",
     "sector": "Basic Materials",
     "industry": "Other Industrial Metals & Mining",
-    "market_cap": 5599968256,
-    "current_price": 158.7,
-    "pe_ratio": 8.748622,
-    "pb_ratio": 1.0959339,
+    "market_cap": 5611612672,
+    "current_price": 159.03,
+    "pe_ratio": 8.766814,
+    "pb_ratio": 1.0982128,
     "roe": 0.13122,
     "debt_to_equity": 29.924,
     "revenue": 9589980160,
@@ -16,6 +16,6 @@
     "eps": 18.14,
     "52_week_high": 233.53,
     "52_week_low": 129.61,
-    "dividend_yield": 0.8
+    "dividend_yield": 0.79
   }
 }

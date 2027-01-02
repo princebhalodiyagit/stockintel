@@ -1,14 +1,14 @@
 {
   "ticker": "RECLTD",
-  "collected_at": "2027-01-01 09:09:22",
+  "collected_at": "2027-01-02 08:32:38",
   "company_info": {
     "name": "REC Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
     "market_cap": "N/A",
-    "current_price": 279.0,
-    "pe_ratio": 4.87677,
-    "pb_ratio": 0.77155805,
+    "current_price": 279.3,
+    "pe_ratio": 4.8820133,
+    "pb_ratio": 0.7723876,
     "roe": 0.16898,
     "debt_to_equity": 564.683,
     "revenue": 225650507776,
@@ -16,6 +16,6 @@
     "eps": 57.21,
     "52_week_high": 387.8,
     "52_week_low": 271.35,
-    "dividend_yield": 5.05
+    "dividend_yield": 5.01
   }
 }

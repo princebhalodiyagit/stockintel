@@ -1,14 +1,14 @@
 {
   "ticker": "GUJAPOLLO",
-  "collected_at": "2027-01-01 08:56:09",
+  "collected_at": "2027-01-02 08:18:51",
   "company_info": {
     "name": "Gujarat Apollo Industries Limited",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "market_cap": 4401369600,
-    "current_price": 339.35,
-    "pe_ratio": 75.41111,
-    "pb_ratio": 0.86816704,
+    "market_cap": 4346247168,
+    "current_price": 335.1,
+    "pe_ratio": 74.46667,
+    "pb_ratio": 0.85729414,
     "roe": 0.0091,
     "debt_to_equity": 7.499,
     "revenue": 827132992,
@@ -16,6 +16,6 @@
     "eps": 4.5,
     "52_week_high": 474.9,
     "52_week_low": 300.5,
-    "dividend_yield": 0.62
+    "dividend_yield": 0.6
   }
 }

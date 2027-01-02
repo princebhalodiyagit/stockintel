@@ -1,14 +1,14 @@
 {
   "ticker": "FIEMIND",
-  "collected_at": "2027-01-01 08:53:58",
+  "collected_at": "2027-01-02 08:16:34",
   "company_info": {
     "name": "Fiem Industries Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 56142471168,
-    "current_price": 2133.1,
-    "pe_ratio": 19.816984,
-    "pb_ratio": 4.4625244,
+    "market_cap": 56345128960,
+    "current_price": 2140.8,
+    "pe_ratio": 19.888517,
+    "pb_ratio": 4.4786334,
     "roe": 0.24229999,
     "debt_to_equity": 5.036,
     "revenue": 31329640448,
@@ -16,6 +16,6 @@
     "eps": 107.64,
     "52_week_high": 2674.8,
     "52_week_low": 1642.0,
-    "dividend_yield": 1.86
+    "dividend_yield": 1.87
   }
 }

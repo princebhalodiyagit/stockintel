@@ -1,14 +1,14 @@
 {
   "ticker": "TATACHEM",
-  "collected_at": "2027-01-01 09:14:50",
+  "collected_at": "2027-01-02 08:38:21",
   "company_info": {
     "name": "Tata Chemicals Limited",
     "sector": "Basic Materials",
     "industry": "Chemicals",
-    "market_cap": 161209761792,
-    "current_price": 632.8,
+    "market_cap": 159566577664,
+    "current_price": 626.35,
     "pe_ratio": "N/A",
-    "pb_ratio": 0.7351754,
+    "pb_ratio": 0.7276819,
     "roe": -0.09397,
     "debt_to_equity": 33.81,
     "revenue": 154199998464,
@@ -16,6 +16,6 @@
     "eps": -92.79,
     "52_week_high": 854.85,
     "52_week_low": 570.05,
-    "dividend_yield": 1.72
+    "dividend_yield": 1.76
   }
 }

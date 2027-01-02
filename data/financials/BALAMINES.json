@@ -1,14 +1,14 @@
 {
   "ticker": "BALAMINES",
-  "collected_at": "2027-01-01 08:47:48",
+  "collected_at": "2027-01-02 08:10:13",
   "company_info": {
     "name": "Balaji Amines Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 53720858624,
-    "current_price": 1658.0,
-    "pe_ratio": 22.597792,
-    "pb_ratio": 2.579216,
+    "market_cap": 53785661440,
+    "current_price": 1660.0,
+    "pe_ratio": 22.62505,
+    "pb_ratio": 2.5823274,
     "roe": 0.11168,
     "debt_to_equity": 7.14,
     "revenue": 16496122880,
@@ -16,6 +16,6 @@
     "eps": 73.37,
     "52_week_high": 2629.8,
     "52_week_low": 968.1,
-    "dividend_yield": 0.71
+    "dividend_yield": 0.66
   }
 }

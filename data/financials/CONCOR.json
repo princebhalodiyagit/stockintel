@@ -1,14 +1,14 @@
 {
   "ticker": "CONCOR",
-  "collected_at": "2027-01-01 08:50:48",
+  "collected_at": "2027-01-02 08:13:18",
   "company_info": {
     "name": "Container Corporation of India Limited",
     "sector": "Industrials",
     "industry": "Railroads",
-    "market_cap": 295507755008,
-    "current_price": 388.0,
-    "pe_ratio": 24.204615,
-    "pb_ratio": 2.2103853,
+    "market_cap": 294746128384,
+    "current_price": 387.0,
+    "pe_ratio": 24.142233,
+    "pb_ratio": 2.2046885,
     "roe": 0.092580006,
     "debt_to_equity": 8.261,
     "revenue": 91091402752,
@@ -16,6 +16,6 @@
     "eps": 16.03,
     "52_week_high": 543.7,
     "52_week_low": 384.45,
-    "dividend_yield": 2.02
+    "dividend_yield": 2.04
   }
 }

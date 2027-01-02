@@ -1,14 +1,14 @@
 {
   "ticker": "AVANTIFEED",
-  "collected_at": "2027-01-01 08:47:16",
+  "collected_at": "2027-01-02 08:09:42",
   "company_info": {
     "name": "Avanti Feeds Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 101475745792,
-    "current_price": 744.8,
-    "pe_ratio": 22.042023,
-    "pb_ratio": 3.055201,
+    "market_cap": 103035756544,
+    "current_price": 756.25,
+    "pe_ratio": 22.380882,
+    "pb_ratio": 3.1021695,
     "roe": 0.1374,
     "debt_to_equity": 0.33,
     "revenue": 65036230656,
@@ -16,6 +16,6 @@
     "eps": 33.79,
     "52_week_high": 1593.8,
     "52_week_low": 655.3,
-    "dividend_yield": 1.37
+    "dividend_yield": 1.32
   }
 }

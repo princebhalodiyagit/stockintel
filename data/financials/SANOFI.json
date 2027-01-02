@@ -1,14 +1,14 @@
 {
   "ticker": "SANOFI",
-  "collected_at": "2027-01-01 09:10:55",
+  "collected_at": "2027-01-02 08:34:15",
   "company_info": {
     "name": "Sanofi India Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - General",
-    "market_cap": 73352527872,
-    "current_price": 3185.0,
-    "pe_ratio": 20.123838,
-    "pb_ratio": 8.879485,
+    "market_cap": 73322586112,
+    "current_price": 3183.7,
+    "pe_ratio": 20.115623,
+    "pb_ratio": 8.87586,
     "roe": "N/A",
     "debt_to_equity": 1.78,
     "revenue": 18215000064,
@@ -16,6 +16,6 @@
     "eps": 158.27,
     "52_week_high": 4241.0,
     "52_week_low": 2758.2,
-    "dividend_yield": 3.81
+    "dividend_yield": 3.86
   }
 }

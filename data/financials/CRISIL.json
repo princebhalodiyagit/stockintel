@@ -1,21 +1,21 @@
 {
   "ticker": "CRISIL",
-  "collected_at": "2027-01-01 08:51:06",
+  "collected_at": "2027-01-02 08:13:36",
   "company_info": {
     "name": "CRISIL Limited",
     "sector": "Financial Services",
     "industry": "Financial Data & Stock Exchanges",
-    "market_cap": 280899715072,
-    "current_price": 3841.1,
-    "pe_ratio": 32.469147,
-    "pb_ratio": 8.586438,
+    "market_cap": 280826576896,
+    "current_price": 3840.1,
+    "pe_ratio": 30.664377,
+    "pb_ratio": 8.584203,
     "roe": "N/A",
     "debt_to_equity": 10.23,
     "revenue": 43097800704,
     "net_income": 8957599744,
-    "eps": 118.3,
+    "eps": 125.23,
     "52_week_high": 4872.7,
     "52_week_low": 3686.0,
-    "dividend_yield": 1.73
+    "dividend_yield": 1.77
   }
 }

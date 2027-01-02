@@ -1,14 +1,14 @@
 {
   "ticker": "TATASTEEL",
-  "collected_at": "2027-01-01 09:14:56",
+  "collected_at": "2027-01-02 08:38:27",
   "company_info": {
     "name": "Tata Steel Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 1941741240320,
-    "current_price": 155.69,
-    "pe_ratio": 16.74086,
-    "pb_ratio": 1.871634,
+    "market_cap": 1935630008320,
+    "current_price": 155.2,
+    "pe_ratio": 16.688171,
+    "pb_ratio": 1.8657434,
     "roe": 0.11686,
     "debt_to_equity": 96.863,
     "revenue": 2465030471680,
@@ -16,6 +16,6 @@
     "eps": 9.3,
     "52_week_high": 224.4,
     "52_week_low": 152.22,
-    "dividend_yield": 2.55
+    "dividend_yield": 2.58
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "ORIENTCEM",
-  "collected_at": "2027-01-01 09:06:36",
+  "collected_at": "2027-01-02 08:29:44",
   "company_info": {
     "name": "Orient Cement Limited",
     "sector": "Basic Materials",
     "industry": "Building Materials",
-    "market_cap": 21460283392,
-    "current_price": 104.45,
-    "pe_ratio": 11.159188,
-    "pb_ratio": 0.95352423,
+    "market_cap": 21655470080,
+    "current_price": 105.4,
+    "pe_ratio": 11.260684,
+    "pb_ratio": 0.9621968,
     "roe": 0.089420006,
     "debt_to_equity": 3.249,
     "revenue": 24521234432,
@@ -16,6 +16,6 @@
     "eps": 9.36,
     "52_week_high": 175.8,
     "52_week_low": 102.23,
-    "dividend_yield": 0.48
+    "dividend_yield": 0.47
   }
 }

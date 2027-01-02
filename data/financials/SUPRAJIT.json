@@ -1,14 +1,14 @@
 {
   "ticker": "SUPRAJIT",
-  "collected_at": "2027-01-01 09:14:09",
+  "collected_at": "2027-01-02 08:37:37",
   "company_info": {
     "name": "Suprajit Engineering Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 63472885760,
-    "current_price": 462.7,
-    "pe_ratio": 33.577652,
-    "pb_ratio": 4.133206,
+    "market_cap": 63404294144,
+    "current_price": 462.2,
+    "pe_ratio": 33.541367,
+    "pb_ratio": 4.12874,
     "roe": 0.13052,
     "debt_to_equity": 63.485,
     "revenue": 42256031744,
@@ -16,6 +16,6 @@
     "eps": 13.78,
     "52_week_high": 559.25,
     "52_week_low": 389.95,
-    "dividend_yield": 0.74
+    "dividend_yield": 0.76
   }
 }

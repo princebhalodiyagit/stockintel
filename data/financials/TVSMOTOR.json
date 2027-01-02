@@ -1,14 +1,14 @@
 {
   "ticker": "TVSMOTOR",
-  "collected_at": "2027-01-01 09:16:28",
+  "collected_at": "2027-01-02 08:40:02",
   "company_info": {
     "name": "TVS Motor Company Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Manufacturers",
     "market_cap": "N/A",
-    "current_price": 4416.0,
-    "pe_ratio": 54.82309,
-    "pb_ratio": 18.490139,
+    "current_price": 4399.0,
+    "pe_ratio": 54.61204,
+    "pb_ratio": 18.418959,
     "roe": 0.3723,
     "debt_to_equity": 320.877,
     "revenue": 657674010624,
@@ -16,6 +16,6 @@
     "eps": 80.55,
     "52_week_high": 4636.1,
     "52_week_low": 3228.0,
-    "dividend_yield": 0.28
+    "dividend_yield": 0.27
   }
 }

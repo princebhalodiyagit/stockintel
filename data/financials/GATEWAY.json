@@ -1,14 +1,14 @@
 {
   "ticker": "GATEWAY",
-  "collected_at": "2027-01-01 08:54:38",
+  "collected_at": "2027-01-02 08:17:17",
   "company_info": {
     "name": "Gateway Distriparks Limited",
     "sector": "Industrials",
     "industry": "Integrated Freight & Logistics",
-    "market_cap": 25801607168,
-    "current_price": 51.64,
-    "pe_ratio": 10.940679,
-    "pb_ratio": 1.1036074,
+    "market_cap": 25676697600,
+    "current_price": 51.39,
+    "pe_ratio": 10.8877125,
+    "pb_ratio": 1.0982647,
     "roe": 0.09413999,
     "debt_to_equity": 23.256,
     "revenue": 22234880000,
@@ -16,6 +16,6 @@
     "eps": 4.72,
     "52_week_high": 65.28,
     "52_week_low": 42.44,
-    "dividend_yield": 3.94
+    "dividend_yield": 3.89
   }
 }

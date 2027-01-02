@@ -1,14 +1,14 @@
 {
   "ticker": "NLCINDIA",
-  "collected_at": "2027-01-01 09:05:50",
+  "collected_at": "2027-01-02 08:28:56",
   "company_info": {
     "name": "NLC India Limited",
     "sector": "Utilities",
     "industry": "Utilities - Regulated Electric",
-    "market_cap": 291276881920,
-    "current_price": 210.06,
-    "pe_ratio": 7.314067,
-    "pb_ratio": 1.2443428,
+    "market_cap": 290944122880,
+    "current_price": 209.82,
+    "pe_ratio": 7.305711,
+    "pb_ratio": 1.2429212,
     "roe": 0.15775,
     "debt_to_equity": 104.418,
     "revenue": 189507895296,
@@ -16,6 +16,6 @@
     "eps": 28.72,
     "52_week_high": 387.8,
     "52_week_low": 205.0,
-    "dividend_yield": 0.84
+    "dividend_yield": 0.83
   }
 }

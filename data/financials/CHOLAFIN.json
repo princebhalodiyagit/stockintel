@@ -1,14 +1,14 @@
 {
   "ticker": "CHOLAFIN",
-  "collected_at": "2027-01-01 08:50:22",
+  "collected_at": "2027-01-02 08:12:52",
   "company_info": {
     "name": "Cholamandalam Investment and Finance Company Limited",
     "sector": "Financial Services",
     "industry": "Credit Services",
-    "market_cap": 1530325893120,
-    "current_price": 1748.6,
-    "pe_ratio": 23.959988,
-    "pb_ratio": 4.324621,
+    "market_cap": 1525162311680,
+    "current_price": 1742.7,
+    "pe_ratio": 23.879143,
+    "pb_ratio": 4.310029,
     "roe": 0.20577,
     "debt_to_equity": 674.034,
     "revenue": 151684005888,
@@ -16,6 +16,6 @@
     "eps": 72.98,
     "52_week_high": 1952.5,
     "52_week_low": 1299.4,
-    "dividend_yield": 0.12
+    "dividend_yield": 0.11
   }
 }

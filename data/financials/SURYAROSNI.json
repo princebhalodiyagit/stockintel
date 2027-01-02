@@ -1,14 +1,14 @@
 {
   "ticker": "SURYAROSNI",
-  "collected_at": "2027-01-01 09:14:20",
+  "collected_at": "2027-01-02 08:37:48",
   "company_info": {
     "name": "Surya Roshni Limited",
     "sector": "Basic Materials",
     "industry": "Steel",
-    "market_cap": 43124551680,
-    "current_price": 198.15,
-    "pe_ratio": 13.731808,
-    "pb_ratio": 1.5904803,
+    "market_cap": 42782867456,
+    "current_price": 196.58,
+    "pe_ratio": 13.623008,
+    "pb_ratio": 1.5778786,
     "roe": 0.120340005,
     "debt_to_equity": 3.628,
     "revenue": 85857001472,
@@ -16,6 +16,6 @@
     "eps": 14.43,
     "52_week_high": 282.55,
     "52_week_low": 187.35,
-    "dividend_yield": 2.58
+    "dividend_yield": 2.54
   }
 }

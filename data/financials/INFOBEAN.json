@@ -1,14 +1,14 @@
 {
   "ticker": "INFOBEAN",
-  "collected_at": "2027-01-01 08:58:32",
+  "collected_at": "2027-01-02 08:21:21",
   "company_info": {
     "name": "InfoBeans Technologies Limited",
     "sector": "Technology",
     "industry": "Software - Application",
-    "market_cap": 12854014976,
-    "current_price": 132.55,
-    "pe_ratio": 14.518072,
-    "pb_ratio": 2.8352337,
+    "market_cap": 12929655808,
+    "current_price": 133.33,
+    "pe_ratio": 14.603505,
+    "pb_ratio": 2.8519177,
     "roe": 0.21584,
     "debt_to_equity": 2.618,
     "revenue": 5922800128,
@@ -16,6 +16,6 @@
     "eps": 9.13,
     "52_week_high": 257.5,
     "52_week_low": 120.33,
-    "dividend_yield": 0.37
+    "dividend_yield": 0.38
   }
 }

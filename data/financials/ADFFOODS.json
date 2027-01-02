@@ -1,14 +1,14 @@
 {
   "ticker": "ADFFOODS",
-  "collected_at": "2027-01-01 08:44:36",
+  "collected_at": "2027-01-02 08:06:56",
   "company_info": {
     "name": "ADF Foods Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 26124462080,
-    "current_price": 237.79,
-    "pe_ratio": 28.7186,
-    "pb_ratio": 4.287904,
+    "market_cap": 25895948288,
+    "current_price": 235.71,
+    "pe_ratio": 28.467394,
+    "pb_ratio": 4.2503967,
     "roe": 0.15983,
     "debt_to_equity": 11.871,
     "revenue": 7559392768,
@@ -16,6 +16,6 @@
     "eps": 8.28,
     "52_week_high": 346.95,
     "52_week_low": 153.1,
-    "dividend_yield": 0.5
+    "dividend_yield": 0.51
   }
 }

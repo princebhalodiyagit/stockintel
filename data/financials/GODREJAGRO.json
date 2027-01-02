@@ -1,14 +1,14 @@
 {
   "ticker": "GODREJAGRO",
-  "collected_at": "2027-01-01 08:55:25",
+  "collected_at": "2027-01-02 08:18:04",
   "company_info": {
     "name": "Godrej Agrovet Limited",
     "sector": "Consumer Defensive",
     "industry": "Packaged Foods",
-    "market_cap": 114340470784,
-    "current_price": 594.25,
-    "pe_ratio": 24.35451,
-    "pb_ratio": 5.5059342,
+    "market_cap": 114523258880,
+    "current_price": 595.2,
+    "pe_ratio": 24.393444,
+    "pb_ratio": 5.5147367,
     "roe": 0.21413,
     "debt_to_equity": 82.02,
     "revenue": 109102497792,
@@ -16,6 +16,6 @@
     "eps": 24.4,
     "52_week_high": 698.4,
     "52_week_low": 506.1,
-    "dividend_yield": 1.86
+    "dividend_yield": 1.85
   }
 }

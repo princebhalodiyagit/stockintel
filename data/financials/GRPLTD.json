@@ -1,14 +1,14 @@
 {
   "ticker": "GRPLTD",
-  "collected_at": "2027-01-01 08:55:57",
+  "collected_at": "2027-01-02 08:18:39",
   "company_info": {
     "name": "GRP Limited",
     "sector": "Consumer Cyclical",
     "industry": "Auto Parts",
-    "market_cap": 9466663936,
-    "current_price": 1775.0,
-    "pe_ratio": 93.915344,
-    "pb_ratio": 4.9873137,
+    "market_cap": 9456530432,
+    "current_price": 1773.1,
+    "pe_ratio": 93.81481,
+    "pb_ratio": 4.981975,
     "roe": 0.0544,
     "debt_to_equity": 116.139,
     "revenue": 6083909120,
@@ -16,6 +16,6 @@
     "eps": 18.9,
     "52_week_high": 2143.4,
     "52_week_low": 1500.0,
-    "dividend_yield": 0.19
+    "dividend_yield": 0.2
   }
 }

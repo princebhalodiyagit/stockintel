@@ -1,14 +1,14 @@
 {
   "ticker": "FERMENTA",
-  "collected_at": "2027-01-01 08:53:57",
+  "collected_at": "2027-01-02 08:16:33",
   "company_info": {
     "name": "Fermenta Biotech Limited",
     "sector": "Healthcare",
     "industry": "Drug Manufacturers - Specialty & Generic",
-    "market_cap": 12706107392,
-    "current_price": 442.3,
-    "pe_ratio": 25.492794,
-    "pb_ratio": 3.0308843,
+    "market_cap": 12831071232,
+    "current_price": 446.65,
+    "pe_ratio": 25.743515,
+    "pb_ratio": 3.060693,
     "roe": 0.124350004,
     "debt_to_equity": 26.349,
     "revenue": 5134395904,
@@ -16,6 +16,6 @@
     "eps": 17.35,
     "52_week_high": 582.65,
     "52_week_low": 401.0,
-    "dividend_yield": 0.89
+    "dividend_yield": 0.84
   }
 }

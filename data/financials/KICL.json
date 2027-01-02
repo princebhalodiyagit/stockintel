@@ -1,14 +1,14 @@
 {
   "ticker": "KICL",
-  "collected_at": "2027-01-01 09:00:46",
+  "collected_at": "2027-01-02 08:23:41",
   "company_info": {
     "name": "Kalyani Investment Company Limited",
     "sector": "Financial Services",
     "industry": "Asset Management",
-    "market_cap": 17750644736,
-    "current_price": 4066.3,
-    "pe_ratio": 31.98034,
-    "pb_ratio": 0.13794227,
+    "market_cap": 17762867200,
+    "current_price": 4069.1,
+    "pe_ratio": 32.00236,
+    "pb_ratio": 0.13803726,
     "roe": 0.0050700004,
     "debt_to_equity": "N/A",
     "revenue": 822040000,
@@ -16,6 +16,6 @@
     "eps": 127.15,
     "52_week_high": 5821.0,
     "52_week_low": 4011.0,
-    "dividend_yield": 0.24
+    "dividend_yield": 0.25
   }
 }

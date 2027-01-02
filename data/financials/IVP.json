@@ -1,14 +1,14 @@
 {
   "ticker": "IVP",
-  "collected_at": "2027-01-01 08:59:12",
+  "collected_at": "2027-01-02 08:22:02",
   "company_info": {
     "name": "IVP Limited",
     "sector": "Basic Materials",
     "industry": "Specialty Chemicals",
-    "market_cap": 1560711424,
-    "current_price": 151.14,
-    "pe_ratio": 4.855124,
-    "pb_ratio": 0.8936215,
+    "market_cap": 1574961664,
+    "current_price": 152.52,
+    "pe_ratio": 4.899454,
+    "pb_ratio": 0.90178084,
     "roe": 0.20176001,
     "debt_to_equity": 44.922,
     "revenue": 6358199808,
@@ -16,6 +16,6 @@
     "eps": 31.13,
     "52_week_high": 247.95,
     "52_week_low": 110.0,
-    "dividend_yield": 1.03
+    "dividend_yield": 0.98
   }
 }

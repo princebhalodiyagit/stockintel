@@ -1,14 +1,14 @@
 {
   "ticker": "INSECTICID",
-  "collected_at": "2027-01-01 08:58:42",
+  "collected_at": "2027-01-02 08:21:31",
   "company_info": {
     "name": "Insecticides (India) Limited",
     "sector": "Basic Materials",
     "industry": "Agricultural Inputs",
-    "market_cap": 15900753920,
-    "current_price": 546.1,
-    "pe_ratio": 12.949965,
-    "pb_ratio": 1.2038444,
+    "market_cap": 15899297792,
+    "current_price": 546.05,
+    "pe_ratio": 12.948779,
+    "pb_ratio": 1.2037343,
     "roe": 0.09689,
     "debt_to_equity": 18.763,
     "revenue": 21176836096,
@@ -16,6 +16,6 @@
     "eps": 42.17,
     "52_week_high": 775.0,
     "52_week_low": 500.0,
-    "dividend_yield": 1.87
+    "dividend_yield": 1.83
   }
 }
